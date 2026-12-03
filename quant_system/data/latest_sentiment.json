@@ -1,26 +1,26 @@
 {
-  "trade_date": "2026-12-02",
+  "trade_date": "2026-12-03",
   "snapshot_status": "FINAL",
-  "snapshot_generated_at": "2026-12-02 18:31:05",
-  "sentiment_score": 92.5,
-  "sentiment_state": "主升/强势期",
-  "sentiment_level": "极度狂热",
+  "snapshot_generated_at": "2026-12-03 18:31:08",
+  "sentiment_score": 68.5,
+  "sentiment_state": "震荡/分化期",
+  "sentiment_level": "偏暖积极",
   "sentiment_circuit_breaker": false,
-  "target_position_ratio": 1.0,
+  "target_position_ratio": 0.65,
   "components": {
     "yesterday_zt_premium": {
-      "raw_value": 2.53,
-      "score": 85.0,
+      "raw_value": 1.26,
+      "score": 70.0,
       "weight": 0.35,
-      "weighted_score": 29.75,
+      "weighted_score": 24.5,
       "unit": "%",
       "description": "昨日涨停个股今日平均溢价率"
     },
     "market_limit_down": {
-      "raw_value": 0,
-      "score": 100.0,
+      "raw_value": 16,
+      "score": 25.0,
       "weight": 0.25,
-      "weighted_score": 25.0,
+      "weighted_score": 6.25,
       "unit": "家",
       "description": "全市场跌停家数 (>15家重度扣分)"
     },
@@ -34,7 +34,7 @@
       "description": "最高连板高度(6板)与真实炸板率(0.0%)"
     },
     "advance_decline_ratio": {
-      "raw_value": 67.21,
+      "raw_value": 64.55,
       "score": 85.0,
       "weight": 0.15,
       "weighted_score": 12.75,
@@ -43,11 +43,11 @@
     }
   },
   "market_summary": {
-    "limit_up_count": 85,
+    "limit_up_count": 88,
     "broken_up_count": 0,
-    "limit_down_count": 0,
-    "up_count": 3507,
-    "down_count": 1540,
-    "activity_pct": 67.12
+    "limit_down_count": 16,
+    "up_count": 3368,
+    "down_count": 1690,
+    "activity_pct": 64.46
   }
 }

@@ -1,82 +1,5 @@
 [
   {
-    "timestamp": "2026-10-26 18:31:02",
-    "level": "INFO",
-    "category": "Scheduler",
-    "message": "Manual review: 2026-10-26 FINAL manifest 已发布",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-10-26 18:31:02",
-    "level": "INFO",
-    "category": "ReviewAttribution",
-    "message": "2026-10-26 post-market review generated from real data files",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-10-26 18:31:02",
-    "level": "INFO",
-    "category": "Iteration",
-    "message": "Post-mortem / shadow-backtest slot called for 2026-10-26 — status=NOT_RUN (no real backtest runner wired up yet)",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-10-27 18:30:58",
-    "level": "INFO",
-    "category": "Scheduler",
-    "message": "Manual trigger: Running FULL post-market data refresh for 2026-10-27",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-10-27 18:31:00",
-    "level": "INFO",
-    "category": "DataFetcher",
-    "message": "Successfully fetched 41 limit-up stocks via [AkShare] for 2026-10-27",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-10-27 18:31:01",
-    "level": "INFO",
-    "category": "Sentiment",
-    "message": "Calculating market sentiment for trading date: 2026-10-27 (Prev: 2026-10-26)",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-10-27 18:31:04",
-    "level": "INFO",
-    "category": "Sentiment",
-    "message": "Market sentiment score: 52.25 (震荡分化), Target Position Limit: 65%",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-10-27 18:31:04",
-    "level": "INFO",
-    "category": "Scoring",
-    "message": "Executing 4-factor quant scoring for 2026-10-27",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-10-27 18:31:05",
-    "level": "INFO",
-    "category": "Scoring",
-    "message": "Pool filtered: 41 -> 31 stocks (ST, Cap, Price, Inst filters applied)",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-10-27 18:31:05",
-    "level": "INFO",
-    "category": "Scoring",
-    "message": "Linking sentiment state: '震荡/分化期' to consecutive board factor",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-10-27 18:31:05",
-    "level": "INFO",
-    "category": "Notifier",
-    "message": "📢 🎯 盘后打板量化选股完成 (2026-10-27): 市场情绪状态: [震荡/分化期]，共分析 41 只涨停标的，排雷筛选后推荐 Top 8:\n上海九百(600838, 91.7分), 多伦科技(603528, 80.66分), 赛福天(603028, 77.53分), 深赛格(000058, 68.3分), 青岛食品(001219, 66.53分), 光洋股份(002708, 66.45分), 桂发祥(002820, 63.57分), 广百股份(002187, 63.13分)",
-    "details": {}
-  },
-  {
     "timestamp": "2026-10-27 18:31:05",
     "level": "INFO",
     "category": "Scheduler",
@@ -2097,6 +2020,83 @@
     "level": "INFO",
     "category": "Iteration",
     "message": "Post-mortem / shadow-backtest slot called for 2026-12-02 — status=NOT_RUN (no real backtest runner wired up yet)",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-03 18:31:04",
+    "level": "INFO",
+    "category": "Scheduler",
+    "message": "Manual trigger: Running FULL post-market data refresh for 2026-12-03",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-03 18:31:05",
+    "level": "INFO",
+    "category": "DataFetcher",
+    "message": "Successfully fetched 88 limit-up stocks via [AkShare] for 2026-12-03",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-03 18:31:06",
+    "level": "INFO",
+    "category": "Sentiment",
+    "message": "Calculating market sentiment for trading date: 2026-12-03 (Prev: 2026-12-02)",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-03 18:31:08",
+    "level": "INFO",
+    "category": "Sentiment",
+    "message": "Market sentiment score: 68.5 (偏暖积极), Target Position Limit: 65%",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-03 18:31:08",
+    "level": "INFO",
+    "category": "Scoring",
+    "message": "Executing 4-factor quant scoring for 2026-12-03",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-03 18:31:10",
+    "level": "INFO",
+    "category": "Scoring",
+    "message": "Pool filtered: 88 -> 59 stocks (ST, Cap, Price, Inst filters applied)",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-03 18:31:10",
+    "level": "INFO",
+    "category": "Scoring",
+    "message": "Linking sentiment state: '震荡/分化期' to consecutive board factor",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-03 18:31:10",
+    "level": "INFO",
+    "category": "Notifier",
+    "message": "📢 🎯 盘后打板量化选股完成 (2026-12-03): 市场情绪状态: [震荡/分化期]，共分析 88 只涨停标的，排雷筛选后推荐 Top 8:\n红太阳(000525, 75.43分), 先锋电子(002767, 74.52分), 荣联科技(002642, 73.97分), 大唐电信(600198, 71.58分), 嘉环科技(603206, 68.34分), 捷昌驱动(603583, 66.71分), 格尔软件(603232, 64.58分), 昆船智能(301311, 63.52分)",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-03 18:31:10",
+    "level": "INFO",
+    "category": "Scheduler",
+    "message": "Manual review: 2026-12-03 FINAL manifest 已发布",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-03 18:31:10",
+    "level": "INFO",
+    "category": "ReviewAttribution",
+    "message": "2026-12-03 post-market review generated from real data files",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-03 18:31:10",
+    "level": "INFO",
+    "category": "Iteration",
+    "message": "Post-mortem / shadow-backtest slot called for 2026-12-03 — status=NOT_RUN (no real backtest runner wired up yet)",
     "details": {}
   }
 ]
