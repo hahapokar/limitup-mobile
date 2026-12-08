@@ -1,82 +1,5 @@
 [
   {
-    "timestamp": "2026-10-29 18:31:01",
-    "level": "INFO",
-    "category": "Scheduler",
-    "message": "Manual review: 2026-10-29 FINAL manifest 已发布",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-10-29 18:31:01",
-    "level": "INFO",
-    "category": "ReviewAttribution",
-    "message": "2026-10-29 post-market review generated from real data files",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-10-29 18:31:01",
-    "level": "INFO",
-    "category": "Iteration",
-    "message": "Post-mortem / shadow-backtest slot called for 2026-10-29 — status=NOT_RUN (no real backtest runner wired up yet)",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-10-30 18:30:55",
-    "level": "INFO",
-    "category": "Scheduler",
-    "message": "Manual trigger: Running FULL post-market data refresh for 2026-10-30",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-10-30 18:30:57",
-    "level": "INFO",
-    "category": "DataFetcher",
-    "message": "Successfully fetched 47 limit-up stocks via [AkShare] for 2026-10-30",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-10-30 18:30:58",
-    "level": "INFO",
-    "category": "Sentiment",
-    "message": "Calculating market sentiment for trading date: 2026-10-30 (Prev: 2026-10-29)",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-10-30 18:31:01",
-    "level": "INFO",
-    "category": "Sentiment",
-    "message": "Market sentiment score: 35.75 (冰点低迷), Target Position Limit: 35%",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-10-30 18:31:01",
-    "level": "INFO",
-    "category": "Scoring",
-    "message": "Executing 4-factor quant scoring for 2026-10-30",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-10-30 18:31:02",
-    "level": "INFO",
-    "category": "Scoring",
-    "message": "Pool filtered: 47 -> 30 stocks (ST, Cap, Price, Inst filters applied)",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-10-30 18:31:02",
-    "level": "INFO",
-    "category": "Scoring",
-    "message": "Linking sentiment state: '退潮/弱势期' to consecutive board factor",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-10-30 18:31:02",
-    "level": "INFO",
-    "category": "Notifier",
-    "message": "📢 🎯 盘后打板量化选股完成 (2026-10-30): 市场情绪状态: [退潮/弱势期]，共分析 47 只涨停标的，排雷筛选后推荐 Top 8:\n传智教育(003032, 77.0分), 盛洋科技(603703, 71.25分), 上海沪工(603131, 70.24分), 桂林三金(002275, 69.66分), 黑芝麻(000716, 69.28分), 永安药业(002365, 67.13分), 天鹅股份(603029, 66.2分), 欧圣电气(301187, 65.89分)",
-    "details": {}
-  },
-  {
     "timestamp": "2026-10-30 18:31:02",
     "level": "INFO",
     "category": "Scheduler",
@@ -2097,6 +2020,83 @@
     "level": "INFO",
     "category": "Iteration",
     "message": "Post-mortem / shadow-backtest slot called for 2026-12-07 — status=NOT_RUN (no real backtest runner wired up yet)",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-08 18:30:56",
+    "level": "INFO",
+    "category": "Scheduler",
+    "message": "Manual trigger: Running FULL post-market data refresh for 2026-12-08",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-08 18:30:57",
+    "level": "INFO",
+    "category": "DataFetcher",
+    "message": "Successfully fetched 108 limit-up stocks via [AkShare] for 2026-12-08",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-08 18:30:58",
+    "level": "INFO",
+    "category": "Sentiment",
+    "message": "Calculating market sentiment for trading date: 2026-12-08 (Prev: 2026-12-07)",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-08 18:31:04",
+    "level": "INFO",
+    "category": "Sentiment",
+    "message": "Market sentiment score: 88.5 (极度狂热), Target Position Limit: 100%",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-08 18:31:04",
+    "level": "INFO",
+    "category": "Scoring",
+    "message": "Executing 4-factor quant scoring for 2026-12-08",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-08 18:31:04",
+    "level": "INFO",
+    "category": "Scoring",
+    "message": "Pool filtered: 108 -> 77 stocks (ST, Cap, Price, Inst filters applied)",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-08 18:31:04",
+    "level": "INFO",
+    "category": "Scoring",
+    "message": "Linking sentiment state: '主升/强势期' to consecutive board factor",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-08 18:31:04",
+    "level": "INFO",
+    "category": "Notifier",
+    "message": "📢 🎯 盘后打板量化选股完成 (2026-12-08): 市场情绪状态: [主升/强势期]，共分析 108 只涨停标的，排雷筛选后推荐 Top 8:\n长虹美菱(000521, 88.99分), 华立股份(603038, 76.49分), 西安饮食(000721, 67.63分), 绿康生化(002868, 67.51分), 捷荣技术(002855, 67.33分), 创益通(300991, 65.97分), 皖通科技(002331, 64.35分), 上海九百(600838, 63.0分)",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-08 18:31:04",
+    "level": "INFO",
+    "category": "Scheduler",
+    "message": "Manual review: 2026-12-08 FINAL manifest 已发布",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-08 18:31:04",
+    "level": "INFO",
+    "category": "ReviewAttribution",
+    "message": "2026-12-08 post-market review generated from real data files",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-08 18:31:04",
+    "level": "INFO",
+    "category": "Iteration",
+    "message": "Post-mortem / shadow-backtest slot called for 2026-12-08 — status=NOT_RUN (no real backtest runner wired up yet)",
     "details": {}
   }
 ]
