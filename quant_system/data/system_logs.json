@@ -1,82 +1,5 @@
 [
   {
-    "timestamp": "2026-11-03 18:30:58",
-    "level": "INFO",
-    "category": "Scheduler",
-    "message": "Manual review: 2026-11-03 FINAL manifest 已发布",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-03 18:30:58",
-    "level": "INFO",
-    "category": "ReviewAttribution",
-    "message": "2026-11-03 post-market review generated from real data files",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-03 18:30:58",
-    "level": "INFO",
-    "category": "Iteration",
-    "message": "Post-mortem / shadow-backtest slot called for 2026-11-03 — status=NOT_RUN (no real backtest runner wired up yet)",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-04 18:30:59",
-    "level": "INFO",
-    "category": "Scheduler",
-    "message": "Manual trigger: Running FULL post-market data refresh for 2026-11-04",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-04 18:31:01",
-    "level": "INFO",
-    "category": "DataFetcher",
-    "message": "Successfully fetched 118 limit-up stocks via [AkShare] for 2026-11-04",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-04 18:31:02",
-    "level": "INFO",
-    "category": "Sentiment",
-    "message": "Calculating market sentiment for trading date: 2026-11-04 (Prev: 2026-11-03)",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-04 18:31:05",
-    "level": "INFO",
-    "category": "Sentiment",
-    "message": "Market sentiment score: 63.62 (偏暖积极), Target Position Limit: 65%",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-04 18:31:05",
-    "level": "INFO",
-    "category": "Scoring",
-    "message": "Executing 4-factor quant scoring for 2026-11-04",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-04 18:31:06",
-    "level": "INFO",
-    "category": "Scoring",
-    "message": "Pool filtered: 118 -> 43 stocks (ST, Cap, Price, Inst filters applied)",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-04 18:31:06",
-    "level": "INFO",
-    "category": "Scoring",
-    "message": "Linking sentiment state: '震荡/分化期' to consecutive board factor",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-04 18:31:06",
-    "level": "INFO",
-    "category": "Notifier",
-    "message": "📢 🎯 盘后打板量化选股完成 (2026-11-04): 市场情绪状态: [震荡/分化期]，共分析 118 只涨停标的，排雷筛选后推荐 Top 8:\n大晟文化(600892, 90.14分), 大连友谊(000679, 78.37分), 永臻股份(603381, 76.6分), 宝明科技(002992, 72.65分), 龙版传媒(605577, 72.06分), 紫竹高科(002058, 69.97分), 新亚制程(002388, 66.08分), 鲁阳节能(002088, 65.95分)",
-    "details": {}
-  },
-  {
     "timestamp": "2026-11-04 18:31:06",
     "level": "INFO",
     "category": "Scheduler",
@@ -2097,6 +2020,83 @@
     "level": "INFO",
     "category": "Iteration",
     "message": "Post-mortem / shadow-backtest slot called for 2026-12-10 — status=NOT_RUN (no real backtest runner wired up yet)",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-11 18:30:51",
+    "level": "INFO",
+    "category": "Scheduler",
+    "message": "Manual trigger: Running FULL post-market data refresh for 2026-12-11",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-11 18:30:54",
+    "level": "INFO",
+    "category": "DataFetcher",
+    "message": "Successfully fetched 57 limit-up stocks via [AkShare] for 2026-12-11",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-11 18:30:55",
+    "level": "INFO",
+    "category": "Sentiment",
+    "message": "Calculating market sentiment for trading date: 2026-12-11 (Prev: 2026-12-10)",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-11 18:30:58",
+    "level": "INFO",
+    "category": "Sentiment",
+    "message": "Market sentiment score: 79.25 (偏暖积极), Target Position Limit: 100%",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-11 18:30:58",
+    "level": "INFO",
+    "category": "Scoring",
+    "message": "Executing 4-factor quant scoring for 2026-12-11",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-11 18:30:59",
+    "level": "INFO",
+    "category": "Scoring",
+    "message": "Pool filtered: 57 -> 45 stocks (ST, Cap, Price, Inst filters applied)",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-11 18:30:59",
+    "level": "INFO",
+    "category": "Scoring",
+    "message": "Linking sentiment state: '主升/强势期' to consecutive board factor",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-11 18:30:59",
+    "level": "INFO",
+    "category": "Notifier",
+    "message": "📢 🎯 盘后打板量化选股完成 (2026-12-11): 市场情绪状态: [主升/强势期]，共分析 57 只涨停标的，排雷筛选后推荐 Top 8:\n西安饮食(000721, 88.95分), 峨眉山Ａ(000888, 88.69分), 南宁百货(600712, 71.73分), 浙大网新(600797, 71.26分), 东信和平(002017, 69.09分), 华新精科(603370, 68.57分), 众鑫股份(603091, 68.27分), 百洋股份(002696, 66.09分)",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-11 18:30:59",
+    "level": "INFO",
+    "category": "Scheduler",
+    "message": "Manual review: 2026-12-11 FINAL manifest 已发布",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-11 18:30:59",
+    "level": "INFO",
+    "category": "ReviewAttribution",
+    "message": "2026-12-11 post-market review generated from real data files",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-11 18:30:59",
+    "level": "INFO",
+    "category": "Iteration",
+    "message": "Post-mortem / shadow-backtest slot called for 2026-12-11 — status=NOT_RUN (no real backtest runner wired up yet)",
     "details": {}
   }
 ]
