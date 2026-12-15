@@ -1,27 +1,27 @@
 {
-  "review_date": "2026-12-14",
-  "prev_trade_date": "2026-12-11",
-  "next_trade_date": "2026-12-15",
-  "review_time": "2026-12-14 18:31:07",
+  "review_date": "2026-12-15",
+  "prev_trade_date": "2026-12-14",
+  "next_trade_date": "2026-12-16",
+  "review_time": "2026-12-15 18:30:57",
   "market_summary": {
-    "sentiment_state": "主升/强势期",
-    "sentiment_score": 85.0,
-    "total_limit_up_count": 50,
-    "consecutive_limit_up_count": 10,
-    "max_consecutive_boards": 6,
-    "total_limit_down_count": 8,
+    "sentiment_state": "退潮/弱势期",
+    "sentiment_score": 37.38,
+    "total_limit_up_count": 40,
+    "consecutive_limit_up_count": 4,
+    "max_consecutive_boards": 3,
+    "total_limit_down_count": 34,
     "broken_up_count": 0,
-    "advance_ratio": 66.05,
-    "up_count": 3450,
-    "down_count": 1614,
-    "top4_hit_rate": "2026-12-14 盘后优选 8 只优质标的 (全市场共 50 只涨停，筛选通过率 16.0%)",
+    "advance_ratio": 38.94,
+    "up_count": 2034,
+    "down_count": 3032,
+    "top4_hit_rate": "2026-12-15 盘后优选 8 只优质标的 (全市场共 40 只涨停，筛选通过率 20.0%)",
     "total_portfolio_floating_pnl": null,
     "total_portfolio_floating_pnl_pct": null,
-    "target_position_ratio": 1.0
+    "target_position_ratio": 0.35
   },
   "prev_day_candidates_review": {
-    "prev_trade_date": "2026-12-11",
-    "review_trade_date": "2026-12-14",
+    "prev_trade_date": "2026-12-14",
+    "review_trade_date": "2026-12-15",
     "total_reviewed": 8,
     "success_consecutive_board_count": 0,
     "win_count": 0,
@@ -30,462 +30,12 @@
     "avg_pnl_pct": null,
     "items": [
       {
-        "code": "000721",
-        "name": "西安饮食",
-        "sector": "酒店餐饮",
-        "prev_day_quant_score": 88.95,
-        "prev_day_rank": 1,
-        "prev_day_factor_breakdown": {
-          "consecutive_board_sentiment": {
-            "score": 96.0,
-            "weight": 0.35,
-            "weighted_score": 33.6,
-            "consecutive_boards": 5,
-            "base_board_score": 78.0,
-            "decay_factor": 1.0,
-            "sentiment_state": "主升/强势期",
-            "sentiment_adjustment": 18.0,
-            "is_spatial_leader": true
-          },
-          "seal_strength": {
-            "score": 100.0,
-            "weight": 0.15,
-            "weighted_score": 15.0,
-            "seal_ratio": 2.709,
-            "first_seal_time": "09:25:00"
-          },
-          "chip_structure": {
-            "score": 66.4,
-            "weight": 0.25,
-            "weighted_score": 16.6,
-            "turnover_rate": 2.93,
-            "high_60d_breakout": true,
-            "broken_count": 0
-          },
-          "sector_resonance": {
-            "score": 95.0,
-            "weight": 0.25,
-            "weighted_score": 23.75,
-            "sector_name": "酒店餐饮",
-            "sector_zt_count": 1,
-            "has_true_resonance": false,
-            "is_overcrowded": false,
-            "is_solo_zone": true
-          }
-        },
-        "prev_day_consecutive_boards": 5,
-        "prev_day_close_price": 9.14,
-        "buy_price": null,
-        "buy_reason": "2026-12-11 TOP1 候选 (量化88.95分)，未进入实际建仓记录，仅用于候选表现复盘",
-        "from_portfolio_buy": false,
-        "today_close_price": 10.05,
-        "today_change_pct": 9.96,
-        "today_consecutive_boards": 6,
-        "today_rank_in_candidates": 20,
-        "today_seal_ratio_pct": 3.46,
-        "today_turnover_rate": 31.55,
-        "today_broken_count": 8,
-        "today_first_seal_time": "09:25:00",
-        "today_factor_breakdown": {
-          "consecutive_board_sentiment": {
-            "score": 48.0,
-            "weight": 0.35,
-            "weighted_score": 16.8,
-            "consecutive_boards": 6,
-            "base_board_score": 60.0,
-            "decay_factor": 0.5,
-            "sentiment_state": "主升/强势期",
-            "sentiment_adjustment": 18.0,
-            "is_spatial_leader": true
-          },
-          "seal_strength": {
-            "score": 44.73,
-            "weight": 0.15,
-            "weighted_score": 6.71,
-            "seal_ratio": 0.0346,
-            "first_seal_time": "09:25:00"
-          },
-          "chip_structure": {
-            "score": 18.4,
-            "weight": 0.25,
-            "weighted_score": 4.6,
-            "turnover_rate": 31.55,
-            "high_60d_breakout": false,
-            "broken_count": 8
-          },
-          "sector_resonance": {
-            "score": 95.0,
-            "weight": 0.25,
-            "weighted_score": 23.75,
-            "sector_name": "酒店餐饮",
-            "sector_zt_count": 1,
-            "has_true_resonance": false,
-            "is_overcrowded": false,
-            "is_solo_zone": true
-          }
-        },
-        "pnl_amount": null,
-        "pnl_pct": null,
-        "outcome": "WATCHLIST_ONLY",
-        "outcome_cn": "未建仓候选 / 仅作复盘",
-        "still_holding": false,
-        "exit_logs": null
-      },
-      {
-        "code": "000888",
-        "name": "峨眉山Ａ",
-        "sector": "旅游及景",
-        "prev_day_quant_score": 88.69,
-        "prev_day_rank": 2,
-        "prev_day_factor_breakdown": {
-          "consecutive_board_sentiment": {
-            "score": 90.0,
-            "weight": 0.35,
-            "weighted_score": 31.5,
-            "consecutive_boards": 3,
-            "base_board_score": 90.0,
-            "decay_factor": 1.0,
-            "sentiment_state": "主升/强势期",
-            "sentiment_adjustment": 0.0,
-            "is_spatial_leader": false
-          },
-          "seal_strength": {
-            "score": 95.91,
-            "weight": 0.15,
-            "weighted_score": 14.39,
-            "seal_ratio": 0.8933,
-            "first_seal_time": "09:25:00"
-          },
-          "chip_structure": {
-            "score": 83.2,
-            "weight": 0.25,
-            "weighted_score": 20.8,
-            "turnover_rate": 3.33,
-            "high_60d_breakout": true,
-            "broken_count": 0
-          },
-          "sector_resonance": {
-            "score": 88.0,
-            "weight": 0.25,
-            "weighted_score": 22.0,
-            "sector_name": "旅游及景",
-            "sector_zt_count": 3,
-            "has_true_resonance": true,
-            "is_overcrowded": false,
-            "is_solo_zone": false
-          }
-        },
-        "prev_day_consecutive_boards": 3,
-        "prev_day_close_price": 14.42,
-        "buy_price": null,
-        "buy_reason": "2026-12-11 TOP2 候选 (量化88.69分)，未进入实际建仓记录，仅用于候选表现复盘",
-        "from_portfolio_buy": false,
-        "today_close_price": null,
-        "today_change_pct": null,
-        "today_consecutive_boards": null,
-        "today_rank_in_candidates": null,
-        "today_seal_ratio_pct": null,
-        "today_turnover_rate": null,
-        "today_broken_count": null,
-        "today_first_seal_time": null,
-        "today_factor_breakdown": null,
-        "pnl_amount": null,
-        "pnl_pct": null,
-        "outcome": "WATCHLIST_ONLY",
-        "outcome_cn": "未建仓候选 / 仅作复盘",
-        "still_holding": false,
-        "exit_logs": null
-      },
-      {
-        "code": "600712",
-        "name": "南宁百货",
-        "sector": "一般零售",
-        "prev_day_quant_score": 71.73,
-        "prev_day_rank": 3,
-        "prev_day_factor_breakdown": {
-          "consecutive_board_sentiment": {
-            "score": 64.0,
-            "weight": 0.35,
-            "weighted_score": 22.4,
-            "consecutive_boards": 2,
-            "base_board_score": 64.0,
-            "decay_factor": 1.0,
-            "sentiment_state": "主升/强势期",
-            "sentiment_adjustment": 0.0,
-            "is_spatial_leader": false
-          },
-          "seal_strength": {
-            "score": 56.82,
-            "weight": 0.15,
-            "weighted_score": 8.52,
-            "seal_ratio": 0.1948,
-            "first_seal_time": "10:36:53"
-          },
-          "chip_structure": {
-            "score": 75.23,
-            "weight": 0.25,
-            "weighted_score": 18.81,
-            "turnover_rate": 13.3,
-            "high_60d_breakout": false,
-            "broken_count": 0
-          },
-          "sector_resonance": {
-            "score": 88.0,
-            "weight": 0.25,
-            "weighted_score": 22.0,
-            "sector_name": "一般零售",
-            "sector_zt_count": 3,
-            "has_true_resonance": true,
-            "is_overcrowded": false,
-            "is_solo_zone": false
-          }
-        },
-        "prev_day_consecutive_boards": 2,
-        "prev_day_close_price": 5.12,
-        "buy_price": null,
-        "buy_reason": "2026-12-11 TOP3 候选 (量化71.73分)，未进入实际建仓记录，仅用于候选表现复盘",
-        "from_portfolio_buy": false,
-        "today_close_price": null,
-        "today_change_pct": null,
-        "today_consecutive_boards": null,
-        "today_rank_in_candidates": null,
-        "today_seal_ratio_pct": null,
-        "today_turnover_rate": null,
-        "today_broken_count": null,
-        "today_first_seal_time": null,
-        "today_factor_breakdown": null,
-        "pnl_amount": null,
-        "pnl_pct": null,
-        "outcome": "WATCHLIST_ONLY",
-        "outcome_cn": "未建仓候选 / 仅作复盘",
-        "still_holding": false,
-        "exit_logs": null
-      },
-      {
-        "code": "600797",
-        "name": "浙大网新",
-        "sector": "IT服务Ⅱ",
-        "prev_day_quant_score": 71.26,
-        "prev_day_rank": 4,
-        "prev_day_factor_breakdown": {
-          "consecutive_board_sentiment": {
-            "score": 64.0,
-            "weight": 0.35,
-            "weighted_score": 22.4,
-            "consecutive_boards": 2,
-            "base_board_score": 64.0,
-            "decay_factor": 1.0,
-            "sentiment_state": "主升/强势期",
-            "sentiment_adjustment": 0.0,
-            "is_spatial_leader": false
-          },
-          "seal_strength": {
-            "score": 55.18,
-            "weight": 0.15,
-            "weighted_score": 8.28,
-            "seal_ratio": 0.1289,
-            "first_seal_time": "09:49:13"
-          },
-          "chip_structure": {
-            "score": 74.33,
-            "weight": 0.25,
-            "weighted_score": 18.58,
-            "turnover_rate": 14.24,
-            "high_60d_breakout": false,
-            "broken_count": 0
-          },
-          "sector_resonance": {
-            "score": 88.0,
-            "weight": 0.25,
-            "weighted_score": 22.0,
-            "sector_name": "IT服务Ⅱ",
-            "sector_zt_count": 3,
-            "has_true_resonance": true,
-            "is_overcrowded": false,
-            "is_solo_zone": false
-          }
-        },
-        "prev_day_consecutive_boards": 2,
-        "prev_day_close_price": 8.13,
-        "buy_price": null,
-        "buy_reason": "2026-12-11 TOP4 候选 (量化71.26分)，未进入实际建仓记录，仅用于候选表现复盘",
-        "from_portfolio_buy": false,
-        "today_close_price": 8.94,
-        "today_change_pct": 9.96,
-        "today_consecutive_boards": 3,
-        "today_rank_in_candidates": 2,
-        "today_seal_ratio_pct": 567.47,
-        "today_turnover_rate": 1.72,
-        "today_broken_count": 0,
-        "today_first_seal_time": "09:25:00",
-        "today_factor_breakdown": {
-          "consecutive_board_sentiment": {
-            "score": 90.0,
-            "weight": 0.35,
-            "weighted_score": 31.5,
-            "consecutive_boards": 3,
-            "base_board_score": 90.0,
-            "decay_factor": 1.0,
-            "sentiment_state": "主升/强势期",
-            "sentiment_adjustment": 0.0,
-            "is_spatial_leader": false
-          },
-          "seal_strength": {
-            "score": 100.0,
-            "weight": 0.15,
-            "weighted_score": 15.0,
-            "seal_ratio": 5.6747,
-            "first_seal_time": "09:25:00"
-          },
-          "chip_structure": {
-            "score": 66.4,
-            "weight": 0.25,
-            "weighted_score": 16.6,
-            "turnover_rate": 1.72,
-            "high_60d_breakout": true,
-            "broken_count": 0
-          },
-          "sector_resonance": {
-            "score": 55.0,
-            "weight": 0.25,
-            "weighted_score": 13.75,
-            "sector_name": "IT服务Ⅱ",
-            "sector_zt_count": 2,
-            "has_true_resonance": false,
-            "is_overcrowded": false,
-            "is_solo_zone": true
-          }
-        },
-        "pnl_amount": null,
-        "pnl_pct": null,
-        "outcome": "WATCHLIST_ONLY",
-        "outcome_cn": "未建仓候选 / 仅作复盘",
-        "still_holding": false,
-        "exit_logs": null
-      },
-      {
-        "code": "002017",
-        "name": "东信和平",
-        "sector": "通信设备",
-        "prev_day_quant_score": 69.09,
-        "prev_day_rank": 5,
-        "prev_day_factor_breakdown": {
-          "consecutive_board_sentiment": {
-            "score": 90.0,
-            "weight": 0.35,
-            "weighted_score": 31.5,
-            "consecutive_boards": 3,
-            "base_board_score": 90.0,
-            "decay_factor": 1.0,
-            "sentiment_state": "主升/强势期",
-            "sentiment_adjustment": 0.0,
-            "is_spatial_leader": false
-          },
-          "seal_strength": {
-            "score": 60.45,
-            "weight": 0.15,
-            "weighted_score": 9.07,
-            "seal_ratio": 0.1182,
-            "first_seal_time": "09:40:51"
-          },
-          "chip_structure": {
-            "score": 59.08,
-            "weight": 0.25,
-            "weighted_score": 14.77,
-            "turnover_rate": 13.46,
-            "high_60d_breakout": false,
-            "broken_count": 1
-          },
-          "sector_resonance": {
-            "score": 55.0,
-            "weight": 0.25,
-            "weighted_score": 13.75,
-            "sector_name": "通信设备",
-            "sector_zt_count": 1,
-            "has_true_resonance": false,
-            "is_overcrowded": false,
-            "is_solo_zone": true
-          }
-        },
-        "prev_day_consecutive_boards": 3,
-        "prev_day_close_price": 17.38,
-        "buy_price": null,
-        "buy_reason": "2026-12-11 TOP5 候选 (量化69.09分)，未进入实际建仓记录，仅用于候选表现复盘",
-        "from_portfolio_buy": false,
-        "today_close_price": null,
-        "today_change_pct": null,
-        "today_consecutive_boards": null,
-        "today_rank_in_candidates": null,
-        "today_seal_ratio_pct": null,
-        "today_turnover_rate": null,
-        "today_broken_count": null,
-        "today_first_seal_time": null,
-        "today_factor_breakdown": null,
-        "pnl_amount": null,
-        "pnl_pct": null,
-        "outcome": "WATCHLIST_ONLY",
-        "outcome_cn": "未建仓候选 / 仅作复盘",
-        "still_holding": false,
-        "exit_logs": null
-      },
-      {
         "code": "603370",
         "name": "华新精科",
         "sector": "电机Ⅱ",
-        "prev_day_quant_score": 68.57,
-        "prev_day_rank": 6,
+        "prev_day_quant_score": 79.95,
+        "prev_day_rank": 1,
         "prev_day_factor_breakdown": {
-          "consecutive_board_sentiment": {
-            "score": 90.0,
-            "weight": 0.35,
-            "weighted_score": 31.5,
-            "consecutive_boards": 3,
-            "base_board_score": 90.0,
-            "decay_factor": 1.0,
-            "sentiment_state": "主升/强势期",
-            "sentiment_adjustment": 0.0,
-            "is_spatial_leader": false
-          },
-          "seal_strength": {
-            "score": 75.45,
-            "weight": 0.15,
-            "weighted_score": 11.32,
-            "seal_ratio": 0.1909,
-            "first_seal_time": "09:30:03"
-          },
-          "chip_structure": {
-            "score": 48.0,
-            "weight": 0.25,
-            "weighted_score": 12.0,
-            "turnover_rate": 12.5,
-            "high_60d_breakout": false,
-            "broken_count": 2
-          },
-          "sector_resonance": {
-            "score": 55.0,
-            "weight": 0.25,
-            "weighted_score": 13.75,
-            "sector_name": "电机Ⅱ",
-            "sector_zt_count": 1,
-            "has_true_resonance": false,
-            "is_overcrowded": false,
-            "is_solo_zone": true
-          }
-        },
-        "prev_day_consecutive_boards": 3,
-        "prev_day_close_price": 30.23,
-        "buy_price": null,
-        "buy_reason": "2026-12-11 TOP6 候选 (量化68.57分)，未进入实际建仓记录，仅用于候选表现复盘",
-        "from_portfolio_buy": false,
-        "today_close_price": 33.25,
-        "today_change_pct": 9.99,
-        "today_consecutive_boards": 4,
-        "today_rank_in_candidates": 1,
-        "today_seal_ratio_pct": 51.63,
-        "today_turnover_rate": 6.09,
-        "today_broken_count": 0,
-        "today_first_seal_time": "09:30:06",
-        "today_factor_breakdown": {
           "consecutive_board_sentiment": {
             "score": 84.0,
             "weight": 0.35,
@@ -523,61 +73,10 @@
             "is_solo_zone": true
           }
         },
-        "pnl_amount": null,
-        "pnl_pct": null,
-        "outcome": "WATCHLIST_ONLY",
-        "outcome_cn": "未建仓候选 / 仅作复盘",
-        "still_holding": false,
-        "exit_logs": null
-      },
-      {
-        "code": "603091",
-        "name": "众鑫股份",
-        "sector": "包装印刷",
-        "prev_day_quant_score": 68.27,
-        "prev_day_rank": 7,
-        "prev_day_factor_breakdown": {
-          "consecutive_board_sentiment": {
-            "score": 42.0,
-            "weight": 0.35,
-            "weighted_score": 14.7,
-            "consecutive_boards": 1,
-            "base_board_score": 42.0,
-            "decay_factor": 1.0,
-            "sentiment_state": "主升/强势期",
-            "sentiment_adjustment": 0.0,
-            "is_spatial_leader": false
-          },
-          "seal_strength": {
-            "score": 71.82,
-            "weight": 0.15,
-            "weighted_score": 10.77,
-            "seal_ratio": 0.3588,
-            "first_seal_time": "13:25:46"
-          },
-          "chip_structure": {
-            "score": 83.2,
-            "weight": 0.25,
-            "weighted_score": 20.8,
-            "turnover_rate": 4.6,
-            "high_60d_breakout": true,
-            "broken_count": 0
-          },
-          "sector_resonance": {
-            "score": 88.0,
-            "weight": 0.25,
-            "weighted_score": 22.0,
-            "sector_name": "包装印刷",
-            "sector_zt_count": 4,
-            "has_true_resonance": true,
-            "is_overcrowded": false,
-            "is_solo_zone": false
-          }
-        },
-        "prev_day_consecutive_boards": 1,
-        "prev_day_close_price": 43.71,
+        "prev_day_consecutive_boards": 4,
+        "prev_day_close_price": 33.25,
         "buy_price": null,
-        "buy_reason": "2026-12-11 TOP7 候选 (量化68.27分)，未进入实际建仓记录，仅用于候选表现复盘",
+        "buy_reason": "2026-12-14 TOP1 候选 (量化79.95分)，未进入实际建仓记录，仅用于候选表现复盘",
         "from_portfolio_buy": false,
         "today_close_price": null,
         "today_change_pct": null,
@@ -596,11 +95,141 @@
         "exit_logs": null
       },
       {
-        "code": "002696",
-        "name": "百洋股份",
-        "sector": "饲料",
-        "prev_day_quant_score": 66.09,
-        "prev_day_rank": 8,
+        "code": "600797",
+        "name": "浙大网新",
+        "sector": "IT服务Ⅱ",
+        "prev_day_quant_score": 76.85,
+        "prev_day_rank": 2,
+        "prev_day_factor_breakdown": {
+          "consecutive_board_sentiment": {
+            "score": 90.0,
+            "weight": 0.35,
+            "weighted_score": 31.5,
+            "consecutive_boards": 3,
+            "base_board_score": 90.0,
+            "decay_factor": 1.0,
+            "sentiment_state": "主升/强势期",
+            "sentiment_adjustment": 0.0,
+            "is_spatial_leader": false
+          },
+          "seal_strength": {
+            "score": 100.0,
+            "weight": 0.15,
+            "weighted_score": 15.0,
+            "seal_ratio": 5.6747,
+            "first_seal_time": "09:25:00"
+          },
+          "chip_structure": {
+            "score": 66.4,
+            "weight": 0.25,
+            "weighted_score": 16.6,
+            "turnover_rate": 1.72,
+            "high_60d_breakout": true,
+            "broken_count": 0
+          },
+          "sector_resonance": {
+            "score": 55.0,
+            "weight": 0.25,
+            "weighted_score": 13.75,
+            "sector_name": "IT服务Ⅱ",
+            "sector_zt_count": 2,
+            "has_true_resonance": false,
+            "is_overcrowded": false,
+            "is_solo_zone": true
+          }
+        },
+        "prev_day_consecutive_boards": 3,
+        "prev_day_close_price": 8.94,
+        "buy_price": null,
+        "buy_reason": "2026-12-14 TOP2 候选 (量化76.85分)，未进入实际建仓记录，仅用于候选表现复盘",
+        "from_portfolio_buy": false,
+        "today_close_price": null,
+        "today_change_pct": null,
+        "today_consecutive_boards": null,
+        "today_rank_in_candidates": null,
+        "today_seal_ratio_pct": null,
+        "today_turnover_rate": null,
+        "today_broken_count": null,
+        "today_first_seal_time": null,
+        "today_factor_breakdown": null,
+        "pnl_amount": null,
+        "pnl_pct": null,
+        "outcome": "WATCHLIST_ONLY",
+        "outcome_cn": "未建仓候选 / 仅作复盘",
+        "still_holding": false,
+        "exit_logs": null
+      },
+      {
+        "code": "603191",
+        "name": "望变电气",
+        "sector": "电网设备",
+        "prev_day_quant_score": 70.65,
+        "prev_day_rank": 3,
+        "prev_day_factor_breakdown": {
+          "consecutive_board_sentiment": {
+            "score": 90.0,
+            "weight": 0.35,
+            "weighted_score": 31.5,
+            "consecutive_boards": 3,
+            "base_board_score": 90.0,
+            "decay_factor": 1.0,
+            "sentiment_state": "主升/强势期",
+            "sentiment_adjustment": 0.0,
+            "is_spatial_leader": false
+          },
+          "seal_strength": {
+            "score": 14.630000000000003,
+            "weight": 0.15,
+            "weighted_score": 2.19,
+            "seal_ratio": 0.0711,
+            "first_seal_time": "09:49:09"
+          },
+          "chip_structure": {
+            "score": 59.83,
+            "weight": 0.25,
+            "weighted_score": 14.96,
+            "turnover_rate": 12.68,
+            "high_60d_breakout": false,
+            "broken_count": 1
+          },
+          "sector_resonance": {
+            "score": 88.0,
+            "weight": 0.25,
+            "weighted_score": 22.0,
+            "sector_name": "电网设备",
+            "sector_zt_count": 3,
+            "has_true_resonance": true,
+            "is_overcrowded": false,
+            "is_solo_zone": false
+          }
+        },
+        "prev_day_consecutive_boards": 3,
+        "prev_day_close_price": 13.53,
+        "buy_price": null,
+        "buy_reason": "2026-12-14 TOP3 候选 (量化70.65分)，未进入实际建仓记录，仅用于候选表现复盘",
+        "from_portfolio_buy": false,
+        "today_close_price": null,
+        "today_change_pct": null,
+        "today_consecutive_boards": null,
+        "today_rank_in_candidates": null,
+        "today_seal_ratio_pct": null,
+        "today_turnover_rate": null,
+        "today_broken_count": null,
+        "today_first_seal_time": null,
+        "today_factor_breakdown": null,
+        "pnl_amount": null,
+        "pnl_pct": null,
+        "outcome": "WATCHLIST_ONLY",
+        "outcome_cn": "未建仓候选 / 仅作复盘",
+        "still_holding": false,
+        "exit_logs": null
+      },
+      {
+        "code": "000818",
+        "name": "航锦科技",
+        "sector": "化学原料",
+        "prev_day_quant_score": 66.56,
+        "prev_day_rank": 4,
         "prev_day_factor_breakdown": {
           "consecutive_board_sentiment": {
             "score": 64.0,
@@ -614,25 +243,25 @@
             "is_spatial_leader": false
           },
           "seal_strength": {
-            "score": 83.64,
+            "score": 92.1,
             "weight": 0.15,
-            "weighted_score": 12.55,
-            "seal_ratio": 0.2237,
-            "first_seal_time": "09:45:15"
+            "weighted_score": 13.81,
+            "seal_ratio": 0.7737,
+            "first_seal_time": "09:25:00"
           },
           "chip_structure": {
-            "score": 69.56,
+            "score": 66.4,
             "weight": 0.25,
-            "weighted_score": 17.39,
-            "turnover_rate": 16.14,
-            "high_60d_breakout": false,
+            "weighted_score": 16.6,
+            "turnover_rate": 2.24,
+            "high_60d_breakout": true,
             "broken_count": 0
           },
           "sector_resonance": {
             "score": 55.0,
             "weight": 0.25,
             "weighted_score": 13.75,
-            "sector_name": "饲料",
+            "sector_name": "化学原料",
             "sector_zt_count": 1,
             "has_true_resonance": false,
             "is_overcrowded": false,
@@ -640,9 +269,306 @@
           }
         },
         "prev_day_consecutive_boards": 2,
-        "prev_day_close_price": 7.77,
+        "prev_day_close_price": 11.35,
         "buy_price": null,
-        "buy_reason": "2026-12-11 TOP8 候选 (量化66.09分)，未进入实际建仓记录，仅用于候选表现复盘",
+        "buy_reason": "2026-12-14 TOP4 候选 (量化66.56分)，未进入实际建仓记录，仅用于候选表现复盘",
+        "from_portfolio_buy": false,
+        "today_close_price": null,
+        "today_change_pct": null,
+        "today_consecutive_boards": null,
+        "today_rank_in_candidates": null,
+        "today_seal_ratio_pct": null,
+        "today_turnover_rate": null,
+        "today_broken_count": null,
+        "today_first_seal_time": null,
+        "today_factor_breakdown": null,
+        "pnl_amount": null,
+        "pnl_pct": null,
+        "outcome": "WATCHLIST_ONLY",
+        "outcome_cn": "未建仓候选 / 仅作复盘",
+        "still_holding": false,
+        "exit_logs": null
+      },
+      {
+        "code": "001230",
+        "name": "劲旅环境",
+        "sector": "环境治理",
+        "prev_day_quant_score": 65.64,
+        "prev_day_rank": 5,
+        "prev_day_factor_breakdown": {
+          "consecutive_board_sentiment": {
+            "score": 64.0,
+            "weight": 0.35,
+            "weighted_score": 22.4,
+            "consecutive_boards": 2,
+            "base_board_score": 64.0,
+            "decay_factor": 1.0,
+            "sentiment_state": "主升/强势期",
+            "sentiment_adjustment": 0.0,
+            "is_spatial_leader": false
+          },
+          "seal_strength": {
+            "score": 93.68,
+            "weight": 0.15,
+            "weighted_score": 14.05,
+            "seal_ratio": 1.7122,
+            "first_seal_time": "09:32:21"
+          },
+          "chip_structure": {
+            "score": 61.76,
+            "weight": 0.25,
+            "weighted_score": 15.44,
+            "turnover_rate": 10.67,
+            "high_60d_breakout": true,
+            "broken_count": 2
+          },
+          "sector_resonance": {
+            "score": 55.0,
+            "weight": 0.25,
+            "weighted_score": 13.75,
+            "sector_name": "环境治理",
+            "sector_zt_count": 2,
+            "has_true_resonance": false,
+            "is_overcrowded": false,
+            "is_solo_zone": true
+          }
+        },
+        "prev_day_consecutive_boards": 2,
+        "prev_day_close_price": 16.21,
+        "buy_price": null,
+        "buy_reason": "2026-12-14 TOP5 候选 (量化65.64分)，未进入实际建仓记录，仅用于候选表现复盘",
+        "from_portfolio_buy": false,
+        "today_close_price": null,
+        "today_change_pct": null,
+        "today_consecutive_boards": null,
+        "today_rank_in_candidates": null,
+        "today_seal_ratio_pct": null,
+        "today_turnover_rate": null,
+        "today_broken_count": null,
+        "today_first_seal_time": null,
+        "today_factor_breakdown": null,
+        "pnl_amount": null,
+        "pnl_pct": null,
+        "outcome": "WATCHLIST_ONLY",
+        "outcome_cn": "未建仓候选 / 仅作复盘",
+        "still_holding": false,
+        "exit_logs": null
+      },
+      {
+        "code": "600396",
+        "name": "华电辽能",
+        "sector": "电力",
+        "prev_day_quant_score": 61.56,
+        "prev_day_rank": 6,
+        "prev_day_factor_breakdown": {
+          "consecutive_board_sentiment": {
+            "score": 64.0,
+            "weight": 0.35,
+            "weighted_score": 22.4,
+            "consecutive_boards": 2,
+            "base_board_score": 64.0,
+            "decay_factor": 1.0,
+            "sentiment_state": "主升/强势期",
+            "sentiment_adjustment": 0.0,
+            "is_spatial_leader": false
+          },
+          "seal_strength": {
+            "score": 73.05,
+            "weight": 0.15,
+            "weighted_score": 10.96,
+            "seal_ratio": 0.3078,
+            "first_seal_time": "09:46:32"
+          },
+          "chip_structure": {
+            "score": 82.79,
+            "weight": 0.25,
+            "weighted_score": 20.7,
+            "turnover_rate": 7.07,
+            "high_60d_breakout": false,
+            "broken_count": 0
+          },
+          "sector_resonance": {
+            "score": 30.0,
+            "weight": 0.25,
+            "weighted_score": 7.5,
+            "sector_name": "电力",
+            "sector_zt_count": 8,
+            "has_true_resonance": true,
+            "is_overcrowded": true,
+            "is_solo_zone": false
+          }
+        },
+        "prev_day_consecutive_boards": 2,
+        "prev_day_close_price": 10.13,
+        "buy_price": null,
+        "buy_reason": "2026-12-14 TOP6 候选 (量化61.56分)，未进入实际建仓记录，仅用于候选表现复盘",
+        "from_portfolio_buy": false,
+        "today_close_price": null,
+        "today_change_pct": null,
+        "today_consecutive_boards": null,
+        "today_rank_in_candidates": null,
+        "today_seal_ratio_pct": null,
+        "today_turnover_rate": null,
+        "today_broken_count": null,
+        "today_first_seal_time": null,
+        "today_factor_breakdown": null,
+        "pnl_amount": null,
+        "pnl_pct": null,
+        "outcome": "WATCHLIST_ONLY",
+        "outcome_cn": "未建仓候选 / 仅作复盘",
+        "still_holding": false,
+        "exit_logs": null
+      },
+      {
+        "code": "600719",
+        "name": "大连热电",
+        "sector": "电力",
+        "prev_day_quant_score": 61.03,
+        "prev_day_rank": 7,
+        "prev_day_factor_breakdown": {
+          "consecutive_board_sentiment": {
+            "score": 64.0,
+            "weight": 0.35,
+            "weighted_score": 22.4,
+            "consecutive_boards": 2,
+            "base_board_score": 64.0,
+            "decay_factor": 1.0,
+            "sentiment_state": "主升/强势期",
+            "sentiment_adjustment": 0.0,
+            "is_spatial_leader": false
+          },
+          "seal_strength": {
+            "score": 96.84,
+            "weight": 0.15,
+            "weighted_score": 14.53,
+            "seal_ratio": 2.1641,
+            "first_seal_time": "09:25:01"
+          },
+          "chip_structure": {
+            "score": 66.4,
+            "weight": 0.25,
+            "weighted_score": 16.6,
+            "turnover_rate": 1.26,
+            "high_60d_breakout": true,
+            "broken_count": 0
+          },
+          "sector_resonance": {
+            "score": 30.0,
+            "weight": 0.25,
+            "weighted_score": 7.5,
+            "sector_name": "电力",
+            "sector_zt_count": 8,
+            "has_true_resonance": true,
+            "is_overcrowded": true,
+            "is_solo_zone": false
+          }
+        },
+        "prev_day_consecutive_boards": 2,
+        "prev_day_close_price": 6.78,
+        "buy_price": null,
+        "buy_reason": "2026-12-14 TOP7 候选 (量化61.03分)，未进入实际建仓记录，仅用于候选表现复盘",
+        "from_portfolio_buy": false,
+        "today_close_price": 7.46,
+        "today_change_pct": 10.03,
+        "today_consecutive_boards": 3,
+        "today_rank_in_candidates": 2,
+        "today_seal_ratio_pct": 129.8,
+        "today_turnover_rate": 2.77,
+        "today_broken_count": 0,
+        "today_first_seal_time": "09:25:02",
+        "today_factor_breakdown": {
+          "consecutive_board_sentiment": {
+            "score": 60.0,
+            "weight": 0.35,
+            "weighted_score": 21.0,
+            "consecutive_boards": 3,
+            "base_board_score": 90.0,
+            "decay_factor": 1.0,
+            "sentiment_state": "退潮/弱势期",
+            "sentiment_adjustment": -30.0,
+            "is_spatial_leader": true
+          },
+          "seal_strength": {
+            "score": 97.27,
+            "weight": 0.15,
+            "weighted_score": 14.59,
+            "seal_ratio": 1.298,
+            "first_seal_time": "09:25:02"
+          },
+          "chip_structure": {
+            "score": 66.4,
+            "weight": 0.25,
+            "weighted_score": 16.6,
+            "turnover_rate": 2.77,
+            "high_60d_breakout": true,
+            "broken_count": 0
+          },
+          "sector_resonance": {
+            "score": 95.0,
+            "weight": 0.25,
+            "weighted_score": 23.75,
+            "sector_name": "电力",
+            "sector_zt_count": 2,
+            "has_true_resonance": true,
+            "is_overcrowded": false,
+            "is_solo_zone": true
+          }
+        },
+        "pnl_amount": null,
+        "pnl_pct": null,
+        "outcome": "WATCHLIST_ONLY",
+        "outcome_cn": "未建仓候选 / 仅作复盘",
+        "still_holding": false,
+        "exit_logs": null
+      },
+      {
+        "code": "001201",
+        "name": "东瑞股份",
+        "sector": "养殖业",
+        "prev_day_quant_score": 60.62,
+        "prev_day_rank": 8,
+        "prev_day_factor_breakdown": {
+          "consecutive_board_sentiment": {
+            "score": 42.0,
+            "weight": 0.35,
+            "weighted_score": 14.7,
+            "consecutive_boards": 1,
+            "base_board_score": 42.0,
+            "decay_factor": 1.0,
+            "sentiment_state": "主升/强势期",
+            "sentiment_adjustment": 0.0,
+            "is_spatial_leader": false
+          },
+          "seal_strength": {
+            "score": 79.47,
+            "weight": 0.15,
+            "weighted_score": 11.92,
+            "seal_ratio": 0.266,
+            "first_seal_time": "09:37:42"
+          },
+          "chip_structure": {
+            "score": 80.98,
+            "weight": 0.25,
+            "weighted_score": 20.25,
+            "turnover_rate": 5.19,
+            "high_60d_breakout": false,
+            "broken_count": 0
+          },
+          "sector_resonance": {
+            "score": 55.0,
+            "weight": 0.25,
+            "weighted_score": 13.75,
+            "sector_name": "养殖业",
+            "sector_zt_count": 1,
+            "has_true_resonance": false,
+            "is_overcrowded": false,
+            "is_solo_zone": true
+          }
+        },
+        "prev_day_consecutive_boards": 1,
+        "prev_day_close_price": 22.28,
+        "buy_price": null,
+        "buy_reason": "2026-12-14 TOP8 候选 (量化60.62分)，未进入实际建仓记录，仅用于候选表现复盘",
         "from_portfolio_buy": false,
         "today_close_price": null,
         "today_change_pct": null,
@@ -663,519 +589,201 @@
     ]
   },
   "closed_positions_attribution": {
-    "attribution_date": "2026-12-14",
+    "attribution_date": "2026-12-15",
     "total_exits": 0,
     "loss_exit_count": 0,
     "items": []
   },
   "consecutive_board_success_analysis": {
-    "total_success": 8,
+    "total_success": 4,
     "items": [
-      {
-        "code": "000721",
-        "name": "西安饮食",
-        "sector": "酒店餐饮",
-        "prev_day_consecutive_boards": 5,
-        "today_consecutive_boards": 6,
-        "board_advancement": "5 → 6 连板",
-        "today_quant_score": 51.86,
-        "today_rank": 20,
-        "today_price": 10.05,
-        "today_change_pct": 9.96,
-        "today_amount": 1622689248.0,
-        "today_turnover_rate": 31.55,
-        "today_seal_ratio_pct": 3.46,
-        "today_first_seal_time": "09:25:00",
-        "today_last_seal_time": "14:45:54",
-        "today_broken_count": 8,
-        "today_institution_ratio_pct": null,
-        "factor_scores_today": {
-          "consecutive_board_sentiment": 48.0,
-          "seal_strength": 44.73,
-          "chip_structure": 18.4,
-          "sector_resonance": 95.0
-        },
-        "factor_details_today": {
-          "is_spatial_leader": true,
-          "sentiment_adjustment": 18.0,
-          "sentiment_state": "主升/强势期",
-          "seal_ratio": 0.0346,
-          "first_seal_time": "09:25:00",
-          "turnover_rate": 31.55,
-          "high_60d_breakout": false,
-          "broken_count": 8,
-          "sector_name": "酒店餐饮",
-          "sector_zt_count": 1,
-          "has_true_resonance": false
-        },
-        "verdict": "T-1 5 连板 → T 日 6 连板成功晋级（今日量化得分 51.86，排第 20 名）"
-      },
-      {
-        "code": "603370",
-        "name": "华新精科",
-        "sector": "电机Ⅱ",
-        "prev_day_consecutive_boards": 3,
-        "today_consecutive_boards": 4,
-        "board_advancement": "3 → 4 连板",
-        "today_quant_score": 79.95,
-        "today_rank": 1,
-        "today_price": 33.25,
-        "today_change_pct": 9.99,
-        "today_amount": 169595328.0,
-        "today_turnover_rate": 6.09,
-        "today_seal_ratio_pct": 51.63,
-        "today_first_seal_time": "09:30:06",
-        "today_last_seal_time": "09:30:06",
-        "today_broken_count": 0,
-        "today_institution_ratio_pct": null,
-        "factor_scores_today": {
-          "consecutive_board_sentiment": 84.0,
-          "seal_strength": 88.95,
-          "chip_structure": 93.85,
-          "sector_resonance": 55.0
-        },
-        "factor_details_today": {
-          "is_spatial_leader": false,
-          "sentiment_adjustment": 0.0,
-          "sentiment_state": "主升/强势期",
-          "seal_ratio": 0.5163,
-          "first_seal_time": "09:30:06",
-          "turnover_rate": 6.09,
-          "high_60d_breakout": true,
-          "broken_count": 0,
-          "sector_name": "电机Ⅱ",
-          "sector_zt_count": 1,
-          "has_true_resonance": false
-        },
-        "verdict": "T-1 3 连板 → T 日 4 连板成功晋级（今日量化得分 79.95，排第 1 名）"
-      },
-      {
-        "code": "600797",
-        "name": "浙大网新",
-        "sector": "IT服务Ⅱ",
-        "prev_day_consecutive_boards": 2,
-        "today_consecutive_boards": 3,
-        "board_advancement": "2 → 3 连板",
-        "today_quant_score": 76.85,
-        "today_rank": 2,
-        "today_price": 8.94,
-        "today_change_pct": 9.96,
-        "today_amount": 157960583.0,
-        "today_turnover_rate": 1.72,
-        "today_seal_ratio_pct": 567.47,
-        "today_first_seal_time": "09:25:00",
-        "today_last_seal_time": "09:25:00",
-        "today_broken_count": 0,
-        "today_institution_ratio_pct": null,
-        "factor_scores_today": {
-          "consecutive_board_sentiment": 90.0,
-          "seal_strength": 100.0,
-          "chip_structure": 66.4,
-          "sector_resonance": 55.0
-        },
-        "factor_details_today": {
-          "is_spatial_leader": false,
-          "sentiment_adjustment": 0.0,
-          "sentiment_state": "主升/强势期",
-          "seal_ratio": 5.6747,
-          "first_seal_time": "09:25:00",
-          "turnover_rate": 1.72,
-          "high_60d_breakout": true,
-          "broken_count": 0,
-          "sector_name": "IT服务Ⅱ",
-          "sector_zt_count": 2,
-          "has_true_resonance": false
-        },
-        "verdict": "T-1 2 连板 → T 日 3 连板成功晋级（今日量化得分 76.85，排第 2 名）"
-      },
-      {
-        "code": "603191",
-        "name": "望变电气",
-        "sector": "电网设备",
-        "prev_day_consecutive_boards": 2,
-        "today_consecutive_boards": 3,
-        "board_advancement": "2 → 3 连板",
-        "today_quant_score": 70.65,
-        "today_rank": 3,
-        "today_price": 13.53,
-        "today_change_pct": 10.0,
-        "today_amount": 539000960.0,
-        "today_turnover_rate": 12.68,
-        "today_seal_ratio_pct": 7.11,
-        "today_first_seal_time": "09:49:09",
-        "today_last_seal_time": "10:00:30",
-        "today_broken_count": 1,
-        "today_institution_ratio_pct": null,
-        "factor_scores_today": {
-          "consecutive_board_sentiment": 90.0,
-          "seal_strength": 14.630000000000003,
-          "chip_structure": 59.83,
-          "sector_resonance": 88.0
-        },
-        "factor_details_today": {
-          "is_spatial_leader": false,
-          "sentiment_adjustment": 0.0,
-          "sentiment_state": "主升/强势期",
-          "seal_ratio": 0.0711,
-          "first_seal_time": "09:49:09",
-          "turnover_rate": 12.68,
-          "high_60d_breakout": false,
-          "broken_count": 1,
-          "sector_name": "电网设备",
-          "sector_zt_count": 3,
-          "has_true_resonance": true
-        },
-        "verdict": "T-1 2 连板 → T 日 3 连板成功晋级（今日量化得分 70.65，排第 3 名）"
-      },
-      {
-        "code": "605179",
-        "name": "一鸣食品",
-        "sector": "饮料乳品",
-        "prev_day_consecutive_boards": 2,
-        "today_consecutive_boards": 3,
-        "board_advancement": "2 → 3 连板",
-        "today_quant_score": 58.98,
-        "today_rank": 12,
-        "today_price": 26.08,
-        "today_change_pct": 10.0,
-        "today_amount": 1186523680.0,
-        "today_turnover_rate": 11.56,
-        "today_seal_ratio_pct": 0.96,
-        "today_first_seal_time": "09:39:32",
-        "today_last_seal_time": "14:55:47",
-        "today_broken_count": 2,
-        "today_institution_ratio_pct": null,
-        "factor_scores_today": {
-          "consecutive_board_sentiment": 90.0,
-          "seal_strength": 10.0,
-          "chip_structure": 48.9,
-          "sector_resonance": 55.0
-        },
-        "factor_details_today": {
-          "is_spatial_leader": false,
-          "sentiment_adjustment": 0.0,
-          "sentiment_state": "主升/强势期",
-          "seal_ratio": 0.0096,
-          "first_seal_time": "09:39:32",
-          "turnover_rate": 11.56,
-          "high_60d_breakout": false,
-          "broken_count": 2,
-          "sector_name": "饮料乳品",
-          "sector_zt_count": 1,
-          "has_true_resonance": false
-        },
-        "verdict": "T-1 2 连板 → T 日 3 连板成功晋级（今日量化得分 58.98，排第 12 名）"
-      },
-      {
-        "code": "001230",
-        "name": "劲旅环境",
-        "sector": "环境治理",
-        "prev_day_consecutive_boards": 1,
-        "today_consecutive_boards": 2,
-        "board_advancement": "1 → 2 连板",
-        "today_quant_score": 65.64,
-        "today_rank": 5,
-        "today_price": 16.21,
-        "today_change_pct": 9.97,
-        "today_amount": 189751259.0,
-        "today_turnover_rate": 10.67,
-        "today_seal_ratio_pct": 171.22,
-        "today_first_seal_time": "09:32:21",
-        "today_last_seal_time": "09:33:51",
-        "today_broken_count": 2,
-        "today_institution_ratio_pct": null,
-        "factor_scores_today": {
-          "consecutive_board_sentiment": 64.0,
-          "seal_strength": 93.68,
-          "chip_structure": 61.76,
-          "sector_resonance": 55.0
-        },
-        "factor_details_today": {
-          "is_spatial_leader": false,
-          "sentiment_adjustment": 0.0,
-          "sentiment_state": "主升/强势期",
-          "seal_ratio": 1.7122,
-          "first_seal_time": "09:32:21",
-          "turnover_rate": 10.67,
-          "high_60d_breakout": true,
-          "broken_count": 2,
-          "sector_name": "环境治理",
-          "sector_zt_count": 2,
-          "has_true_resonance": false
-        },
-        "verdict": "T-1 1 连板 → T 日 2 连板成功晋级（今日量化得分 65.64，排第 5 名）"
-      },
-      {
-        "code": "600396",
-        "name": "华电辽能",
-        "sector": "电力",
-        "prev_day_consecutive_boards": 1,
-        "today_consecutive_boards": 2,
-        "board_advancement": "1 → 2 连板",
-        "today_quant_score": 61.56,
-        "today_rank": 6,
-        "today_price": 10.13,
-        "today_change_pct": 9.99,
-        "today_amount": 1020487040.0,
-        "today_turnover_rate": 7.07,
-        "today_seal_ratio_pct": 30.78,
-        "today_first_seal_time": "09:46:32",
-        "today_last_seal_time": "09:46:32",
-        "today_broken_count": 0,
-        "today_institution_ratio_pct": null,
-        "factor_scores_today": {
-          "consecutive_board_sentiment": 64.0,
-          "seal_strength": 73.05,
-          "chip_structure": 82.79,
-          "sector_resonance": 30.0
-        },
-        "factor_details_today": {
-          "is_spatial_leader": false,
-          "sentiment_adjustment": 0.0,
-          "sentiment_state": "主升/强势期",
-          "seal_ratio": 0.3078,
-          "first_seal_time": "09:46:32",
-          "turnover_rate": 7.07,
-          "high_60d_breakout": false,
-          "broken_count": 0,
-          "sector_name": "电力",
-          "sector_zt_count": 8,
-          "has_true_resonance": true
-        },
-        "verdict": "T-1 1 连板 → T 日 2 连板成功晋级（今日量化得分 61.56，排第 6 名）"
-      },
       {
         "code": "600719",
         "name": "大连热电",
         "sector": "电力",
-        "prev_day_consecutive_boards": 1,
-        "today_consecutive_boards": 2,
-        "board_advancement": "1 → 2 连板",
-        "today_quant_score": 61.03,
-        "today_rank": 7,
-        "today_price": 6.78,
-        "today_change_pct": 10.06,
-        "today_amount": 34573932.0,
-        "today_turnover_rate": 1.26,
-        "today_seal_ratio_pct": 216.41,
-        "today_first_seal_time": "09:25:01",
-        "today_last_seal_time": "09:25:01",
+        "prev_day_consecutive_boards": 2,
+        "today_consecutive_boards": 3,
+        "board_advancement": "2 → 3 连板",
+        "today_quant_score": 75.94,
+        "today_rank": 2,
+        "today_price": 7.46,
+        "today_change_pct": 10.03,
+        "today_amount": 83501899.0,
+        "today_turnover_rate": 2.77,
+        "today_seal_ratio_pct": 129.8,
+        "today_first_seal_time": "09:25:02",
+        "today_last_seal_time": "09:25:02",
         "today_broken_count": 0,
         "today_institution_ratio_pct": null,
         "factor_scores_today": {
-          "consecutive_board_sentiment": 64.0,
-          "seal_strength": 96.84,
+          "consecutive_board_sentiment": 60.0,
+          "seal_strength": 97.27,
           "chip_structure": 66.4,
-          "sector_resonance": 30.0
+          "sector_resonance": 95.0
         },
         "factor_details_today": {
-          "is_spatial_leader": false,
-          "sentiment_adjustment": 0.0,
-          "sentiment_state": "主升/强势期",
-          "seal_ratio": 2.1641,
-          "first_seal_time": "09:25:01",
-          "turnover_rate": 1.26,
+          "is_spatial_leader": true,
+          "sentiment_adjustment": -30.0,
+          "sentiment_state": "退潮/弱势期",
+          "seal_ratio": 1.298,
+          "first_seal_time": "09:25:02",
+          "turnover_rate": 2.77,
           "high_60d_breakout": true,
           "broken_count": 0,
           "sector_name": "电力",
-          "sector_zt_count": 8,
+          "sector_zt_count": 2,
           "has_true_resonance": true
         },
-        "verdict": "T-1 1 连板 → T 日 2 连板成功晋级（今日量化得分 61.03，排第 7 名）"
+        "verdict": "T-1 2 连板 → T 日 3 连板成功晋级（今日量化得分 75.94，排第 2 名）"
+      },
+      {
+        "code": "001259",
+        "name": "利仁科技",
+        "sector": "小家电",
+        "prev_day_consecutive_boards": 1,
+        "today_consecutive_boards": 2,
+        "board_advancement": "1 → 2 连板",
+        "today_quant_score": 81.25,
+        "today_rank": 1,
+        "today_price": 40.67,
+        "today_change_pct": 10.01,
+        "today_amount": 25129617.0,
+        "today_turnover_rate": 1.3,
+        "today_seal_ratio_pct": 181.6,
+        "today_first_seal_time": "09:30:00",
+        "today_last_seal_time": "09:30:00",
+        "today_broken_count": 0,
+        "today_institution_ratio_pct": null,
+        "factor_scores_today": {
+          "consecutive_board_sentiment": 74.0,
+          "seal_strength": 100.0,
+          "chip_structure": 66.4,
+          "sector_resonance": 95.0
+        },
+        "factor_details_today": {
+          "is_spatial_leader": false,
+          "sentiment_adjustment": 10.0,
+          "sentiment_state": "退潮/弱势期",
+          "seal_ratio": 1.816,
+          "first_seal_time": "09:30:00",
+          "turnover_rate": 1.3,
+          "high_60d_breakout": true,
+          "broken_count": 0,
+          "sector_name": "小家电",
+          "sector_zt_count": 2,
+          "has_true_resonance": true
+        },
+        "verdict": "T-1 1 连板 → T 日 2 连板成功晋级（今日量化得分 81.25，排第 1 名）"
+      },
+      {
+        "code": "002364",
+        "name": "中恒电气",
+        "sector": "其他电源",
+        "prev_day_consecutive_boards": 1,
+        "today_consecutive_boards": 2,
+        "board_advancement": "1 → 2 连板",
+        "today_quant_score": 68.74,
+        "today_rank": 3,
+        "today_price": 26.0,
+        "today_change_pct": 9.98,
+        "today_amount": 2031702752.0,
+        "today_turnover_rate": 14.41,
+        "today_seal_ratio_pct": 7.44,
+        "today_first_seal_time": "11:19:24",
+        "today_last_seal_time": "11:19:24",
+        "today_broken_count": 0,
+        "today_institution_ratio_pct": null,
+        "factor_scores_today": {
+          "consecutive_board_sentiment": 74.0,
+          "seal_strength": 3.6400000000000006,
+          "chip_structure": 74.17,
+          "sector_resonance": 95.0
+        },
+        "factor_details_today": {
+          "is_spatial_leader": false,
+          "sentiment_adjustment": 10.0,
+          "sentiment_state": "退潮/弱势期",
+          "seal_ratio": 0.0744,
+          "first_seal_time": "11:19:24",
+          "turnover_rate": 14.41,
+          "high_60d_breakout": false,
+          "broken_count": 0,
+          "sector_name": "其他电源",
+          "sector_zt_count": 1,
+          "has_true_resonance": false
+        },
+        "verdict": "T-1 1 连板 → T 日 2 连板成功晋级（今日量化得分 68.74，排第 3 名）"
+      },
+      {
+        "code": "001212",
+        "name": "中旗新材",
+        "sector": "装修建材",
+        "prev_day_consecutive_boards": 1,
+        "today_consecutive_boards": 2,
+        "board_advancement": "1 → 2 连板",
+        "today_quant_score": 61.07,
+        "today_rank": 7,
+        "today_price": 29.71,
+        "today_change_pct": 10.0,
+        "today_amount": 573225216.0,
+        "today_turnover_rate": 11.25,
+        "today_seal_ratio_pct": 4.34,
+        "today_first_seal_time": "10:12:06",
+        "today_last_seal_time": "13:21:21",
+        "today_broken_count": 3,
+        "today_institution_ratio_pct": null,
+        "factor_scores_today": {
+          "consecutive_board_sentiment": 74.0,
+          "seal_strength": 7.450000000000003,
+          "chip_structure": 41.2,
+          "sector_resonance": 95.0
+        },
+        "factor_details_today": {
+          "is_spatial_leader": false,
+          "sentiment_adjustment": 10.0,
+          "sentiment_state": "退潮/弱势期",
+          "seal_ratio": 0.0434,
+          "first_seal_time": "10:12:06",
+          "turnover_rate": 11.25,
+          "high_60d_breakout": false,
+          "broken_count": 3,
+          "sector_name": "装修建材",
+          "sector_zt_count": 1,
+          "has_true_resonance": false
+        },
+        "verdict": "T-1 1 连板 → T 日 2 连板成功晋级（今日量化得分 61.07，排第 7 名）"
       }
     ]
   },
   "next_day_prediction": {
     "prediction_for_trade_date": "T+1（下一交易日）",
-    "prevailing_sentiment_state": "主升/强势期",
-    "prevailing_sentiment_score": 85.0,
-    "market_level_prediction": "情绪进入主升/强势区，T+1 开盘整体预期偏强，关注高连板龙头（≥4 板）的连板延续性。",
+    "prevailing_sentiment_state": "退潮/弱势期",
+    "prevailing_sentiment_score": 37.38,
+    "market_level_prediction": "情绪偏弱区，T+1 宜防守 —— 优先规避 ≥5 连板高标见顶回落风险，关注首板/2 板补涨。",
     "item_predictions": [
       {
-        "code": "603370",
-        "name": "华新精科",
-        "sector": "电机Ⅱ",
+        "code": "001259",
+        "name": "利仁科技",
+        "sector": "小家电",
         "rank": 1,
-        "today_quant_score": 79.95,
-        "today_consecutive_boards": 4,
-        "today_close_price": 33.25,
-        "today_change_pct": 9.99,
-        "direction": "偏强看涨",
-        "confidence_level": "HIGH",
-        "confidence_pct": 90,
-        "key_drivers": [
-          "T 日 4 连板",
-          "封板强度 89.0 分（强）",
-          "筹码结构 93.8 分",
-          "板块 1 家涨停共振"
-        ],
-        "today_factor_scores": {
-          "consecutive_board_sentiment": 84.0,
-          "seal_strength": 88.95,
-          "chip_structure": 93.85,
-          "sector_resonance": 55.0
-        },
-        "risk_flags": {
-          "broken_count": null,
-          "high_turnover": null,
-          "low_seal_ratio": null
-        },
-        "operation_guide": "T+1 若竞价高开 ≤3% 且承接有力（09:25 封单≥昨日封单 50%），可视为超预期强连板持有；若竞价低开或盘中开板需盯紧移动止盈。",
-        "prediction_summary": "华新精科 T+1 预测【偏强看涨】 (置信度 90%)——关键因子: T 日 4 连板；封板强度 89.0 分（强）；筹码结构 93.8 分；板块 1 家涨停共振。操作建议: T+1 若竞价高开 ≤3% 且承接有力（09:25 封单≥昨日封单 50%），可视为超预期强连板持有；若竞价低开或盘中开板需盯紧移动止盈。"
-      },
-      {
-        "code": "600797",
-        "name": "浙大网新",
-        "sector": "IT服务Ⅱ",
-        "rank": 2,
-        "today_quant_score": 76.85,
-        "today_consecutive_boards": 3,
-        "today_close_price": 8.94,
-        "today_change_pct": 9.96,
-        "direction": "偏强看涨",
-        "confidence_level": "HIGH",
-        "confidence_pct": 85,
-        "key_drivers": [
-          "T 日 3 连板",
-          "封板强度 100.0 分（强）",
-          "筹码结构 66.4 分",
-          "板块 2 家涨停共振"
-        ],
-        "today_factor_scores": {
-          "consecutive_board_sentiment": 90.0,
-          "seal_strength": 100.0,
-          "chip_structure": 66.4,
-          "sector_resonance": 55.0
-        },
-        "risk_flags": {
-          "broken_count": null,
-          "high_turnover": null,
-          "low_seal_ratio": null
-        },
-        "operation_guide": "T+1 若竞价高开 ≤3% 且承接有力（09:25 封单≥昨日封单 50%），可视为超预期强连板持有；若竞价低开或盘中开板需盯紧移动止盈。",
-        "prediction_summary": "浙大网新 T+1 预测【偏强看涨】 (置信度 85%)——关键因子: T 日 3 连板；封板强度 100.0 分（强）；筹码结构 66.4 分；板块 2 家涨停共振。操作建议: T+1 若竞价高开 ≤3% 且承接有力（09:25 封单≥昨日封单 50%），可视为超预期强连板持有；若竞价低开或盘中开板需盯紧移动止盈。"
-      },
-      {
-        "code": "603191",
-        "name": "望变电气",
-        "sector": "电网设备",
-        "rank": 3,
-        "today_quant_score": 70.65,
-        "today_consecutive_boards": 3,
-        "today_close_price": 13.53,
-        "today_change_pct": 10.0,
-        "direction": "偏强看涨",
-        "confidence_level": "HIGH",
-        "confidence_pct": 80,
-        "key_drivers": [
-          "T 日 3 连板",
-          "封板强度 14.6 分（弱）",
-          "筹码结构 59.8 分",
-          "板块 3 家涨停共振",
-          "T 日炸板 1 次（风险）"
-        ],
-        "today_factor_scores": {
-          "consecutive_board_sentiment": 90.0,
-          "seal_strength": 14.630000000000003,
-          "chip_structure": 59.83,
-          "sector_resonance": 88.0
-        },
-        "risk_flags": {
-          "broken_count": 1,
-          "high_turnover": null,
-          "low_seal_ratio": 0.0711
-        },
-        "operation_guide": "T+1 若竞价高开 ≤3% 且承接有力（09:25 封单≥昨日封单 50%），可视为超预期强连板持有；若竞价低开或盘中开板需盯紧移动止盈。",
-        "prediction_summary": "望变电气 T+1 预测【偏强看涨】 (置信度 80%)——关键因子: T 日 3 连板；封板强度 14.6 分（弱）；筹码结构 59.8 分；板块 3 家涨停共振；T 日炸板 1 次（风险）。操作建议: T+1 若竞价高开 ≤3% 且承接有力（09:25 封单≥昨日封单 50%），可视为超预期强连板持有；若竞价低开或盘中开板需盯紧移动止盈。"
-      },
-      {
-        "code": "000818",
-        "name": "航锦科技",
-        "sector": "化学原料",
-        "rank": 4,
-        "today_quant_score": 66.56,
+        "today_quant_score": 81.25,
         "today_consecutive_boards": 2,
-        "today_close_price": 11.35,
-        "today_change_pct": 9.98,
-        "direction": "震荡中性",
-        "confidence_level": "LOW",
-        "confidence_pct": 45,
-        "key_drivers": [
-          "T 日 2 连板",
-          "封板强度 92.1 分（强）",
-          "筹码结构 66.4 分",
-          "板块 1 家涨停共振"
-        ],
-        "today_factor_scores": {
-          "consecutive_board_sentiment": 64.0,
-          "seal_strength": 92.1,
-          "chip_structure": 66.4,
-          "sector_resonance": 55.0
-        },
-        "risk_flags": {
-          "broken_count": null,
-          "high_turnover": null,
-          "low_seal_ratio": null
-        },
-        "operation_guide": "信号分歧，T+1 以持有观望为主；若连板 >3 且封板保持稳定可持有，否则逢高止盈。",
-        "prediction_summary": "航锦科技 T+1 预测【震荡中性】 (置信度 45%)——关键因子: T 日 2 连板；封板强度 92.1 分（强）；筹码结构 66.4 分；板块 1 家涨停共振。操作建议: 信号分歧，T+1 以持有观望为主；若连板 >3 且封板保持稳定可持有，否则逢高止盈。"
-      },
-      {
-        "code": "001230",
-        "name": "劲旅环境",
-        "sector": "环境治理",
-        "rank": 5,
-        "today_quant_score": 65.64,
-        "today_consecutive_boards": 2,
-        "today_close_price": 16.21,
-        "today_change_pct": 9.97,
-        "direction": "震荡中性",
-        "confidence_level": "LOW",
-        "confidence_pct": 45,
-        "key_drivers": [
-          "T 日 2 连板",
-          "封板强度 93.7 分（强）",
-          "筹码结构 61.8 分",
-          "板块 2 家涨停共振",
-          "T 日炸板 2 次（风险）"
-        ],
-        "today_factor_scores": {
-          "consecutive_board_sentiment": 64.0,
-          "seal_strength": 93.68,
-          "chip_structure": 61.76,
-          "sector_resonance": 55.0
-        },
-        "risk_flags": {
-          "broken_count": 2,
-          "high_turnover": null,
-          "low_seal_ratio": null
-        },
-        "operation_guide": "信号分歧，T+1 以持有观望为主；若连板 >3 且封板保持稳定可持有，否则逢高止盈。",
-        "prediction_summary": "劲旅环境 T+1 预测【震荡中性】 (置信度 45%)——关键因子: T 日 2 连板；封板强度 93.7 分（强）；筹码结构 61.8 分；板块 2 家涨停共振；T 日炸板 2 次（风险）。操作建议: 信号分歧，T+1 以持有观望为主；若连板 >3 且封板保持稳定可持有，否则逢高止盈。"
-      },
-      {
-        "code": "600396",
-        "name": "华电辽能",
-        "sector": "电力",
-        "rank": 6,
-        "today_quant_score": 61.56,
-        "today_consecutive_boards": 2,
-        "today_close_price": 10.13,
-        "today_change_pct": 9.99,
+        "today_close_price": 40.67,
+        "today_change_pct": 10.01,
         "direction": "谨慎看涨",
         "confidence_level": "MEDIUM",
         "confidence_pct": 65,
         "key_drivers": [
           "T 日 2 连板",
-          "封板强度 73.0 分（强）",
-          "筹码结构 82.8 分",
-          "板块 8 家涨停共振"
+          "封板强度 100.0 分（强）",
+          "筹码结构 66.4 分",
+          "板块 2 家涨停共振"
         ],
         "today_factor_scores": {
-          "consecutive_board_sentiment": 64.0,
-          "seal_strength": 73.05,
-          "chip_structure": 82.79,
-          "sector_resonance": 30.0
+          "consecutive_board_sentiment": 74.0,
+          "seal_strength": 100.0,
+          "chip_structure": 66.4,
+          "sector_resonance": 95.0
         },
         "risk_flags": {
           "broken_count": null,
@@ -1183,62 +791,94 @@
           "low_seal_ratio": null
         },
         "operation_guide": "T+1 预期震荡分歧，以 3% 移动止盈 + 5% 硬止损双带持有；若早盘冲高 ≥5% 但快速回落开板 → 视为弱转强失败，止盈优先。",
-        "prediction_summary": "华电辽能 T+1 预测【谨慎看涨】 (置信度 65%)——关键因子: T 日 2 连板；封板强度 73.0 分（强）；筹码结构 82.8 分；板块 8 家涨停共振。操作建议: T+1 预期震荡分歧，以 3% 移动止盈 + 5% 硬止损双带持有；若早盘冲高 ≥5% 但快速回落开板 → 视为弱转强失败，止盈优先。"
+        "prediction_summary": "利仁科技 T+1 预测【谨慎看涨】 (置信度 65%)——关键因子: T 日 2 连板；封板强度 100.0 分（强）；筹码结构 66.4 分；板块 2 家涨停共振。操作建议: T+1 预期震荡分歧，以 3% 移动止盈 + 5% 硬止损双带持有；若早盘冲高 ≥5% 但快速回落开板 → 视为弱转强失败，止盈优先。"
       },
       {
         "code": "600719",
         "name": "大连热电",
         "sector": "电力",
-        "rank": 7,
-        "today_quant_score": 61.03,
-        "today_consecutive_boards": 2,
-        "today_close_price": 6.78,
-        "today_change_pct": 10.06,
-        "direction": "震荡中性",
-        "confidence_level": "LOW",
-        "confidence_pct": 45,
+        "rank": 2,
+        "today_quant_score": 75.94,
+        "today_consecutive_boards": 3,
+        "today_close_price": 7.46,
+        "today_change_pct": 10.03,
+        "direction": "谨慎看涨",
+        "confidence_level": "MEDIUM",
+        "confidence_pct": 70,
         "key_drivers": [
-          "T 日 2 连板",
-          "封板强度 96.8 分（强）",
+          "T 日 3 连板",
+          "封板强度 97.3 分（强）",
           "筹码结构 66.4 分",
-          "板块 8 家涨停共振"
+          "板块 2 家涨停共振"
         ],
         "today_factor_scores": {
-          "consecutive_board_sentiment": 64.0,
-          "seal_strength": 96.84,
+          "consecutive_board_sentiment": 60.0,
+          "seal_strength": 97.27,
           "chip_structure": 66.4,
-          "sector_resonance": 30.0
+          "sector_resonance": 95.0
         },
         "risk_flags": {
           "broken_count": null,
           "high_turnover": null,
           "low_seal_ratio": null
         },
-        "operation_guide": "信号分歧，T+1 以持有观望为主；若连板 >3 且封板保持稳定可持有，否则逢高止盈。",
-        "prediction_summary": "大连热电 T+1 预测【震荡中性】 (置信度 45%)——关键因子: T 日 2 连板；封板强度 96.8 分（强）；筹码结构 66.4 分；板块 8 家涨停共振。操作建议: 信号分歧，T+1 以持有观望为主；若连板 >3 且封板保持稳定可持有，否则逢高止盈。"
+        "operation_guide": "T+1 预期震荡分歧，以 3% 移动止盈 + 5% 硬止损双带持有；若早盘冲高 ≥5% 但快速回落开板 → 视为弱转强失败，止盈优先。",
+        "prediction_summary": "大连热电 T+1 预测【谨慎看涨】 (置信度 70%)——关键因子: T 日 3 连板；封板强度 97.3 分（强）；筹码结构 66.4 分；板块 2 家涨停共振。操作建议: T+1 预期震荡分歧，以 3% 移动止盈 + 5% 硬止损双带持有；若早盘冲高 ≥5% 但快速回落开板 → 视为弱转强失败，止盈优先。"
       },
       {
-        "code": "001201",
-        "name": "东瑞股份",
-        "sector": "养殖业",
-        "rank": 8,
-        "today_quant_score": 60.62,
+        "code": "002364",
+        "name": "中恒电气",
+        "sector": "其他电源",
+        "rank": 3,
+        "today_quant_score": 68.74,
+        "today_consecutive_boards": 2,
+        "today_close_price": 26.0,
+        "today_change_pct": 9.98,
+        "direction": "偏弱观望",
+        "confidence_level": "MEDIUM",
+        "confidence_pct": 47,
+        "key_drivers": [
+          "T 日 2 连板",
+          "封板强度 3.6 分（弱）",
+          "筹码结构 74.2 分",
+          "板块 1 家涨停共振"
+        ],
+        "today_factor_scores": {
+          "consecutive_board_sentiment": 74.0,
+          "seal_strength": 3.6400000000000006,
+          "chip_structure": 74.17,
+          "sector_resonance": 95.0
+        },
+        "risk_flags": {
+          "broken_count": null,
+          "high_turnover": null,
+          "low_seal_ratio": 0.0744
+        },
+        "operation_guide": "情绪偏弱或因子薄弱，不建议 T+1 开盘追入；若已有持仓则以开盘后 30 分钟不翻红为离场信号。",
+        "prediction_summary": "中恒电气 T+1 预测【偏弱观望】 (置信度 47%)——关键因子: T 日 2 连板；封板强度 3.6 分（弱）；筹码结构 74.2 分；板块 1 家涨停共振。操作建议: 情绪偏弱或因子薄弱，不建议 T+1 开盘追入；若已有持仓则以开盘后 30 分钟不翻红为离场信号。"
+      },
+      {
+        "code": "603637",
+        "name": "镇海股份",
+        "sector": "专业工程",
+        "rank": 4,
+        "today_quant_score": 65.73,
         "today_consecutive_boards": 1,
-        "today_close_price": 22.28,
+        "today_close_price": 10.98,
         "today_change_pct": 10.02,
         "direction": "谨慎看涨",
         "confidence_level": "MEDIUM",
         "confidence_pct": 65,
         "key_drivers": [
           "T 日 1 连板",
-          "封板强度 79.5 分（强）",
-          "筹码结构 81.0 分",
+          "封板强度 86.5 分（强）",
+          "筹码结构 83.2 分",
           "板块 1 家涨停共振"
         ],
         "today_factor_scores": {
-          "consecutive_board_sentiment": 42.0,
-          "seal_strength": 79.47,
-          "chip_structure": 80.98,
+          "consecutive_board_sentiment": 52.0,
+          "seal_strength": 86.55,
+          "chip_structure": 83.2,
           "sector_resonance": 55.0
         },
         "risk_flags": {
@@ -1247,484 +887,430 @@
           "low_seal_ratio": null
         },
         "operation_guide": "T+1 预期震荡分歧，以 3% 移动止盈 + 5% 硬止损双带持有；若早盘冲高 ≥5% 但快速回落开板 → 视为弱转强失败，止盈优先。",
-        "prediction_summary": "东瑞股份 T+1 预测【谨慎看涨】 (置信度 65%)——关键因子: T 日 1 连板；封板强度 79.5 分（强）；筹码结构 81.0 分；板块 1 家涨停共振。操作建议: T+1 预期震荡分歧，以 3% 移动止盈 + 5% 硬止损双带持有；若早盘冲高 ≥5% 但快速回落开板 → 视为弱转强失败，止盈优先。"
+        "prediction_summary": "镇海股份 T+1 预测【谨慎看涨】 (置信度 65%)——关键因子: T 日 1 连板；封板强度 86.5 分（强）；筹码结构 83.2 分；板块 1 家涨停共振。操作建议: T+1 预期震荡分歧，以 3% 移动止盈 + 5% 硬止损双带持有；若早盘冲高 ≥5% 但快速回落开板 → 视为弱转强失败，止盈优先。"
+      },
+      {
+        "code": "002674",
+        "name": "兴业科技",
+        "sector": "纺织制造",
+        "rank": 5,
+        "today_quant_score": 61.91,
+        "today_consecutive_boards": 1,
+        "today_close_price": 17.15,
+        "today_change_pct": 10.01,
+        "direction": "谨慎看涨",
+        "confidence_level": "MEDIUM",
+        "confidence_pct": 65,
+        "key_drivers": [
+          "T 日 1 连板",
+          "封板强度 81.1 分（强）",
+          "筹码结构 71.2 分",
+          "板块 1 家涨停共振"
+        ],
+        "today_factor_scores": {
+          "consecutive_board_sentiment": 52.0,
+          "seal_strength": 81.09,
+          "chip_structure": 71.2,
+          "sector_resonance": 55.0
+        },
+        "risk_flags": {
+          "broken_count": null,
+          "high_turnover": null,
+          "low_seal_ratio": null
+        },
+        "operation_guide": "T+1 预期震荡分歧，以 3% 移动止盈 + 5% 硬止损双带持有；若早盘冲高 ≥5% 但快速回落开板 → 视为弱转强失败，止盈优先。",
+        "prediction_summary": "兴业科技 T+1 预测【谨慎看涨】 (置信度 65%)——关键因子: T 日 1 连板；封板强度 81.1 分（强）；筹码结构 71.2 分；板块 1 家涨停共振。操作建议: T+1 预期震荡分歧，以 3% 移动止盈 + 5% 硬止损双带持有；若早盘冲高 ≥5% 但快速回落开板 → 视为弱转强失败，止盈优先。"
+      },
+      {
+        "code": "600903",
+        "name": "贵州燃气",
+        "sector": "燃气Ⅱ",
+        "rank": 6,
+        "today_quant_score": 61.1,
+        "today_consecutive_boards": 1,
+        "today_close_price": 6.15,
+        "today_change_pct": 10.02,
+        "direction": "谨慎看涨",
+        "confidence_level": "MEDIUM",
+        "confidence_pct": 65,
+        "key_drivers": [
+          "T 日 1 连板",
+          "封板强度 75.6 分（强）",
+          "筹码结构 71.2 分",
+          "板块 2 家涨停共振"
+        ],
+        "today_factor_scores": {
+          "consecutive_board_sentiment": 52.0,
+          "seal_strength": 75.64,
+          "chip_structure": 71.2,
+          "sector_resonance": 55.0
+        },
+        "risk_flags": {
+          "broken_count": null,
+          "high_turnover": null,
+          "low_seal_ratio": null
+        },
+        "operation_guide": "T+1 预期震荡分歧，以 3% 移动止盈 + 5% 硬止损双带持有；若早盘冲高 ≥5% 但快速回落开板 → 视为弱转强失败，止盈优先。",
+        "prediction_summary": "贵州燃气 T+1 预测【谨慎看涨】 (置信度 65%)——关键因子: T 日 1 连板；封板强度 75.6 分（强）；筹码结构 71.2 分；板块 2 家涨停共振。操作建议: T+1 预期震荡分歧，以 3% 移动止盈 + 5% 硬止损双带持有；若早盘冲高 ≥5% 但快速回落开板 → 视为弱转强失败，止盈优先。"
+      },
+      {
+        "code": "001212",
+        "name": "中旗新材",
+        "sector": "装修建材",
+        "rank": 7,
+        "today_quant_score": 61.07,
+        "today_consecutive_boards": 2,
+        "today_close_price": 29.71,
+        "today_change_pct": 10.0,
+        "direction": "偏弱观望",
+        "confidence_level": "MEDIUM",
+        "confidence_pct": 35,
+        "key_drivers": [
+          "T 日 2 连板",
+          "封板强度 7.5 分（弱）",
+          "筹码结构 41.2 分",
+          "板块 1 家涨停共振",
+          "T 日炸板 3 次（风险）"
+        ],
+        "today_factor_scores": {
+          "consecutive_board_sentiment": 74.0,
+          "seal_strength": 7.450000000000003,
+          "chip_structure": 41.2,
+          "sector_resonance": 95.0
+        },
+        "risk_flags": {
+          "broken_count": 3,
+          "high_turnover": null,
+          "low_seal_ratio": 0.0434
+        },
+        "operation_guide": "情绪偏弱或因子薄弱，不建议 T+1 开盘追入；若已有持仓则以开盘后 30 分钟不翻红为离场信号。",
+        "prediction_summary": "中旗新材 T+1 预测【偏弱观望】 (置信度 35%)——关键因子: T 日 2 连板；封板强度 7.5 分（弱）；筹码结构 41.2 分；板块 1 家涨停共振；T 日炸板 3 次（风险）。操作建议: 情绪偏弱或因子薄弱，不建议 T+1 开盘追入；若已有持仓则以开盘后 30 分钟不翻红为离场信号。"
+      },
+      {
+        "code": "600877",
+        "name": "电科芯片",
+        "sector": "半导体",
+        "rank": 8,
+        "today_quant_score": 60.07,
+        "today_consecutive_boards": 1,
+        "today_close_price": 11.32,
+        "today_change_pct": 10.01,
+        "direction": "偏弱观望",
+        "confidence_level": "MEDIUM",
+        "confidence_pct": 55,
+        "key_drivers": [
+          "T 日 1 连板",
+          "封板强度 91.8 分（强）",
+          "筹码结构 54.4 分",
+          "板块 5 家涨停共振"
+        ],
+        "today_factor_scores": {
+          "consecutive_board_sentiment": 52.0,
+          "seal_strength": 91.82,
+          "chip_structure": 54.4,
+          "sector_resonance": 58.0
+        },
+        "risk_flags": {
+          "broken_count": null,
+          "high_turnover": null,
+          "low_seal_ratio": null
+        },
+        "operation_guide": "情绪偏弱或因子薄弱，不建议 T+1 开盘追入；若已有持仓则以开盘后 30 分钟不翻红为离场信号。",
+        "prediction_summary": "电科芯片 T+1 预测【偏弱观望】 (置信度 55%)——关键因子: T 日 1 连板；封板强度 91.8 分（强）；筹码结构 54.4 分；板块 5 家涨停共振。操作建议: 情绪偏弱或因子薄弱，不建议 T+1 开盘追入；若已有持仓则以开盘后 30 分钟不翻红为离场信号。"
       }
     ]
   },
   "top_candidate_evaluations": [
     {
-      "code": "603370",
-      "name": "华新精科",
+      "code": "001259",
+      "name": "利仁科技",
       "review_rank": 1,
-      "quant_score": 79.95,
-      "consecutive_boards": 4,
-      "sector": "电机Ⅱ",
-      "price": 33.25,
-      "change_pct": 9.99,
-      "amount": 169595328.0,
-      "float_market_cap": 2808085624.75,
-      "turnover_rate": 6.09,
-      "seal_amount": 87567665.0,
-      "seal_ratio_pct": 51.63,
-      "first_seal_time": "09:30:06",
-      "last_seal_time": "09:30:06",
+      "quant_score": 81.25,
+      "consecutive_boards": 2,
+      "sector": "小家电",
+      "price": 40.67,
+      "change_pct": 10.01,
+      "amount": 25129617.0,
+      "float_market_cap": 1933634774.3300002,
+      "turnover_rate": 1.3,
+      "seal_amount": 45635807.0,
+      "seal_ratio_pct": 181.6,
+      "first_seal_time": "09:30:00",
+      "last_seal_time": "09:30:00",
       "broken_count": 0,
       "institution_ratio_pct": null,
       "data_source": "akshare",
       "holding_status": null,
-      "evaluation_verdict": "综合量化得分 79.95 (排名 1)",
-      "detailed_analysis": "综合量化打分 79.95 (排第 1 名)。首次封板 09:30:06。换手率 6.09%。电机Ⅱ 板块内 1 家涨停共振。情绪状态：主升/强势期。",
+      "evaluation_verdict": "综合量化得分 81.25 (排名 1)",
+      "detailed_analysis": "综合量化打分 81.25 (排第 1 名)。首次封板 09:30:00。换手率 1.3%。小家电 板块内 2 家涨停共振。情绪状态：退潮/弱势期。",
       "factor_breakdown": {
         "consecutive_board_sentiment": {
-          "score": 84.0,
+          "score": 74.0,
           "weight": 0.35,
-          "weighted_score": 29.4,
-          "consecutive_boards": 4,
-          "base_board_score": 84.0,
+          "weighted_score": 25.9,
+          "consecutive_boards": 2,
+          "base_board_score": 64.0,
           "decay_factor": 1.0,
-          "sentiment_state": "主升/强势期",
-          "sentiment_adjustment": 0.0,
-          "is_spatial_leader": false
-        },
-        "seal_strength": {
-          "score": 88.95,
-          "weight": 0.15,
-          "weighted_score": 13.34,
-          "seal_ratio": 0.5163,
-          "first_seal_time": "09:30:06"
-        },
-        "chip_structure": {
-          "score": 93.85,
-          "weight": 0.25,
-          "weighted_score": 23.46,
-          "turnover_rate": 6.09,
-          "high_60d_breakout": true,
-          "broken_count": 0
-        },
-        "sector_resonance": {
-          "score": 55.0,
-          "weight": 0.25,
-          "weighted_score": 13.75,
-          "sector_name": "电机Ⅱ",
-          "sector_zt_count": 1,
-          "has_true_resonance": false,
-          "is_overcrowded": false,
-          "is_solo_zone": true
-        }
-      }
-    },
-    {
-      "code": "600797",
-      "name": "浙大网新",
-      "review_rank": 2,
-      "quant_score": 76.85,
-      "consecutive_boards": 3,
-      "sector": "IT服务Ⅱ",
-      "price": 8.94,
-      "change_pct": 9.96,
-      "amount": 157960583.0,
-      "float_market_cap": 9186085747.8,
-      "turnover_rate": 1.72,
-      "seal_amount": 896372059.0,
-      "seal_ratio_pct": 567.47,
-      "first_seal_time": "09:25:00",
-      "last_seal_time": "09:25:00",
-      "broken_count": 0,
-      "institution_ratio_pct": null,
-      "data_source": "akshare",
-      "holding_status": null,
-      "evaluation_verdict": "综合量化得分 76.85 (排名 2)",
-      "detailed_analysis": "综合量化打分 76.85 (排第 2 名)。首次封板 09:25:00。换手率 1.72%。IT服务Ⅱ 板块内 2 家涨停共振。情绪状态：主升/强势期。",
-      "factor_breakdown": {
-        "consecutive_board_sentiment": {
-          "score": 90.0,
-          "weight": 0.35,
-          "weighted_score": 31.5,
-          "consecutive_boards": 3,
-          "base_board_score": 90.0,
-          "decay_factor": 1.0,
-          "sentiment_state": "主升/强势期",
-          "sentiment_adjustment": 0.0,
+          "sentiment_state": "退潮/弱势期",
+          "sentiment_adjustment": 10.0,
           "is_spatial_leader": false
         },
         "seal_strength": {
           "score": 100.0,
           "weight": 0.15,
           "weighted_score": 15.0,
-          "seal_ratio": 5.6747,
-          "first_seal_time": "09:25:00"
+          "seal_ratio": 1.816,
+          "first_seal_time": "09:30:00"
         },
         "chip_structure": {
           "score": 66.4,
           "weight": 0.25,
           "weighted_score": 16.6,
-          "turnover_rate": 1.72,
+          "turnover_rate": 1.3,
           "high_60d_breakout": true,
           "broken_count": 0
         },
         "sector_resonance": {
-          "score": 55.0,
+          "score": 95.0,
           "weight": 0.25,
-          "weighted_score": 13.75,
-          "sector_name": "IT服务Ⅱ",
+          "weighted_score": 23.75,
+          "sector_name": "小家电",
           "sector_zt_count": 2,
-          "has_true_resonance": false,
-          "is_overcrowded": false,
-          "is_solo_zone": true
-        }
-      }
-    },
-    {
-      "code": "603191",
-      "name": "望变电气",
-      "review_rank": 3,
-      "quant_score": 70.65,
-      "consecutive_boards": 3,
-      "sector": "电网设备",
-      "price": 13.53,
-      "change_pct": 10.0,
-      "amount": 539000960.0,
-      "float_market_cap": 4464421565.67,
-      "turnover_rate": 12.68,
-      "seal_amount": 38309396.0,
-      "seal_ratio_pct": 7.11,
-      "first_seal_time": "09:49:09",
-      "last_seal_time": "10:00:30",
-      "broken_count": 1,
-      "institution_ratio_pct": null,
-      "data_source": "akshare",
-      "holding_status": null,
-      "evaluation_verdict": "综合量化得分 70.65 (排名 3)",
-      "detailed_analysis": "综合量化打分 70.65 (排第 3 名)。首次封板 09:49:09。换手率 12.68%。电网设备 板块内 3 家涨停共振。情绪状态：主升/强势期。",
-      "factor_breakdown": {
-        "consecutive_board_sentiment": {
-          "score": 90.0,
-          "weight": 0.35,
-          "weighted_score": 31.5,
-          "consecutive_boards": 3,
-          "base_board_score": 90.0,
-          "decay_factor": 1.0,
-          "sentiment_state": "主升/强势期",
-          "sentiment_adjustment": 0.0,
-          "is_spatial_leader": false
-        },
-        "seal_strength": {
-          "score": 14.630000000000003,
-          "weight": 0.15,
-          "weighted_score": 2.19,
-          "seal_ratio": 0.0711,
-          "first_seal_time": "09:49:09"
-        },
-        "chip_structure": {
-          "score": 59.83,
-          "weight": 0.25,
-          "weighted_score": 14.96,
-          "turnover_rate": 12.68,
-          "high_60d_breakout": false,
-          "broken_count": 1
-        },
-        "sector_resonance": {
-          "score": 88.0,
-          "weight": 0.25,
-          "weighted_score": 22.0,
-          "sector_name": "电网设备",
-          "sector_zt_count": 3,
           "has_true_resonance": true,
           "is_overcrowded": false,
-          "is_solo_zone": false
-        }
-      }
-    },
-    {
-      "code": "000818",
-      "name": "航锦科技",
-      "review_rank": 4,
-      "quant_score": 66.56,
-      "consecutive_boards": 2,
-      "sector": "化学原料",
-      "price": 11.35,
-      "change_pct": 9.98,
-      "amount": 167434610.0,
-      "float_market_cap": 7470699832.65,
-      "turnover_rate": 2.24,
-      "seal_amount": 129547765.0,
-      "seal_ratio_pct": 77.37,
-      "first_seal_time": "09:25:00",
-      "last_seal_time": "09:25:00",
-      "broken_count": 0,
-      "institution_ratio_pct": null,
-      "data_source": "akshare",
-      "holding_status": null,
-      "evaluation_verdict": "综合量化得分 66.56 (排名 4)",
-      "detailed_analysis": "综合量化打分 66.56 (排第 4 名)。首次封板 09:25:00。换手率 2.24%。化学原料 板块内 1 家涨停共振。情绪状态：主升/强势期。",
-      "factor_breakdown": {
-        "consecutive_board_sentiment": {
-          "score": 64.0,
-          "weight": 0.35,
-          "weighted_score": 22.4,
-          "consecutive_boards": 2,
-          "base_board_score": 64.0,
-          "decay_factor": 1.0,
-          "sentiment_state": "主升/强势期",
-          "sentiment_adjustment": 0.0,
-          "is_spatial_leader": false
-        },
-        "seal_strength": {
-          "score": 92.1,
-          "weight": 0.15,
-          "weighted_score": 13.81,
-          "seal_ratio": 0.7737,
-          "first_seal_time": "09:25:00"
-        },
-        "chip_structure": {
-          "score": 66.4,
-          "weight": 0.25,
-          "weighted_score": 16.6,
-          "turnover_rate": 2.24,
-          "high_60d_breakout": true,
-          "broken_count": 0
-        },
-        "sector_resonance": {
-          "score": 55.0,
-          "weight": 0.25,
-          "weighted_score": 13.75,
-          "sector_name": "化学原料",
-          "sector_zt_count": 1,
-          "has_true_resonance": false,
-          "is_overcrowded": false,
           "is_solo_zone": true
-        }
-      }
-    },
-    {
-      "code": "001230",
-      "name": "劲旅环境",
-      "review_rank": 5,
-      "quant_score": 65.64,
-      "consecutive_boards": 2,
-      "sector": "环境治理",
-      "price": 16.21,
-      "change_pct": 9.97,
-      "amount": 189751259.0,
-      "float_market_cap": 1794307237.38,
-      "turnover_rate": 10.67,
-      "seal_amount": 324897516.0,
-      "seal_ratio_pct": 171.22,
-      "first_seal_time": "09:32:21",
-      "last_seal_time": "09:33:51",
-      "broken_count": 2,
-      "institution_ratio_pct": null,
-      "data_source": "akshare",
-      "holding_status": null,
-      "evaluation_verdict": "综合量化得分 65.64 (排名 5)",
-      "detailed_analysis": "综合量化打分 65.64 (排第 5 名)。首次封板 09:32:21。换手率 10.67%。环境治理 板块内 2 家涨停共振。情绪状态：主升/强势期。",
-      "factor_breakdown": {
-        "consecutive_board_sentiment": {
-          "score": 64.0,
-          "weight": 0.35,
-          "weighted_score": 22.4,
-          "consecutive_boards": 2,
-          "base_board_score": 64.0,
-          "decay_factor": 1.0,
-          "sentiment_state": "主升/强势期",
-          "sentiment_adjustment": 0.0,
-          "is_spatial_leader": false
-        },
-        "seal_strength": {
-          "score": 93.68,
-          "weight": 0.15,
-          "weighted_score": 14.05,
-          "seal_ratio": 1.7122,
-          "first_seal_time": "09:32:21"
-        },
-        "chip_structure": {
-          "score": 61.76,
-          "weight": 0.25,
-          "weighted_score": 15.44,
-          "turnover_rate": 10.67,
-          "high_60d_breakout": true,
-          "broken_count": 2
-        },
-        "sector_resonance": {
-          "score": 55.0,
-          "weight": 0.25,
-          "weighted_score": 13.75,
-          "sector_name": "环境治理",
-          "sector_zt_count": 2,
-          "has_true_resonance": false,
-          "is_overcrowded": false,
-          "is_solo_zone": true
-        }
-      }
-    },
-    {
-      "code": "600396",
-      "name": "华电辽能",
-      "review_rank": 6,
-      "quant_score": 61.56,
-      "consecutive_boards": 2,
-      "sector": "电力",
-      "price": 10.13,
-      "change_pct": 9.99,
-      "amount": 1020487040.0,
-      "float_market_cap": 14918520056.210001,
-      "turnover_rate": 7.07,
-      "seal_amount": 314079637.0,
-      "seal_ratio_pct": 30.78,
-      "first_seal_time": "09:46:32",
-      "last_seal_time": "09:46:32",
-      "broken_count": 0,
-      "institution_ratio_pct": null,
-      "data_source": "akshare",
-      "holding_status": null,
-      "evaluation_verdict": "综合量化得分 61.56 (排名 6)",
-      "detailed_analysis": "综合量化打分 61.56 (排第 6 名)。首次封板 09:46:32。换手率 7.07%。电力 板块内 8 家涨停共振。情绪状态：主升/强势期。",
-      "factor_breakdown": {
-        "consecutive_board_sentiment": {
-          "score": 64.0,
-          "weight": 0.35,
-          "weighted_score": 22.4,
-          "consecutive_boards": 2,
-          "base_board_score": 64.0,
-          "decay_factor": 1.0,
-          "sentiment_state": "主升/强势期",
-          "sentiment_adjustment": 0.0,
-          "is_spatial_leader": false
-        },
-        "seal_strength": {
-          "score": 73.05,
-          "weight": 0.15,
-          "weighted_score": 10.96,
-          "seal_ratio": 0.3078,
-          "first_seal_time": "09:46:32"
-        },
-        "chip_structure": {
-          "score": 82.79,
-          "weight": 0.25,
-          "weighted_score": 20.7,
-          "turnover_rate": 7.07,
-          "high_60d_breakout": false,
-          "broken_count": 0
-        },
-        "sector_resonance": {
-          "score": 30.0,
-          "weight": 0.25,
-          "weighted_score": 7.5,
-          "sector_name": "电力",
-          "sector_zt_count": 8,
-          "has_true_resonance": true,
-          "is_overcrowded": true,
-          "is_solo_zone": false
         }
       }
     },
     {
       "code": "600719",
       "name": "大连热电",
-      "review_rank": 7,
-      "quant_score": 61.03,
-      "consecutive_boards": 2,
+      "review_rank": 2,
+      "quant_score": 75.94,
+      "consecutive_boards": 3,
       "sector": "电力",
-      "price": 6.78,
-      "change_pct": 10.06,
-      "amount": 34573932.0,
-      "float_market_cap": 2743185288.0,
-      "turnover_rate": 1.26,
-      "seal_amount": 74821368.0,
-      "seal_ratio_pct": 216.41,
-      "first_seal_time": "09:25:01",
-      "last_seal_time": "09:25:01",
+      "price": 7.46,
+      "change_pct": 10.03,
+      "amount": 83501899.0,
+      "float_market_cap": 3018313016.0,
+      "turnover_rate": 2.77,
+      "seal_amount": 108386026.0,
+      "seal_ratio_pct": 129.8,
+      "first_seal_time": "09:25:02",
+      "last_seal_time": "09:25:02",
       "broken_count": 0,
       "institution_ratio_pct": null,
       "data_source": "akshare",
       "holding_status": null,
-      "evaluation_verdict": "综合量化得分 61.03 (排名 7)",
-      "detailed_analysis": "综合量化打分 61.03 (排第 7 名)。首次封板 09:25:01。换手率 1.26%。电力 板块内 8 家涨停共振。情绪状态：主升/强势期。",
+      "evaluation_verdict": "综合量化得分 75.94 (排名 2)",
+      "detailed_analysis": "综合量化打分 75.94 (排第 2 名)。首次封板 09:25:02。换手率 2.77%。电力 板块内 2 家涨停共振。情绪状态：退潮/弱势期。",
       "factor_breakdown": {
         "consecutive_board_sentiment": {
-          "score": 64.0,
+          "score": 60.0,
           "weight": 0.35,
-          "weighted_score": 22.4,
-          "consecutive_boards": 2,
-          "base_board_score": 64.0,
+          "weighted_score": 21.0,
+          "consecutive_boards": 3,
+          "base_board_score": 90.0,
           "decay_factor": 1.0,
-          "sentiment_state": "主升/强势期",
-          "sentiment_adjustment": 0.0,
-          "is_spatial_leader": false
+          "sentiment_state": "退潮/弱势期",
+          "sentiment_adjustment": -30.0,
+          "is_spatial_leader": true
         },
         "seal_strength": {
-          "score": 96.84,
+          "score": 97.27,
           "weight": 0.15,
-          "weighted_score": 14.53,
-          "seal_ratio": 2.1641,
-          "first_seal_time": "09:25:01"
+          "weighted_score": 14.59,
+          "seal_ratio": 1.298,
+          "first_seal_time": "09:25:02"
         },
         "chip_structure": {
           "score": 66.4,
           "weight": 0.25,
           "weighted_score": 16.6,
-          "turnover_rate": 1.26,
+          "turnover_rate": 2.77,
           "high_60d_breakout": true,
           "broken_count": 0
         },
         "sector_resonance": {
-          "score": 30.0,
+          "score": 95.0,
           "weight": 0.25,
-          "weighted_score": 7.5,
+          "weighted_score": 23.75,
           "sector_name": "电力",
-          "sector_zt_count": 8,
+          "sector_zt_count": 2,
           "has_true_resonance": true,
-          "is_overcrowded": true,
-          "is_solo_zone": false
+          "is_overcrowded": false,
+          "is_solo_zone": true
         }
       }
     },
     {
-      "code": "001201",
-      "name": "东瑞股份",
-      "review_rank": 8,
-      "quant_score": 60.62,
-      "consecutive_boards": 1,
-      "sector": "养殖业",
-      "price": 22.28,
-      "change_pct": 10.02,
-      "amount": 241429314.0,
-      "float_market_cap": 4734664760.6,
-      "turnover_rate": 5.19,
-      "seal_amount": 64221297.0,
-      "seal_ratio_pct": 26.6,
-      "first_seal_time": "09:37:42",
-      "last_seal_time": "09:37:42",
+      "code": "002364",
+      "name": "中恒电气",
+      "review_rank": 3,
+      "quant_score": 68.74,
+      "consecutive_boards": 2,
+      "sector": "其他电源",
+      "price": 26.0,
+      "change_pct": 9.98,
+      "amount": 2031702752.0,
+      "float_market_cap": 14512080310.0,
+      "turnover_rate": 14.41,
+      "seal_amount": 151108750.0,
+      "seal_ratio_pct": 7.44,
+      "first_seal_time": "11:19:24",
+      "last_seal_time": "11:19:24",
       "broken_count": 0,
       "institution_ratio_pct": null,
       "data_source": "akshare",
       "holding_status": null,
-      "evaluation_verdict": "综合量化得分 60.62 (排名 8)",
-      "detailed_analysis": "综合量化打分 60.62 (排第 8 名)。首次封板 09:37:42。换手率 5.19%。养殖业 板块内 1 家涨停共振。情绪状态：主升/强势期。",
+      "evaluation_verdict": "综合量化得分 68.74 (排名 3)",
+      "detailed_analysis": "综合量化打分 68.74 (排第 3 名)。首次封板 11:19:24。换手率 14.41%。其他电源 板块内 1 家涨停共振。情绪状态：退潮/弱势期。",
       "factor_breakdown": {
         "consecutive_board_sentiment": {
-          "score": 42.0,
+          "score": 74.0,
           "weight": 0.35,
-          "weighted_score": 14.7,
-          "consecutive_boards": 1,
-          "base_board_score": 42.0,
+          "weighted_score": 25.9,
+          "consecutive_boards": 2,
+          "base_board_score": 64.0,
           "decay_factor": 1.0,
-          "sentiment_state": "主升/强势期",
-          "sentiment_adjustment": 0.0,
+          "sentiment_state": "退潮/弱势期",
+          "sentiment_adjustment": 10.0,
           "is_spatial_leader": false
         },
         "seal_strength": {
-          "score": 79.47,
+          "score": 3.6400000000000006,
           "weight": 0.15,
-          "weighted_score": 11.92,
-          "seal_ratio": 0.266,
-          "first_seal_time": "09:37:42"
+          "weighted_score": 0.55,
+          "seal_ratio": 0.0744,
+          "first_seal_time": "11:19:24"
         },
         "chip_structure": {
-          "score": 80.98,
+          "score": 74.17,
           "weight": 0.25,
-          "weighted_score": 20.25,
-          "turnover_rate": 5.19,
+          "weighted_score": 18.54,
+          "turnover_rate": 14.41,
+          "high_60d_breakout": false,
+          "broken_count": 0
+        },
+        "sector_resonance": {
+          "score": 95.0,
+          "weight": 0.25,
+          "weighted_score": 23.75,
+          "sector_name": "其他电源",
+          "sector_zt_count": 1,
+          "has_true_resonance": false,
+          "is_overcrowded": false,
+          "is_solo_zone": true
+        }
+      }
+    },
+    {
+      "code": "603637",
+      "name": "镇海股份",
+      "review_rank": 4,
+      "quant_score": 65.73,
+      "consecutive_boards": 1,
+      "sector": "专业工程",
+      "price": 10.98,
+      "change_pct": 10.02,
+      "amount": 123933086.0,
+      "float_market_cap": 2620770929.46,
+      "turnover_rate": 4.83,
+      "seal_amount": 75866891.0,
+      "seal_ratio_pct": 61.22,
+      "first_seal_time": "09:50:22",
+      "last_seal_time": "09:50:22",
+      "broken_count": 0,
+      "institution_ratio_pct": null,
+      "data_source": "akshare",
+      "holding_status": null,
+      "evaluation_verdict": "综合量化得分 65.73 (排名 4)",
+      "detailed_analysis": "综合量化打分 65.73 (排第 4 名)。首次封板 09:50:22。换手率 4.83%。专业工程 板块内 1 家涨停共振。情绪状态：退潮/弱势期。",
+      "factor_breakdown": {
+        "consecutive_board_sentiment": {
+          "score": 52.0,
+          "weight": 0.35,
+          "weighted_score": 18.2,
+          "consecutive_boards": 1,
+          "base_board_score": 42.0,
+          "decay_factor": 1.0,
+          "sentiment_state": "退潮/弱势期",
+          "sentiment_adjustment": 10.0,
+          "is_spatial_leader": false
+        },
+        "seal_strength": {
+          "score": 86.55,
+          "weight": 0.15,
+          "weighted_score": 12.98,
+          "seal_ratio": 0.6122,
+          "first_seal_time": "09:50:22"
+        },
+        "chip_structure": {
+          "score": 83.2,
+          "weight": 0.25,
+          "weighted_score": 20.8,
+          "turnover_rate": 4.83,
+          "high_60d_breakout": true,
+          "broken_count": 0
+        },
+        "sector_resonance": {
+          "score": 55.0,
+          "weight": 0.25,
+          "weighted_score": 13.75,
+          "sector_name": "专业工程",
+          "sector_zt_count": 1,
+          "has_true_resonance": false,
+          "is_overcrowded": false,
+          "is_solo_zone": true
+        }
+      }
+    },
+    {
+      "code": "002674",
+      "name": "兴业科技",
+      "review_rank": 5,
+      "quant_score": 61.91,
+      "consecutive_boards": 1,
+      "sector": "纺织制造",
+      "price": 17.15,
+      "change_pct": 10.01,
+      "amount": 217856505.0,
+      "float_market_cap": 5017466631.799999,
+      "turnover_rate": 4.45,
+      "seal_amount": 65211160.0,
+      "seal_ratio_pct": 29.93,
+      "first_seal_time": "09:57:24",
+      "last_seal_time": "09:57:24",
+      "broken_count": 0,
+      "institution_ratio_pct": null,
+      "data_source": "akshare",
+      "holding_status": null,
+      "evaluation_verdict": "综合量化得分 61.91 (排名 5)",
+      "detailed_analysis": "综合量化打分 61.91 (排第 5 名)。首次封板 09:57:24。换手率 4.45%。纺织制造 板块内 1 家涨停共振。情绪状态：退潮/弱势期。",
+      "factor_breakdown": {
+        "consecutive_board_sentiment": {
+          "score": 52.0,
+          "weight": 0.35,
+          "weighted_score": 18.2,
+          "consecutive_boards": 1,
+          "base_board_score": 42.0,
+          "decay_factor": 1.0,
+          "sentiment_state": "退潮/弱势期",
+          "sentiment_adjustment": 10.0,
+          "is_spatial_leader": false
+        },
+        "seal_strength": {
+          "score": 81.09,
+          "weight": 0.15,
+          "weighted_score": 12.16,
+          "seal_ratio": 0.2993,
+          "first_seal_time": "09:57:24"
+        },
+        "chip_structure": {
+          "score": 71.2,
+          "weight": 0.25,
+          "weighted_score": 17.8,
+          "turnover_rate": 4.45,
           "high_60d_breakout": false,
           "broken_count": 0
         },
@@ -1732,778 +1318,814 @@
           "score": 55.0,
           "weight": 0.25,
           "weighted_score": 13.75,
-          "sector_name": "养殖业",
+          "sector_name": "纺织制造",
           "sector_zt_count": 1,
           "has_true_resonance": false,
           "is_overcrowded": false,
           "is_solo_zone": true
+        }
+      }
+    },
+    {
+      "code": "600903",
+      "name": "贵州燃气",
+      "review_rank": 6,
+      "quant_score": 61.1,
+      "consecutive_boards": 1,
+      "sector": "燃气Ⅱ",
+      "price": 6.15,
+      "change_pct": 10.02,
+      "amount": 254337771.0,
+      "float_market_cap": 7158581974.35,
+      "turnover_rate": 3.67,
+      "seal_amount": 59175601.0,
+      "seal_ratio_pct": 23.27,
+      "first_seal_time": "09:58:51",
+      "last_seal_time": "09:58:51",
+      "broken_count": 0,
+      "institution_ratio_pct": null,
+      "data_source": "akshare",
+      "holding_status": null,
+      "evaluation_verdict": "综合量化得分 61.1 (排名 6)",
+      "detailed_analysis": "综合量化打分 61.1 (排第 6 名)。首次封板 09:58:51。换手率 3.67%。燃气Ⅱ 板块内 2 家涨停共振。情绪状态：退潮/弱势期。",
+      "factor_breakdown": {
+        "consecutive_board_sentiment": {
+          "score": 52.0,
+          "weight": 0.35,
+          "weighted_score": 18.2,
+          "consecutive_boards": 1,
+          "base_board_score": 42.0,
+          "decay_factor": 1.0,
+          "sentiment_state": "退潮/弱势期",
+          "sentiment_adjustment": 10.0,
+          "is_spatial_leader": false
+        },
+        "seal_strength": {
+          "score": 75.64,
+          "weight": 0.15,
+          "weighted_score": 11.35,
+          "seal_ratio": 0.2327,
+          "first_seal_time": "09:58:51"
+        },
+        "chip_structure": {
+          "score": 71.2,
+          "weight": 0.25,
+          "weighted_score": 17.8,
+          "turnover_rate": 3.67,
+          "high_60d_breakout": false,
+          "broken_count": 0
+        },
+        "sector_resonance": {
+          "score": 55.0,
+          "weight": 0.25,
+          "weighted_score": 13.75,
+          "sector_name": "燃气Ⅱ",
+          "sector_zt_count": 2,
+          "has_true_resonance": false,
+          "is_overcrowded": false,
+          "is_solo_zone": true
+        }
+      }
+    },
+    {
+      "code": "001212",
+      "name": "中旗新材",
+      "review_rank": 7,
+      "quant_score": 61.07,
+      "consecutive_boards": 2,
+      "sector": "装修建材",
+      "price": 29.71,
+      "change_pct": 10.0,
+      "amount": 573225216.0,
+      "float_market_cap": 5366411799.79,
+      "turnover_rate": 11.25,
+      "seal_amount": 24906130.0,
+      "seal_ratio_pct": 4.34,
+      "first_seal_time": "10:12:06",
+      "last_seal_time": "13:21:21",
+      "broken_count": 3,
+      "institution_ratio_pct": null,
+      "data_source": "akshare",
+      "holding_status": null,
+      "evaluation_verdict": "综合量化得分 61.07 (排名 7)",
+      "detailed_analysis": "综合量化打分 61.07 (排第 7 名)。首次封板 10:12:06。换手率 11.25%。装修建材 板块内 1 家涨停共振。情绪状态：退潮/弱势期。",
+      "factor_breakdown": {
+        "consecutive_board_sentiment": {
+          "score": 74.0,
+          "weight": 0.35,
+          "weighted_score": 25.9,
+          "consecutive_boards": 2,
+          "base_board_score": 64.0,
+          "decay_factor": 1.0,
+          "sentiment_state": "退潮/弱势期",
+          "sentiment_adjustment": 10.0,
+          "is_spatial_leader": false
+        },
+        "seal_strength": {
+          "score": 7.450000000000003,
+          "weight": 0.15,
+          "weighted_score": 1.12,
+          "seal_ratio": 0.0434,
+          "first_seal_time": "10:12:06"
+        },
+        "chip_structure": {
+          "score": 41.2,
+          "weight": 0.25,
+          "weighted_score": 10.3,
+          "turnover_rate": 11.25,
+          "high_60d_breakout": false,
+          "broken_count": 3
+        },
+        "sector_resonance": {
+          "score": 95.0,
+          "weight": 0.25,
+          "weighted_score": 23.75,
+          "sector_name": "装修建材",
+          "sector_zt_count": 1,
+          "has_true_resonance": false,
+          "is_overcrowded": false,
+          "is_solo_zone": true
+        }
+      }
+    },
+    {
+      "code": "600877",
+      "name": "电科芯片",
+      "review_rank": 8,
+      "quant_score": 60.07,
+      "consecutive_boards": 1,
+      "sector": "半导体",
+      "price": 11.32,
+      "change_pct": 10.01,
+      "amount": 335162608.0,
+      "float_market_cap": 13403553449.44,
+      "turnover_rate": 2.52,
+      "seal_amount": 100588625.0,
+      "seal_ratio_pct": 30.01,
+      "first_seal_time": "09:31:27",
+      "last_seal_time": "09:31:27",
+      "broken_count": 0,
+      "institution_ratio_pct": null,
+      "data_source": "akshare",
+      "holding_status": null,
+      "evaluation_verdict": "综合量化得分 60.07 (排名 8)",
+      "detailed_analysis": "综合量化打分 60.07 (排第 8 名)。首次封板 09:31:27。换手率 2.52%。半导体 板块内 5 家涨停共振。情绪状态：退潮/弱势期。",
+      "factor_breakdown": {
+        "consecutive_board_sentiment": {
+          "score": 52.0,
+          "weight": 0.35,
+          "weighted_score": 18.2,
+          "consecutive_boards": 1,
+          "base_board_score": 42.0,
+          "decay_factor": 1.0,
+          "sentiment_state": "退潮/弱势期",
+          "sentiment_adjustment": 10.0,
+          "is_spatial_leader": false
+        },
+        "seal_strength": {
+          "score": 91.82,
+          "weight": 0.15,
+          "weighted_score": 13.77,
+          "seal_ratio": 0.3001,
+          "first_seal_time": "09:31:27"
+        },
+        "chip_structure": {
+          "score": 54.4,
+          "weight": 0.25,
+          "weighted_score": 13.6,
+          "turnover_rate": 2.52,
+          "high_60d_breakout": false,
+          "broken_count": 0
+        },
+        "sector_resonance": {
+          "score": 58.0,
+          "weight": 0.25,
+          "weighted_score": 14.5,
+          "sector_name": "半导体",
+          "sector_zt_count": 5,
+          "has_true_resonance": false,
+          "is_overcrowded": false,
+          "is_solo_zone": false
         }
       }
     }
   ],
   "lower_ranked_attributions": [
     {
-      "code": "001212",
-      "name": "中旗新材",
-      "sector": "装修建材",
-      "quant_score": 60.0,
+      "code": "002031",
+      "name": "巨轮智能",
+      "sector": "专用设备",
+      "quant_score": 58.68,
       "rank": 9,
+      "consecutive_boards": 1,
+      "change_pct": 9.91,
+      "factor_rejection_breakdown": {
+        "sector_resonance": {
+          "score": 55.0,
+          "weight": 0.25,
+          "details": {
+            "sector_name": "专用设备",
+            "sector_zt_count": 2,
+            "has_true_resonance": false,
+            "is_overcrowded": false,
+            "is_solo_zone": true
+          }
+        },
+        "consecutive_board_sentiment": {
+          "score": 52.0,
+          "weight": 0.35,
+          "details": {
+            "consecutive_boards": 1,
+            "base_board_score": 42.0,
+            "decay_factor": 1.0,
+            "sentiment_state": "退潮/弱势期",
+            "sentiment_adjustment": 10.0,
+            "is_spatial_leader": false
+          }
+        }
+      },
+      "why_not_in_topN": "巨轮智能 综合得分 58.68 (排第 9 名)，主要扣分点：板块共振得分仅 55.0 (低于60门槛)；连板阶梯得分仅 52.0 (低于60门槛)。"
+    },
+    {
+      "code": "603316",
+      "name": "诚邦股份",
+      "sector": "半导体",
+      "quant_score": 58.13,
+      "rank": 10,
+      "consecutive_boards": 1,
+      "change_pct": 10.04,
+      "factor_rejection_breakdown": {
+        "seal_strength": {
+          "score": 52.7,
+          "weight": 0.15,
+          "details": {
+            "seal_ratio": 0.1351,
+            "first_seal_time": "13:45:40"
+          }
+        },
+        "sector_resonance": {
+          "score": 58.0,
+          "weight": 0.25,
+          "details": {
+            "sector_name": "半导体",
+            "sector_zt_count": 5,
+            "has_true_resonance": false,
+            "is_overcrowded": false,
+            "is_solo_zone": false
+          }
+        },
+        "consecutive_board_sentiment": {
+          "score": 52.0,
+          "weight": 0.35,
+          "details": {
+            "consecutive_boards": 1,
+            "base_board_score": 42.0,
+            "decay_factor": 1.0,
+            "sentiment_state": "退潮/弱势期",
+            "sentiment_adjustment": 10.0,
+            "is_spatial_leader": false
+          }
+        }
+      },
+      "why_not_in_topN": "诚邦股份 综合得分 58.13 (排第 10 名)，主要扣分点：封板强度得分仅 52.7 (低于60门槛)；板块共振得分仅 58.0 (低于60门槛)；连板阶梯得分仅 52.0 (低于60门槛)。"
+    },
+    {
+      "code": "000593",
+      "name": "德龙汇能",
+      "sector": "燃气Ⅱ",
+      "quant_score": 57.27,
+      "rank": 11,
       "consecutive_boards": 1,
       "change_pct": 10.02,
       "factor_rejection_breakdown": {
         "seal_strength": {
-          "score": 53.8,
+          "score": 59.3,
           "weight": 0.15,
           "details": {
-            "seal_ratio": 0.3654,
-            "first_seal_time": "14:18:36"
+            "seal_ratio": 0.1208,
+            "first_seal_time": "10:06:42"
           }
         },
         "sector_resonance": {
           "score": 55.0,
           "weight": 0.25,
           "details": {
-            "sector_name": "装修建材",
-            "sector_zt_count": 1,
+            "sector_name": "燃气Ⅱ",
+            "sector_zt_count": 2,
             "has_true_resonance": false,
             "is_overcrowded": false,
             "is_solo_zone": true
           }
         },
         "consecutive_board_sentiment": {
-          "score": 42.0,
+          "score": 52.0,
           "weight": 0.35,
           "details": {
             "consecutive_boards": 1,
             "base_board_score": 42.0,
             "decay_factor": 1.0,
-            "sentiment_state": "主升/强势期",
-            "sentiment_adjustment": 0.0,
+            "sentiment_state": "退潮/弱势期",
+            "sentiment_adjustment": 10.0,
             "is_spatial_leader": false
           }
         }
       },
-      "why_not_in_topN": "中旗新材 综合得分 60.0 (排第 9 名)，主要扣分点：封板强度得分仅 53.8 (低于60门槛)；板块共振得分仅 55.0 (低于60门槛)；连板阶梯得分仅 42.0 (低于60门槛)。"
+      "why_not_in_topN": "德龙汇能 综合得分 57.27 (排第 11 名)，主要扣分点：封板强度得分仅 59.3 (低于60门槛)；板块共振得分仅 55.0 (低于60门槛)；连板阶梯得分仅 52.0 (低于60门槛)。"
     },
     {
-      "code": "002364",
-      "name": "中恒电气",
-      "sector": "其他电源",
-      "quant_score": 59.81,
-      "rank": 10,
+      "code": "603926",
+      "name": "铁流股份",
+      "sector": "汽车零部",
+      "quant_score": 55.64,
+      "rank": 12,
       "consecutive_boards": 1,
       "change_pct": 10.0,
       "factor_rejection_breakdown": {
-        "sector_resonance": {
-          "score": 55.0,
+        "chip_structure": {
+          "score": 55.2,
           "weight": 0.25,
           "details": {
-            "sector_name": "其他电源",
-            "sector_zt_count": 1,
-            "has_true_resonance": false,
-            "is_overcrowded": false,
-            "is_solo_zone": true
+            "turnover_rate": 4.96,
+            "high_60d_breakout": false,
+            "broken_count": 1
           }
         },
-        "consecutive_board_sentiment": {
-          "score": 42.0,
-          "weight": 0.35,
-          "details": {
-            "consecutive_boards": 1,
-            "base_board_score": 42.0,
-            "decay_factor": 1.0,
-            "sentiment_state": "主升/强势期",
-            "sentiment_adjustment": 0.0,
-            "is_spatial_leader": false
-          }
-        }
-      },
-      "why_not_in_topN": "中恒电气 综合得分 59.81 (排第 10 名)，主要扣分点：板块共振得分仅 55.0 (低于60门槛)；连板阶梯得分仅 42.0 (低于60门槛)。"
-    },
-    {
-      "code": "605011",
-      "name": "杭州热电",
-      "sector": "电力",
-      "quant_score": 59.37,
-      "rank": 11,
-      "consecutive_boards": 2,
-      "change_pct": 10.03,
-      "factor_rejection_breakdown": {
         "sector_resonance": {
-          "score": 30.0,
+          "score": 58.0,
           "weight": 0.25,
           "details": {
-            "sector_name": "电力",
-            "sector_zt_count": 8,
-            "has_true_resonance": true,
-            "is_overcrowded": true,
+            "sector_name": "汽车零部",
+            "sector_zt_count": 3,
+            "has_true_resonance": false,
+            "is_overcrowded": false,
             "is_solo_zone": false
           }
+        },
+        "consecutive_board_sentiment": {
+          "score": 52.0,
+          "weight": 0.35,
+          "details": {
+            "consecutive_boards": 1,
+            "base_board_score": 42.0,
+            "decay_factor": 1.0,
+            "sentiment_state": "退潮/弱势期",
+            "sentiment_adjustment": 10.0,
+            "is_spatial_leader": false
+          }
         }
       },
-      "why_not_in_topN": "杭州热电 综合得分 59.37 (排第 11 名)，主要扣分点：板块共振得分仅 30.0 (低于60门槛)。"
+      "why_not_in_topN": "铁流股份 综合得分 55.64 (排第 12 名)，主要扣分点：筹码结构得分仅 55.2 (低于60门槛)；板块共振得分仅 58.0 (低于60门槛)；连板阶梯得分仅 52.0 (低于60门槛)。"
     },
     {
-      "code": "605179",
-      "name": "一鸣食品",
-      "sector": "饮料乳品",
-      "quant_score": 58.98,
-      "rank": 12,
-      "consecutive_boards": 3,
-      "change_pct": 10.0,
+      "code": "605555",
+      "name": "德昌股份",
+      "sector": "小家电",
+      "quant_score": 55.5,
+      "rank": 13,
+      "consecutive_boards": 1,
+      "change_pct": 10.03,
       "factor_rejection_breakdown": {
-        "seal_strength": {
-          "score": 10.0,
-          "weight": 0.15,
-          "details": {
-            "seal_ratio": 0.0096,
-            "first_seal_time": "09:39:32"
-          }
-        },
         "chip_structure": {
-          "score": 48.9,
+          "score": 54.4,
           "weight": 0.25,
           "details": {
-            "turnover_rate": 11.56,
+            "turnover_rate": 2.11,
             "high_60d_breakout": false,
-            "broken_count": 2
+            "broken_count": 0
           }
         },
         "sector_resonance": {
           "score": 55.0,
           "weight": 0.25,
           "details": {
-            "sector_name": "饮料乳品",
-            "sector_zt_count": 1,
-            "has_true_resonance": false,
+            "sector_name": "小家电",
+            "sector_zt_count": 2,
+            "has_true_resonance": true,
             "is_overcrowded": false,
             "is_solo_zone": true
           }
-        }
-      },
-      "why_not_in_topN": "一鸣食品 综合得分 58.98 (排第 12 名)，主要扣分点：封板强度得分仅 10.0 (低于60门槛)；筹码结构得分仅 48.9 (低于60门槛)；板块共振得分仅 55.0 (低于60门槛)。"
-    },
-    {
-      "code": "000533",
-      "name": "顺钠股份",
-      "sector": "电网设备",
-      "quant_score": 57.27,
-      "rank": 13,
-      "consecutive_boards": 1,
-      "change_pct": 9.97,
-      "factor_rejection_breakdown": {
-        "seal_strength": {
-          "score": 36.8,
-          "weight": 0.15,
-          "details": {
-            "seal_ratio": 0.0998,
-            "first_seal_time": "09:44:21"
-          }
         },
         "consecutive_board_sentiment": {
-          "score": 42.0,
+          "score": 52.0,
           "weight": 0.35,
           "details": {
             "consecutive_boards": 1,
             "base_board_score": 42.0,
             "decay_factor": 1.0,
-            "sentiment_state": "主升/强势期",
-            "sentiment_adjustment": 0.0,
+            "sentiment_state": "退潮/弱势期",
+            "sentiment_adjustment": 10.0,
             "is_spatial_leader": false
           }
         }
       },
-      "why_not_in_topN": "顺钠股份 综合得分 57.27 (排第 13 名)，主要扣分点：封板强度得分仅 36.8 (低于60门槛)；连板阶梯得分仅 42.0 (低于60门槛)。"
+      "why_not_in_topN": "德昌股份 综合得分 55.5 (排第 13 名)，主要扣分点：筹码结构得分仅 54.4 (低于60门槛)；板块共振得分仅 55.0 (低于60门槛)；连板阶梯得分仅 52.0 (低于60门槛)。"
     }
   ],
   "next_day_recommended_candidates": [
     {
-      "code": "603370",
-      "name": "华新精科",
-      "price": 33.25,
-      "change_pct": 9.99,
-      "consecutive_boards": 4,
-      "sector": "电机Ⅱ",
-      "quant_score": 79.95,
-      "turnover_rate": 6.09,
-      "seal_ratio_pct": 51.63,
-      "first_seal_time": "09:30:06",
-      "recommend_reason": "综合量化得分 79.95 (排第 1 名)。首次封板 09:30:06。所属板块：电机Ⅱ。",
-      "operation_guide": null
-    },
-    {
-      "code": "600797",
-      "name": "浙大网新",
-      "price": 8.94,
-      "change_pct": 9.96,
-      "consecutive_boards": 3,
-      "sector": "IT服务Ⅱ",
-      "quant_score": 76.85,
-      "turnover_rate": 1.72,
-      "seal_ratio_pct": 567.47,
-      "first_seal_time": "09:25:00",
-      "recommend_reason": "综合量化得分 76.85 (排第 2 名)。首次封板 09:25:00。所属板块：IT服务Ⅱ。",
-      "operation_guide": null
-    },
-    {
-      "code": "603191",
-      "name": "望变电气",
-      "price": 13.53,
-      "change_pct": 10.0,
-      "consecutive_boards": 3,
-      "sector": "电网设备",
-      "quant_score": 70.65,
-      "turnover_rate": 12.68,
-      "seal_ratio_pct": 7.11,
-      "first_seal_time": "09:49:09",
-      "recommend_reason": "综合量化得分 70.65 (排第 3 名)。首次封板 09:49:09。所属板块：电网设备。",
-      "operation_guide": null
-    },
-    {
-      "code": "000818",
-      "name": "航锦科技",
-      "price": 11.35,
-      "change_pct": 9.98,
+      "code": "001259",
+      "name": "利仁科技",
+      "price": 40.67,
+      "change_pct": 10.01,
       "consecutive_boards": 2,
-      "sector": "化学原料",
-      "quant_score": 66.56,
-      "turnover_rate": 2.24,
-      "seal_ratio_pct": 77.37,
-      "first_seal_time": "09:25:00",
-      "recommend_reason": "综合量化得分 66.56 (排第 4 名)。首次封板 09:25:00。所属板块：化学原料。",
-      "operation_guide": null
-    },
-    {
-      "code": "001230",
-      "name": "劲旅环境",
-      "price": 16.21,
-      "change_pct": 9.97,
-      "consecutive_boards": 2,
-      "sector": "环境治理",
-      "quant_score": 65.64,
-      "turnover_rate": 10.67,
-      "seal_ratio_pct": 171.22,
-      "first_seal_time": "09:32:21",
-      "recommend_reason": "综合量化得分 65.64 (排第 5 名)。首次封板 09:32:21。所属板块：环境治理。",
-      "operation_guide": null
-    },
-    {
-      "code": "600396",
-      "name": "华电辽能",
-      "price": 10.13,
-      "change_pct": 9.99,
-      "consecutive_boards": 2,
-      "sector": "电力",
-      "quant_score": 61.56,
-      "turnover_rate": 7.07,
-      "seal_ratio_pct": 30.78,
-      "first_seal_time": "09:46:32",
-      "recommend_reason": "综合量化得分 61.56 (排第 6 名)。首次封板 09:46:32。所属板块：电力。",
+      "sector": "小家电",
+      "quant_score": 81.25,
+      "turnover_rate": 1.3,
+      "seal_ratio_pct": 181.6,
+      "first_seal_time": "09:30:00",
+      "recommend_reason": "综合量化得分 81.25 (排第 1 名)。首次封板 09:30:00。所属板块：小家电。",
       "operation_guide": null
     },
     {
       "code": "600719",
       "name": "大连热电",
-      "price": 6.78,
-      "change_pct": 10.06,
-      "consecutive_boards": 2,
+      "price": 7.46,
+      "change_pct": 10.03,
+      "consecutive_boards": 3,
       "sector": "电力",
-      "quant_score": 61.03,
-      "turnover_rate": 1.26,
-      "seal_ratio_pct": 216.41,
-      "first_seal_time": "09:25:01",
-      "recommend_reason": "综合量化得分 61.03 (排第 7 名)。首次封板 09:25:01。所属板块：电力。",
+      "quant_score": 75.94,
+      "turnover_rate": 2.77,
+      "seal_ratio_pct": 129.8,
+      "first_seal_time": "09:25:02",
+      "recommend_reason": "综合量化得分 75.94 (排第 2 名)。首次封板 09:25:02。所属板块：电力。",
       "operation_guide": null
     },
     {
-      "code": "001201",
-      "name": "东瑞股份",
-      "price": 22.28,
+      "code": "002364",
+      "name": "中恒电气",
+      "price": 26.0,
+      "change_pct": 9.98,
+      "consecutive_boards": 2,
+      "sector": "其他电源",
+      "quant_score": 68.74,
+      "turnover_rate": 14.41,
+      "seal_ratio_pct": 7.44,
+      "first_seal_time": "11:19:24",
+      "recommend_reason": "综合量化得分 68.74 (排第 3 名)。首次封板 11:19:24。所属板块：其他电源。",
+      "operation_guide": null
+    },
+    {
+      "code": "603637",
+      "name": "镇海股份",
+      "price": 10.98,
       "change_pct": 10.02,
       "consecutive_boards": 1,
-      "sector": "养殖业",
-      "quant_score": 60.62,
-      "turnover_rate": 5.19,
-      "seal_ratio_pct": 26.6,
-      "first_seal_time": "09:37:42",
-      "recommend_reason": "综合量化得分 60.62 (排第 8 名)。首次封板 09:37:42。所属板块：养殖业。",
+      "sector": "专业工程",
+      "quant_score": 65.73,
+      "turnover_rate": 4.83,
+      "seal_ratio_pct": 61.22,
+      "first_seal_time": "09:50:22",
+      "recommend_reason": "综合量化得分 65.73 (排第 4 名)。首次封板 09:50:22。所属板块：专业工程。",
+      "operation_guide": null
+    },
+    {
+      "code": "002674",
+      "name": "兴业科技",
+      "price": 17.15,
+      "change_pct": 10.01,
+      "consecutive_boards": 1,
+      "sector": "纺织制造",
+      "quant_score": 61.91,
+      "turnover_rate": 4.45,
+      "seal_ratio_pct": 29.93,
+      "first_seal_time": "09:57:24",
+      "recommend_reason": "综合量化得分 61.91 (排第 5 名)。首次封板 09:57:24。所属板块：纺织制造。",
+      "operation_guide": null
+    },
+    {
+      "code": "600903",
+      "name": "贵州燃气",
+      "price": 6.15,
+      "change_pct": 10.02,
+      "consecutive_boards": 1,
+      "sector": "燃气Ⅱ",
+      "quant_score": 61.1,
+      "turnover_rate": 3.67,
+      "seal_ratio_pct": 23.27,
+      "first_seal_time": "09:58:51",
+      "recommend_reason": "综合量化得分 61.1 (排第 6 名)。首次封板 09:58:51。所属板块：燃气Ⅱ。",
+      "operation_guide": null
+    },
+    {
+      "code": "001212",
+      "name": "中旗新材",
+      "price": 29.71,
+      "change_pct": 10.0,
+      "consecutive_boards": 2,
+      "sector": "装修建材",
+      "quant_score": 61.07,
+      "turnover_rate": 11.25,
+      "seal_ratio_pct": 4.34,
+      "first_seal_time": "10:12:06",
+      "recommend_reason": "综合量化得分 61.07 (排第 7 名)。首次封板 10:12:06。所属板块：装修建材。",
+      "operation_guide": null
+    },
+    {
+      "code": "600877",
+      "name": "电科芯片",
+      "price": 11.32,
+      "change_pct": 10.01,
+      "consecutive_boards": 1,
+      "sector": "半导体",
+      "quant_score": 60.07,
+      "turnover_rate": 2.52,
+      "seal_ratio_pct": 30.01,
+      "first_seal_time": "09:31:27",
+      "recommend_reason": "综合量化得分 60.07 (排第 8 名)。首次封板 09:31:27。所属板块：半导体。",
       "operation_guide": null
     }
   ],
   "aug21_top4_evaluations": [
     {
-      "code": "603370",
-      "name": "华新精科",
+      "code": "001259",
+      "name": "利仁科技",
       "review_rank": 1,
-      "quant_score": 79.95,
-      "consecutive_boards": 4,
-      "sector": "电机Ⅱ",
-      "price": 33.25,
-      "change_pct": 9.99,
-      "amount": 169595328.0,
-      "float_market_cap": 2808085624.75,
-      "turnover_rate": 6.09,
-      "seal_amount": 87567665.0,
-      "seal_ratio_pct": 51.63,
-      "first_seal_time": "09:30:06",
-      "last_seal_time": "09:30:06",
+      "quant_score": 81.25,
+      "consecutive_boards": 2,
+      "sector": "小家电",
+      "price": 40.67,
+      "change_pct": 10.01,
+      "amount": 25129617.0,
+      "float_market_cap": 1933634774.3300002,
+      "turnover_rate": 1.3,
+      "seal_amount": 45635807.0,
+      "seal_ratio_pct": 181.6,
+      "first_seal_time": "09:30:00",
+      "last_seal_time": "09:30:00",
       "broken_count": 0,
       "institution_ratio_pct": null,
       "data_source": "akshare",
       "holding_status": null,
-      "evaluation_verdict": "综合量化得分 79.95 (排名 1)",
-      "detailed_analysis": "综合量化打分 79.95 (排第 1 名)。首次封板 09:30:06。换手率 6.09%。电机Ⅱ 板块内 1 家涨停共振。情绪状态：主升/强势期。",
+      "evaluation_verdict": "综合量化得分 81.25 (排名 1)",
+      "detailed_analysis": "综合量化打分 81.25 (排第 1 名)。首次封板 09:30:00。换手率 1.3%。小家电 板块内 2 家涨停共振。情绪状态：退潮/弱势期。",
       "factor_breakdown": {
         "consecutive_board_sentiment": {
-          "score": 84.0,
+          "score": 74.0,
           "weight": 0.35,
-          "weighted_score": 29.4,
-          "consecutive_boards": 4,
-          "base_board_score": 84.0,
+          "weighted_score": 25.9,
+          "consecutive_boards": 2,
+          "base_board_score": 64.0,
           "decay_factor": 1.0,
-          "sentiment_state": "主升/强势期",
-          "sentiment_adjustment": 0.0,
-          "is_spatial_leader": false
-        },
-        "seal_strength": {
-          "score": 88.95,
-          "weight": 0.15,
-          "weighted_score": 13.34,
-          "seal_ratio": 0.5163,
-          "first_seal_time": "09:30:06"
-        },
-        "chip_structure": {
-          "score": 93.85,
-          "weight": 0.25,
-          "weighted_score": 23.46,
-          "turnover_rate": 6.09,
-          "high_60d_breakout": true,
-          "broken_count": 0
-        },
-        "sector_resonance": {
-          "score": 55.0,
-          "weight": 0.25,
-          "weighted_score": 13.75,
-          "sector_name": "电机Ⅱ",
-          "sector_zt_count": 1,
-          "has_true_resonance": false,
-          "is_overcrowded": false,
-          "is_solo_zone": true
-        }
-      }
-    },
-    {
-      "code": "600797",
-      "name": "浙大网新",
-      "review_rank": 2,
-      "quant_score": 76.85,
-      "consecutive_boards": 3,
-      "sector": "IT服务Ⅱ",
-      "price": 8.94,
-      "change_pct": 9.96,
-      "amount": 157960583.0,
-      "float_market_cap": 9186085747.8,
-      "turnover_rate": 1.72,
-      "seal_amount": 896372059.0,
-      "seal_ratio_pct": 567.47,
-      "first_seal_time": "09:25:00",
-      "last_seal_time": "09:25:00",
-      "broken_count": 0,
-      "institution_ratio_pct": null,
-      "data_source": "akshare",
-      "holding_status": null,
-      "evaluation_verdict": "综合量化得分 76.85 (排名 2)",
-      "detailed_analysis": "综合量化打分 76.85 (排第 2 名)。首次封板 09:25:00。换手率 1.72%。IT服务Ⅱ 板块内 2 家涨停共振。情绪状态：主升/强势期。",
-      "factor_breakdown": {
-        "consecutive_board_sentiment": {
-          "score": 90.0,
-          "weight": 0.35,
-          "weighted_score": 31.5,
-          "consecutive_boards": 3,
-          "base_board_score": 90.0,
-          "decay_factor": 1.0,
-          "sentiment_state": "主升/强势期",
-          "sentiment_adjustment": 0.0,
+          "sentiment_state": "退潮/弱势期",
+          "sentiment_adjustment": 10.0,
           "is_spatial_leader": false
         },
         "seal_strength": {
           "score": 100.0,
           "weight": 0.15,
           "weighted_score": 15.0,
-          "seal_ratio": 5.6747,
-          "first_seal_time": "09:25:00"
+          "seal_ratio": 1.816,
+          "first_seal_time": "09:30:00"
         },
         "chip_structure": {
           "score": 66.4,
           "weight": 0.25,
           "weighted_score": 16.6,
-          "turnover_rate": 1.72,
+          "turnover_rate": 1.3,
           "high_60d_breakout": true,
           "broken_count": 0
         },
         "sector_resonance": {
-          "score": 55.0,
+          "score": 95.0,
           "weight": 0.25,
-          "weighted_score": 13.75,
-          "sector_name": "IT服务Ⅱ",
+          "weighted_score": 23.75,
+          "sector_name": "小家电",
           "sector_zt_count": 2,
-          "has_true_resonance": false,
-          "is_overcrowded": false,
-          "is_solo_zone": true
-        }
-      }
-    },
-    {
-      "code": "603191",
-      "name": "望变电气",
-      "review_rank": 3,
-      "quant_score": 70.65,
-      "consecutive_boards": 3,
-      "sector": "电网设备",
-      "price": 13.53,
-      "change_pct": 10.0,
-      "amount": 539000960.0,
-      "float_market_cap": 4464421565.67,
-      "turnover_rate": 12.68,
-      "seal_amount": 38309396.0,
-      "seal_ratio_pct": 7.11,
-      "first_seal_time": "09:49:09",
-      "last_seal_time": "10:00:30",
-      "broken_count": 1,
-      "institution_ratio_pct": null,
-      "data_source": "akshare",
-      "holding_status": null,
-      "evaluation_verdict": "综合量化得分 70.65 (排名 3)",
-      "detailed_analysis": "综合量化打分 70.65 (排第 3 名)。首次封板 09:49:09。换手率 12.68%。电网设备 板块内 3 家涨停共振。情绪状态：主升/强势期。",
-      "factor_breakdown": {
-        "consecutive_board_sentiment": {
-          "score": 90.0,
-          "weight": 0.35,
-          "weighted_score": 31.5,
-          "consecutive_boards": 3,
-          "base_board_score": 90.0,
-          "decay_factor": 1.0,
-          "sentiment_state": "主升/强势期",
-          "sentiment_adjustment": 0.0,
-          "is_spatial_leader": false
-        },
-        "seal_strength": {
-          "score": 14.630000000000003,
-          "weight": 0.15,
-          "weighted_score": 2.19,
-          "seal_ratio": 0.0711,
-          "first_seal_time": "09:49:09"
-        },
-        "chip_structure": {
-          "score": 59.83,
-          "weight": 0.25,
-          "weighted_score": 14.96,
-          "turnover_rate": 12.68,
-          "high_60d_breakout": false,
-          "broken_count": 1
-        },
-        "sector_resonance": {
-          "score": 88.0,
-          "weight": 0.25,
-          "weighted_score": 22.0,
-          "sector_name": "电网设备",
-          "sector_zt_count": 3,
           "has_true_resonance": true,
           "is_overcrowded": false,
-          "is_solo_zone": false
-        }
-      }
-    },
-    {
-      "code": "000818",
-      "name": "航锦科技",
-      "review_rank": 4,
-      "quant_score": 66.56,
-      "consecutive_boards": 2,
-      "sector": "化学原料",
-      "price": 11.35,
-      "change_pct": 9.98,
-      "amount": 167434610.0,
-      "float_market_cap": 7470699832.65,
-      "turnover_rate": 2.24,
-      "seal_amount": 129547765.0,
-      "seal_ratio_pct": 77.37,
-      "first_seal_time": "09:25:00",
-      "last_seal_time": "09:25:00",
-      "broken_count": 0,
-      "institution_ratio_pct": null,
-      "data_source": "akshare",
-      "holding_status": null,
-      "evaluation_verdict": "综合量化得分 66.56 (排名 4)",
-      "detailed_analysis": "综合量化打分 66.56 (排第 4 名)。首次封板 09:25:00。换手率 2.24%。化学原料 板块内 1 家涨停共振。情绪状态：主升/强势期。",
-      "factor_breakdown": {
-        "consecutive_board_sentiment": {
-          "score": 64.0,
-          "weight": 0.35,
-          "weighted_score": 22.4,
-          "consecutive_boards": 2,
-          "base_board_score": 64.0,
-          "decay_factor": 1.0,
-          "sentiment_state": "主升/强势期",
-          "sentiment_adjustment": 0.0,
-          "is_spatial_leader": false
-        },
-        "seal_strength": {
-          "score": 92.1,
-          "weight": 0.15,
-          "weighted_score": 13.81,
-          "seal_ratio": 0.7737,
-          "first_seal_time": "09:25:00"
-        },
-        "chip_structure": {
-          "score": 66.4,
-          "weight": 0.25,
-          "weighted_score": 16.6,
-          "turnover_rate": 2.24,
-          "high_60d_breakout": true,
-          "broken_count": 0
-        },
-        "sector_resonance": {
-          "score": 55.0,
-          "weight": 0.25,
-          "weighted_score": 13.75,
-          "sector_name": "化学原料",
-          "sector_zt_count": 1,
-          "has_true_resonance": false,
-          "is_overcrowded": false,
           "is_solo_zone": true
-        }
-      }
-    },
-    {
-      "code": "001230",
-      "name": "劲旅环境",
-      "review_rank": 5,
-      "quant_score": 65.64,
-      "consecutive_boards": 2,
-      "sector": "环境治理",
-      "price": 16.21,
-      "change_pct": 9.97,
-      "amount": 189751259.0,
-      "float_market_cap": 1794307237.38,
-      "turnover_rate": 10.67,
-      "seal_amount": 324897516.0,
-      "seal_ratio_pct": 171.22,
-      "first_seal_time": "09:32:21",
-      "last_seal_time": "09:33:51",
-      "broken_count": 2,
-      "institution_ratio_pct": null,
-      "data_source": "akshare",
-      "holding_status": null,
-      "evaluation_verdict": "综合量化得分 65.64 (排名 5)",
-      "detailed_analysis": "综合量化打分 65.64 (排第 5 名)。首次封板 09:32:21。换手率 10.67%。环境治理 板块内 2 家涨停共振。情绪状态：主升/强势期。",
-      "factor_breakdown": {
-        "consecutive_board_sentiment": {
-          "score": 64.0,
-          "weight": 0.35,
-          "weighted_score": 22.4,
-          "consecutive_boards": 2,
-          "base_board_score": 64.0,
-          "decay_factor": 1.0,
-          "sentiment_state": "主升/强势期",
-          "sentiment_adjustment": 0.0,
-          "is_spatial_leader": false
-        },
-        "seal_strength": {
-          "score": 93.68,
-          "weight": 0.15,
-          "weighted_score": 14.05,
-          "seal_ratio": 1.7122,
-          "first_seal_time": "09:32:21"
-        },
-        "chip_structure": {
-          "score": 61.76,
-          "weight": 0.25,
-          "weighted_score": 15.44,
-          "turnover_rate": 10.67,
-          "high_60d_breakout": true,
-          "broken_count": 2
-        },
-        "sector_resonance": {
-          "score": 55.0,
-          "weight": 0.25,
-          "weighted_score": 13.75,
-          "sector_name": "环境治理",
-          "sector_zt_count": 2,
-          "has_true_resonance": false,
-          "is_overcrowded": false,
-          "is_solo_zone": true
-        }
-      }
-    },
-    {
-      "code": "600396",
-      "name": "华电辽能",
-      "review_rank": 6,
-      "quant_score": 61.56,
-      "consecutive_boards": 2,
-      "sector": "电力",
-      "price": 10.13,
-      "change_pct": 9.99,
-      "amount": 1020487040.0,
-      "float_market_cap": 14918520056.210001,
-      "turnover_rate": 7.07,
-      "seal_amount": 314079637.0,
-      "seal_ratio_pct": 30.78,
-      "first_seal_time": "09:46:32",
-      "last_seal_time": "09:46:32",
-      "broken_count": 0,
-      "institution_ratio_pct": null,
-      "data_source": "akshare",
-      "holding_status": null,
-      "evaluation_verdict": "综合量化得分 61.56 (排名 6)",
-      "detailed_analysis": "综合量化打分 61.56 (排第 6 名)。首次封板 09:46:32。换手率 7.07%。电力 板块内 8 家涨停共振。情绪状态：主升/强势期。",
-      "factor_breakdown": {
-        "consecutive_board_sentiment": {
-          "score": 64.0,
-          "weight": 0.35,
-          "weighted_score": 22.4,
-          "consecutive_boards": 2,
-          "base_board_score": 64.0,
-          "decay_factor": 1.0,
-          "sentiment_state": "主升/强势期",
-          "sentiment_adjustment": 0.0,
-          "is_spatial_leader": false
-        },
-        "seal_strength": {
-          "score": 73.05,
-          "weight": 0.15,
-          "weighted_score": 10.96,
-          "seal_ratio": 0.3078,
-          "first_seal_time": "09:46:32"
-        },
-        "chip_structure": {
-          "score": 82.79,
-          "weight": 0.25,
-          "weighted_score": 20.7,
-          "turnover_rate": 7.07,
-          "high_60d_breakout": false,
-          "broken_count": 0
-        },
-        "sector_resonance": {
-          "score": 30.0,
-          "weight": 0.25,
-          "weighted_score": 7.5,
-          "sector_name": "电力",
-          "sector_zt_count": 8,
-          "has_true_resonance": true,
-          "is_overcrowded": true,
-          "is_solo_zone": false
         }
       }
     },
     {
       "code": "600719",
       "name": "大连热电",
-      "review_rank": 7,
-      "quant_score": 61.03,
-      "consecutive_boards": 2,
+      "review_rank": 2,
+      "quant_score": 75.94,
+      "consecutive_boards": 3,
       "sector": "电力",
-      "price": 6.78,
-      "change_pct": 10.06,
-      "amount": 34573932.0,
-      "float_market_cap": 2743185288.0,
-      "turnover_rate": 1.26,
-      "seal_amount": 74821368.0,
-      "seal_ratio_pct": 216.41,
-      "first_seal_time": "09:25:01",
-      "last_seal_time": "09:25:01",
+      "price": 7.46,
+      "change_pct": 10.03,
+      "amount": 83501899.0,
+      "float_market_cap": 3018313016.0,
+      "turnover_rate": 2.77,
+      "seal_amount": 108386026.0,
+      "seal_ratio_pct": 129.8,
+      "first_seal_time": "09:25:02",
+      "last_seal_time": "09:25:02",
       "broken_count": 0,
       "institution_ratio_pct": null,
       "data_source": "akshare",
       "holding_status": null,
-      "evaluation_verdict": "综合量化得分 61.03 (排名 7)",
-      "detailed_analysis": "综合量化打分 61.03 (排第 7 名)。首次封板 09:25:01。换手率 1.26%。电力 板块内 8 家涨停共振。情绪状态：主升/强势期。",
+      "evaluation_verdict": "综合量化得分 75.94 (排名 2)",
+      "detailed_analysis": "综合量化打分 75.94 (排第 2 名)。首次封板 09:25:02。换手率 2.77%。电力 板块内 2 家涨停共振。情绪状态：退潮/弱势期。",
       "factor_breakdown": {
         "consecutive_board_sentiment": {
-          "score": 64.0,
+          "score": 60.0,
           "weight": 0.35,
-          "weighted_score": 22.4,
-          "consecutive_boards": 2,
-          "base_board_score": 64.0,
+          "weighted_score": 21.0,
+          "consecutive_boards": 3,
+          "base_board_score": 90.0,
           "decay_factor": 1.0,
-          "sentiment_state": "主升/强势期",
-          "sentiment_adjustment": 0.0,
-          "is_spatial_leader": false
+          "sentiment_state": "退潮/弱势期",
+          "sentiment_adjustment": -30.0,
+          "is_spatial_leader": true
         },
         "seal_strength": {
-          "score": 96.84,
+          "score": 97.27,
           "weight": 0.15,
-          "weighted_score": 14.53,
-          "seal_ratio": 2.1641,
-          "first_seal_time": "09:25:01"
+          "weighted_score": 14.59,
+          "seal_ratio": 1.298,
+          "first_seal_time": "09:25:02"
         },
         "chip_structure": {
           "score": 66.4,
           "weight": 0.25,
           "weighted_score": 16.6,
-          "turnover_rate": 1.26,
+          "turnover_rate": 2.77,
           "high_60d_breakout": true,
           "broken_count": 0
         },
         "sector_resonance": {
-          "score": 30.0,
+          "score": 95.0,
           "weight": 0.25,
-          "weighted_score": 7.5,
+          "weighted_score": 23.75,
           "sector_name": "电力",
-          "sector_zt_count": 8,
+          "sector_zt_count": 2,
           "has_true_resonance": true,
-          "is_overcrowded": true,
-          "is_solo_zone": false
+          "is_overcrowded": false,
+          "is_solo_zone": true
         }
       }
     },
     {
-      "code": "001201",
-      "name": "东瑞股份",
-      "review_rank": 8,
-      "quant_score": 60.62,
-      "consecutive_boards": 1,
-      "sector": "养殖业",
-      "price": 22.28,
-      "change_pct": 10.02,
-      "amount": 241429314.0,
-      "float_market_cap": 4734664760.6,
-      "turnover_rate": 5.19,
-      "seal_amount": 64221297.0,
-      "seal_ratio_pct": 26.6,
-      "first_seal_time": "09:37:42",
-      "last_seal_time": "09:37:42",
+      "code": "002364",
+      "name": "中恒电气",
+      "review_rank": 3,
+      "quant_score": 68.74,
+      "consecutive_boards": 2,
+      "sector": "其他电源",
+      "price": 26.0,
+      "change_pct": 9.98,
+      "amount": 2031702752.0,
+      "float_market_cap": 14512080310.0,
+      "turnover_rate": 14.41,
+      "seal_amount": 151108750.0,
+      "seal_ratio_pct": 7.44,
+      "first_seal_time": "11:19:24",
+      "last_seal_time": "11:19:24",
       "broken_count": 0,
       "institution_ratio_pct": null,
       "data_source": "akshare",
       "holding_status": null,
-      "evaluation_verdict": "综合量化得分 60.62 (排名 8)",
-      "detailed_analysis": "综合量化打分 60.62 (排第 8 名)。首次封板 09:37:42。换手率 5.19%。养殖业 板块内 1 家涨停共振。情绪状态：主升/强势期。",
+      "evaluation_verdict": "综合量化得分 68.74 (排名 3)",
+      "detailed_analysis": "综合量化打分 68.74 (排第 3 名)。首次封板 11:19:24。换手率 14.41%。其他电源 板块内 1 家涨停共振。情绪状态：退潮/弱势期。",
       "factor_breakdown": {
         "consecutive_board_sentiment": {
-          "score": 42.0,
+          "score": 74.0,
           "weight": 0.35,
-          "weighted_score": 14.7,
-          "consecutive_boards": 1,
-          "base_board_score": 42.0,
+          "weighted_score": 25.9,
+          "consecutive_boards": 2,
+          "base_board_score": 64.0,
           "decay_factor": 1.0,
-          "sentiment_state": "主升/强势期",
-          "sentiment_adjustment": 0.0,
+          "sentiment_state": "退潮/弱势期",
+          "sentiment_adjustment": 10.0,
           "is_spatial_leader": false
         },
         "seal_strength": {
-          "score": 79.47,
+          "score": 3.6400000000000006,
           "weight": 0.15,
-          "weighted_score": 11.92,
-          "seal_ratio": 0.266,
-          "first_seal_time": "09:37:42"
+          "weighted_score": 0.55,
+          "seal_ratio": 0.0744,
+          "first_seal_time": "11:19:24"
         },
         "chip_structure": {
-          "score": 80.98,
+          "score": 74.17,
           "weight": 0.25,
-          "weighted_score": 20.25,
-          "turnover_rate": 5.19,
+          "weighted_score": 18.54,
+          "turnover_rate": 14.41,
+          "high_60d_breakout": false,
+          "broken_count": 0
+        },
+        "sector_resonance": {
+          "score": 95.0,
+          "weight": 0.25,
+          "weighted_score": 23.75,
+          "sector_name": "其他电源",
+          "sector_zt_count": 1,
+          "has_true_resonance": false,
+          "is_overcrowded": false,
+          "is_solo_zone": true
+        }
+      }
+    },
+    {
+      "code": "603637",
+      "name": "镇海股份",
+      "review_rank": 4,
+      "quant_score": 65.73,
+      "consecutive_boards": 1,
+      "sector": "专业工程",
+      "price": 10.98,
+      "change_pct": 10.02,
+      "amount": 123933086.0,
+      "float_market_cap": 2620770929.46,
+      "turnover_rate": 4.83,
+      "seal_amount": 75866891.0,
+      "seal_ratio_pct": 61.22,
+      "first_seal_time": "09:50:22",
+      "last_seal_time": "09:50:22",
+      "broken_count": 0,
+      "institution_ratio_pct": null,
+      "data_source": "akshare",
+      "holding_status": null,
+      "evaluation_verdict": "综合量化得分 65.73 (排名 4)",
+      "detailed_analysis": "综合量化打分 65.73 (排第 4 名)。首次封板 09:50:22。换手率 4.83%。专业工程 板块内 1 家涨停共振。情绪状态：退潮/弱势期。",
+      "factor_breakdown": {
+        "consecutive_board_sentiment": {
+          "score": 52.0,
+          "weight": 0.35,
+          "weighted_score": 18.2,
+          "consecutive_boards": 1,
+          "base_board_score": 42.0,
+          "decay_factor": 1.0,
+          "sentiment_state": "退潮/弱势期",
+          "sentiment_adjustment": 10.0,
+          "is_spatial_leader": false
+        },
+        "seal_strength": {
+          "score": 86.55,
+          "weight": 0.15,
+          "weighted_score": 12.98,
+          "seal_ratio": 0.6122,
+          "first_seal_time": "09:50:22"
+        },
+        "chip_structure": {
+          "score": 83.2,
+          "weight": 0.25,
+          "weighted_score": 20.8,
+          "turnover_rate": 4.83,
+          "high_60d_breakout": true,
+          "broken_count": 0
+        },
+        "sector_resonance": {
+          "score": 55.0,
+          "weight": 0.25,
+          "weighted_score": 13.75,
+          "sector_name": "专业工程",
+          "sector_zt_count": 1,
+          "has_true_resonance": false,
+          "is_overcrowded": false,
+          "is_solo_zone": true
+        }
+      }
+    },
+    {
+      "code": "002674",
+      "name": "兴业科技",
+      "review_rank": 5,
+      "quant_score": 61.91,
+      "consecutive_boards": 1,
+      "sector": "纺织制造",
+      "price": 17.15,
+      "change_pct": 10.01,
+      "amount": 217856505.0,
+      "float_market_cap": 5017466631.799999,
+      "turnover_rate": 4.45,
+      "seal_amount": 65211160.0,
+      "seal_ratio_pct": 29.93,
+      "first_seal_time": "09:57:24",
+      "last_seal_time": "09:57:24",
+      "broken_count": 0,
+      "institution_ratio_pct": null,
+      "data_source": "akshare",
+      "holding_status": null,
+      "evaluation_verdict": "综合量化得分 61.91 (排名 5)",
+      "detailed_analysis": "综合量化打分 61.91 (排第 5 名)。首次封板 09:57:24。换手率 4.45%。纺织制造 板块内 1 家涨停共振。情绪状态：退潮/弱势期。",
+      "factor_breakdown": {
+        "consecutive_board_sentiment": {
+          "score": 52.0,
+          "weight": 0.35,
+          "weighted_score": 18.2,
+          "consecutive_boards": 1,
+          "base_board_score": 42.0,
+          "decay_factor": 1.0,
+          "sentiment_state": "退潮/弱势期",
+          "sentiment_adjustment": 10.0,
+          "is_spatial_leader": false
+        },
+        "seal_strength": {
+          "score": 81.09,
+          "weight": 0.15,
+          "weighted_score": 12.16,
+          "seal_ratio": 0.2993,
+          "first_seal_time": "09:57:24"
+        },
+        "chip_structure": {
+          "score": 71.2,
+          "weight": 0.25,
+          "weighted_score": 17.8,
+          "turnover_rate": 4.45,
           "high_60d_breakout": false,
           "broken_count": 0
         },
@@ -2511,301 +2133,520 @@
           "score": 55.0,
           "weight": 0.25,
           "weighted_score": 13.75,
-          "sector_name": "养殖业",
+          "sector_name": "纺织制造",
           "sector_zt_count": 1,
           "has_true_resonance": false,
           "is_overcrowded": false,
           "is_solo_zone": true
+        }
+      }
+    },
+    {
+      "code": "600903",
+      "name": "贵州燃气",
+      "review_rank": 6,
+      "quant_score": 61.1,
+      "consecutive_boards": 1,
+      "sector": "燃气Ⅱ",
+      "price": 6.15,
+      "change_pct": 10.02,
+      "amount": 254337771.0,
+      "float_market_cap": 7158581974.35,
+      "turnover_rate": 3.67,
+      "seal_amount": 59175601.0,
+      "seal_ratio_pct": 23.27,
+      "first_seal_time": "09:58:51",
+      "last_seal_time": "09:58:51",
+      "broken_count": 0,
+      "institution_ratio_pct": null,
+      "data_source": "akshare",
+      "holding_status": null,
+      "evaluation_verdict": "综合量化得分 61.1 (排名 6)",
+      "detailed_analysis": "综合量化打分 61.1 (排第 6 名)。首次封板 09:58:51。换手率 3.67%。燃气Ⅱ 板块内 2 家涨停共振。情绪状态：退潮/弱势期。",
+      "factor_breakdown": {
+        "consecutive_board_sentiment": {
+          "score": 52.0,
+          "weight": 0.35,
+          "weighted_score": 18.2,
+          "consecutive_boards": 1,
+          "base_board_score": 42.0,
+          "decay_factor": 1.0,
+          "sentiment_state": "退潮/弱势期",
+          "sentiment_adjustment": 10.0,
+          "is_spatial_leader": false
+        },
+        "seal_strength": {
+          "score": 75.64,
+          "weight": 0.15,
+          "weighted_score": 11.35,
+          "seal_ratio": 0.2327,
+          "first_seal_time": "09:58:51"
+        },
+        "chip_structure": {
+          "score": 71.2,
+          "weight": 0.25,
+          "weighted_score": 17.8,
+          "turnover_rate": 3.67,
+          "high_60d_breakout": false,
+          "broken_count": 0
+        },
+        "sector_resonance": {
+          "score": 55.0,
+          "weight": 0.25,
+          "weighted_score": 13.75,
+          "sector_name": "燃气Ⅱ",
+          "sector_zt_count": 2,
+          "has_true_resonance": false,
+          "is_overcrowded": false,
+          "is_solo_zone": true
+        }
+      }
+    },
+    {
+      "code": "001212",
+      "name": "中旗新材",
+      "review_rank": 7,
+      "quant_score": 61.07,
+      "consecutive_boards": 2,
+      "sector": "装修建材",
+      "price": 29.71,
+      "change_pct": 10.0,
+      "amount": 573225216.0,
+      "float_market_cap": 5366411799.79,
+      "turnover_rate": 11.25,
+      "seal_amount": 24906130.0,
+      "seal_ratio_pct": 4.34,
+      "first_seal_time": "10:12:06",
+      "last_seal_time": "13:21:21",
+      "broken_count": 3,
+      "institution_ratio_pct": null,
+      "data_source": "akshare",
+      "holding_status": null,
+      "evaluation_verdict": "综合量化得分 61.07 (排名 7)",
+      "detailed_analysis": "综合量化打分 61.07 (排第 7 名)。首次封板 10:12:06。换手率 11.25%。装修建材 板块内 1 家涨停共振。情绪状态：退潮/弱势期。",
+      "factor_breakdown": {
+        "consecutive_board_sentiment": {
+          "score": 74.0,
+          "weight": 0.35,
+          "weighted_score": 25.9,
+          "consecutive_boards": 2,
+          "base_board_score": 64.0,
+          "decay_factor": 1.0,
+          "sentiment_state": "退潮/弱势期",
+          "sentiment_adjustment": 10.0,
+          "is_spatial_leader": false
+        },
+        "seal_strength": {
+          "score": 7.450000000000003,
+          "weight": 0.15,
+          "weighted_score": 1.12,
+          "seal_ratio": 0.0434,
+          "first_seal_time": "10:12:06"
+        },
+        "chip_structure": {
+          "score": 41.2,
+          "weight": 0.25,
+          "weighted_score": 10.3,
+          "turnover_rate": 11.25,
+          "high_60d_breakout": false,
+          "broken_count": 3
+        },
+        "sector_resonance": {
+          "score": 95.0,
+          "weight": 0.25,
+          "weighted_score": 23.75,
+          "sector_name": "装修建材",
+          "sector_zt_count": 1,
+          "has_true_resonance": false,
+          "is_overcrowded": false,
+          "is_solo_zone": true
+        }
+      }
+    },
+    {
+      "code": "600877",
+      "name": "电科芯片",
+      "review_rank": 8,
+      "quant_score": 60.07,
+      "consecutive_boards": 1,
+      "sector": "半导体",
+      "price": 11.32,
+      "change_pct": 10.01,
+      "amount": 335162608.0,
+      "float_market_cap": 13403553449.44,
+      "turnover_rate": 2.52,
+      "seal_amount": 100588625.0,
+      "seal_ratio_pct": 30.01,
+      "first_seal_time": "09:31:27",
+      "last_seal_time": "09:31:27",
+      "broken_count": 0,
+      "institution_ratio_pct": null,
+      "data_source": "akshare",
+      "holding_status": null,
+      "evaluation_verdict": "综合量化得分 60.07 (排名 8)",
+      "detailed_analysis": "综合量化打分 60.07 (排第 8 名)。首次封板 09:31:27。换手率 2.52%。半导体 板块内 5 家涨停共振。情绪状态：退潮/弱势期。",
+      "factor_breakdown": {
+        "consecutive_board_sentiment": {
+          "score": 52.0,
+          "weight": 0.35,
+          "weighted_score": 18.2,
+          "consecutive_boards": 1,
+          "base_board_score": 42.0,
+          "decay_factor": 1.0,
+          "sentiment_state": "退潮/弱势期",
+          "sentiment_adjustment": 10.0,
+          "is_spatial_leader": false
+        },
+        "seal_strength": {
+          "score": 91.82,
+          "weight": 0.15,
+          "weighted_score": 13.77,
+          "seal_ratio": 0.3001,
+          "first_seal_time": "09:31:27"
+        },
+        "chip_structure": {
+          "score": 54.4,
+          "weight": 0.25,
+          "weighted_score": 13.6,
+          "turnover_rate": 2.52,
+          "high_60d_breakout": false,
+          "broken_count": 0
+        },
+        "sector_resonance": {
+          "score": 58.0,
+          "weight": 0.25,
+          "weighted_score": 14.5,
+          "sector_name": "半导体",
+          "sector_zt_count": 5,
+          "has_true_resonance": false,
+          "is_overcrowded": false,
+          "is_solo_zone": false
         }
       }
     }
   ],
   "aug24_consecutive_board_attributions": [
     {
-      "code": "001212",
-      "name": "中旗新材",
-      "sector": "装修建材",
-      "quant_score": 60.0,
+      "code": "002031",
+      "name": "巨轮智能",
+      "sector": "专用设备",
+      "quant_score": 58.68,
       "rank": 9,
+      "consecutive_boards": 1,
+      "change_pct": 9.91,
+      "factor_rejection_breakdown": {
+        "sector_resonance": {
+          "score": 55.0,
+          "weight": 0.25,
+          "details": {
+            "sector_name": "专用设备",
+            "sector_zt_count": 2,
+            "has_true_resonance": false,
+            "is_overcrowded": false,
+            "is_solo_zone": true
+          }
+        },
+        "consecutive_board_sentiment": {
+          "score": 52.0,
+          "weight": 0.35,
+          "details": {
+            "consecutive_boards": 1,
+            "base_board_score": 42.0,
+            "decay_factor": 1.0,
+            "sentiment_state": "退潮/弱势期",
+            "sentiment_adjustment": 10.0,
+            "is_spatial_leader": false
+          }
+        }
+      },
+      "why_not_in_topN": "巨轮智能 综合得分 58.68 (排第 9 名)，主要扣分点：板块共振得分仅 55.0 (低于60门槛)；连板阶梯得分仅 52.0 (低于60门槛)。"
+    },
+    {
+      "code": "603316",
+      "name": "诚邦股份",
+      "sector": "半导体",
+      "quant_score": 58.13,
+      "rank": 10,
+      "consecutive_boards": 1,
+      "change_pct": 10.04,
+      "factor_rejection_breakdown": {
+        "seal_strength": {
+          "score": 52.7,
+          "weight": 0.15,
+          "details": {
+            "seal_ratio": 0.1351,
+            "first_seal_time": "13:45:40"
+          }
+        },
+        "sector_resonance": {
+          "score": 58.0,
+          "weight": 0.25,
+          "details": {
+            "sector_name": "半导体",
+            "sector_zt_count": 5,
+            "has_true_resonance": false,
+            "is_overcrowded": false,
+            "is_solo_zone": false
+          }
+        },
+        "consecutive_board_sentiment": {
+          "score": 52.0,
+          "weight": 0.35,
+          "details": {
+            "consecutive_boards": 1,
+            "base_board_score": 42.0,
+            "decay_factor": 1.0,
+            "sentiment_state": "退潮/弱势期",
+            "sentiment_adjustment": 10.0,
+            "is_spatial_leader": false
+          }
+        }
+      },
+      "why_not_in_topN": "诚邦股份 综合得分 58.13 (排第 10 名)，主要扣分点：封板强度得分仅 52.7 (低于60门槛)；板块共振得分仅 58.0 (低于60门槛)；连板阶梯得分仅 52.0 (低于60门槛)。"
+    },
+    {
+      "code": "000593",
+      "name": "德龙汇能",
+      "sector": "燃气Ⅱ",
+      "quant_score": 57.27,
+      "rank": 11,
       "consecutive_boards": 1,
       "change_pct": 10.02,
       "factor_rejection_breakdown": {
         "seal_strength": {
-          "score": 53.8,
+          "score": 59.3,
           "weight": 0.15,
           "details": {
-            "seal_ratio": 0.3654,
-            "first_seal_time": "14:18:36"
+            "seal_ratio": 0.1208,
+            "first_seal_time": "10:06:42"
           }
         },
         "sector_resonance": {
           "score": 55.0,
           "weight": 0.25,
           "details": {
-            "sector_name": "装修建材",
-            "sector_zt_count": 1,
+            "sector_name": "燃气Ⅱ",
+            "sector_zt_count": 2,
             "has_true_resonance": false,
             "is_overcrowded": false,
             "is_solo_zone": true
           }
         },
         "consecutive_board_sentiment": {
-          "score": 42.0,
+          "score": 52.0,
           "weight": 0.35,
           "details": {
             "consecutive_boards": 1,
             "base_board_score": 42.0,
             "decay_factor": 1.0,
-            "sentiment_state": "主升/强势期",
-            "sentiment_adjustment": 0.0,
+            "sentiment_state": "退潮/弱势期",
+            "sentiment_adjustment": 10.0,
             "is_spatial_leader": false
           }
         }
       },
-      "why_not_in_topN": "中旗新材 综合得分 60.0 (排第 9 名)，主要扣分点：封板强度得分仅 53.8 (低于60门槛)；板块共振得分仅 55.0 (低于60门槛)；连板阶梯得分仅 42.0 (低于60门槛)。"
+      "why_not_in_topN": "德龙汇能 综合得分 57.27 (排第 11 名)，主要扣分点：封板强度得分仅 59.3 (低于60门槛)；板块共振得分仅 55.0 (低于60门槛)；连板阶梯得分仅 52.0 (低于60门槛)。"
     },
     {
-      "code": "002364",
-      "name": "中恒电气",
-      "sector": "其他电源",
-      "quant_score": 59.81,
-      "rank": 10,
+      "code": "603926",
+      "name": "铁流股份",
+      "sector": "汽车零部",
+      "quant_score": 55.64,
+      "rank": 12,
       "consecutive_boards": 1,
       "change_pct": 10.0,
       "factor_rejection_breakdown": {
-        "sector_resonance": {
-          "score": 55.0,
+        "chip_structure": {
+          "score": 55.2,
           "weight": 0.25,
           "details": {
-            "sector_name": "其他电源",
-            "sector_zt_count": 1,
-            "has_true_resonance": false,
-            "is_overcrowded": false,
-            "is_solo_zone": true
+            "turnover_rate": 4.96,
+            "high_60d_breakout": false,
+            "broken_count": 1
           }
         },
-        "consecutive_board_sentiment": {
-          "score": 42.0,
-          "weight": 0.35,
-          "details": {
-            "consecutive_boards": 1,
-            "base_board_score": 42.0,
-            "decay_factor": 1.0,
-            "sentiment_state": "主升/强势期",
-            "sentiment_adjustment": 0.0,
-            "is_spatial_leader": false
-          }
-        }
-      },
-      "why_not_in_topN": "中恒电气 综合得分 59.81 (排第 10 名)，主要扣分点：板块共振得分仅 55.0 (低于60门槛)；连板阶梯得分仅 42.0 (低于60门槛)。"
-    },
-    {
-      "code": "605011",
-      "name": "杭州热电",
-      "sector": "电力",
-      "quant_score": 59.37,
-      "rank": 11,
-      "consecutive_boards": 2,
-      "change_pct": 10.03,
-      "factor_rejection_breakdown": {
         "sector_resonance": {
-          "score": 30.0,
+          "score": 58.0,
           "weight": 0.25,
           "details": {
-            "sector_name": "电力",
-            "sector_zt_count": 8,
-            "has_true_resonance": true,
-            "is_overcrowded": true,
+            "sector_name": "汽车零部",
+            "sector_zt_count": 3,
+            "has_true_resonance": false,
+            "is_overcrowded": false,
             "is_solo_zone": false
           }
+        },
+        "consecutive_board_sentiment": {
+          "score": 52.0,
+          "weight": 0.35,
+          "details": {
+            "consecutive_boards": 1,
+            "base_board_score": 42.0,
+            "decay_factor": 1.0,
+            "sentiment_state": "退潮/弱势期",
+            "sentiment_adjustment": 10.0,
+            "is_spatial_leader": false
+          }
         }
       },
-      "why_not_in_topN": "杭州热电 综合得分 59.37 (排第 11 名)，主要扣分点：板块共振得分仅 30.0 (低于60门槛)。"
+      "why_not_in_topN": "铁流股份 综合得分 55.64 (排第 12 名)，主要扣分点：筹码结构得分仅 55.2 (低于60门槛)；板块共振得分仅 58.0 (低于60门槛)；连板阶梯得分仅 52.0 (低于60门槛)。"
     },
     {
-      "code": "605179",
-      "name": "一鸣食品",
-      "sector": "饮料乳品",
-      "quant_score": 58.98,
-      "rank": 12,
-      "consecutive_boards": 3,
-      "change_pct": 10.0,
+      "code": "605555",
+      "name": "德昌股份",
+      "sector": "小家电",
+      "quant_score": 55.5,
+      "rank": 13,
+      "consecutive_boards": 1,
+      "change_pct": 10.03,
       "factor_rejection_breakdown": {
-        "seal_strength": {
-          "score": 10.0,
-          "weight": 0.15,
-          "details": {
-            "seal_ratio": 0.0096,
-            "first_seal_time": "09:39:32"
-          }
-        },
         "chip_structure": {
-          "score": 48.9,
+          "score": 54.4,
           "weight": 0.25,
           "details": {
-            "turnover_rate": 11.56,
+            "turnover_rate": 2.11,
             "high_60d_breakout": false,
-            "broken_count": 2
+            "broken_count": 0
           }
         },
         "sector_resonance": {
           "score": 55.0,
           "weight": 0.25,
           "details": {
-            "sector_name": "饮料乳品",
-            "sector_zt_count": 1,
-            "has_true_resonance": false,
+            "sector_name": "小家电",
+            "sector_zt_count": 2,
+            "has_true_resonance": true,
             "is_overcrowded": false,
             "is_solo_zone": true
           }
-        }
-      },
-      "why_not_in_topN": "一鸣食品 综合得分 58.98 (排第 12 名)，主要扣分点：封板强度得分仅 10.0 (低于60门槛)；筹码结构得分仅 48.9 (低于60门槛)；板块共振得分仅 55.0 (低于60门槛)。"
-    },
-    {
-      "code": "000533",
-      "name": "顺钠股份",
-      "sector": "电网设备",
-      "quant_score": 57.27,
-      "rank": 13,
-      "consecutive_boards": 1,
-      "change_pct": 9.97,
-      "factor_rejection_breakdown": {
-        "seal_strength": {
-          "score": 36.8,
-          "weight": 0.15,
-          "details": {
-            "seal_ratio": 0.0998,
-            "first_seal_time": "09:44:21"
-          }
         },
         "consecutive_board_sentiment": {
-          "score": 42.0,
+          "score": 52.0,
           "weight": 0.35,
           "details": {
             "consecutive_boards": 1,
             "base_board_score": 42.0,
             "decay_factor": 1.0,
-            "sentiment_state": "主升/强势期",
-            "sentiment_adjustment": 0.0,
+            "sentiment_state": "退潮/弱势期",
+            "sentiment_adjustment": 10.0,
             "is_spatial_leader": false
           }
         }
       },
-      "why_not_in_topN": "顺钠股份 综合得分 57.27 (排第 13 名)，主要扣分点：封板强度得分仅 36.8 (低于60门槛)；连板阶梯得分仅 42.0 (低于60门槛)。"
+      "why_not_in_topN": "德昌股份 综合得分 55.5 (排第 13 名)，主要扣分点：筹码结构得分仅 54.4 (低于60门槛)；板块共振得分仅 55.0 (低于60门槛)；连板阶梯得分仅 52.0 (低于60门槛)。"
     }
   ],
   "aug25_recommended_candidates": [
     {
-      "code": "603370",
-      "name": "华新精科",
-      "price": 33.25,
-      "change_pct": 9.99,
-      "consecutive_boards": 4,
-      "sector": "电机Ⅱ",
-      "quant_score": 79.95,
-      "turnover_rate": 6.09,
-      "seal_ratio_pct": 51.63,
-      "first_seal_time": "09:30:06",
-      "recommend_reason": "综合量化得分 79.95 (排第 1 名)。首次封板 09:30:06。所属板块：电机Ⅱ。",
-      "operation_guide": null
-    },
-    {
-      "code": "600797",
-      "name": "浙大网新",
-      "price": 8.94,
-      "change_pct": 9.96,
-      "consecutive_boards": 3,
-      "sector": "IT服务Ⅱ",
-      "quant_score": 76.85,
-      "turnover_rate": 1.72,
-      "seal_ratio_pct": 567.47,
-      "first_seal_time": "09:25:00",
-      "recommend_reason": "综合量化得分 76.85 (排第 2 名)。首次封板 09:25:00。所属板块：IT服务Ⅱ。",
-      "operation_guide": null
-    },
-    {
-      "code": "603191",
-      "name": "望变电气",
-      "price": 13.53,
-      "change_pct": 10.0,
-      "consecutive_boards": 3,
-      "sector": "电网设备",
-      "quant_score": 70.65,
-      "turnover_rate": 12.68,
-      "seal_ratio_pct": 7.11,
-      "first_seal_time": "09:49:09",
-      "recommend_reason": "综合量化得分 70.65 (排第 3 名)。首次封板 09:49:09。所属板块：电网设备。",
-      "operation_guide": null
-    },
-    {
-      "code": "000818",
-      "name": "航锦科技",
-      "price": 11.35,
-      "change_pct": 9.98,
+      "code": "001259",
+      "name": "利仁科技",
+      "price": 40.67,
+      "change_pct": 10.01,
       "consecutive_boards": 2,
-      "sector": "化学原料",
-      "quant_score": 66.56,
-      "turnover_rate": 2.24,
-      "seal_ratio_pct": 77.37,
-      "first_seal_time": "09:25:00",
-      "recommend_reason": "综合量化得分 66.56 (排第 4 名)。首次封板 09:25:00。所属板块：化学原料。",
-      "operation_guide": null
-    },
-    {
-      "code": "001230",
-      "name": "劲旅环境",
-      "price": 16.21,
-      "change_pct": 9.97,
-      "consecutive_boards": 2,
-      "sector": "环境治理",
-      "quant_score": 65.64,
-      "turnover_rate": 10.67,
-      "seal_ratio_pct": 171.22,
-      "first_seal_time": "09:32:21",
-      "recommend_reason": "综合量化得分 65.64 (排第 5 名)。首次封板 09:32:21。所属板块：环境治理。",
-      "operation_guide": null
-    },
-    {
-      "code": "600396",
-      "name": "华电辽能",
-      "price": 10.13,
-      "change_pct": 9.99,
-      "consecutive_boards": 2,
-      "sector": "电力",
-      "quant_score": 61.56,
-      "turnover_rate": 7.07,
-      "seal_ratio_pct": 30.78,
-      "first_seal_time": "09:46:32",
-      "recommend_reason": "综合量化得分 61.56 (排第 6 名)。首次封板 09:46:32。所属板块：电力。",
+      "sector": "小家电",
+      "quant_score": 81.25,
+      "turnover_rate": 1.3,
+      "seal_ratio_pct": 181.6,
+      "first_seal_time": "09:30:00",
+      "recommend_reason": "综合量化得分 81.25 (排第 1 名)。首次封板 09:30:00。所属板块：小家电。",
       "operation_guide": null
     },
     {
       "code": "600719",
       "name": "大连热电",
-      "price": 6.78,
-      "change_pct": 10.06,
-      "consecutive_boards": 2,
+      "price": 7.46,
+      "change_pct": 10.03,
+      "consecutive_boards": 3,
       "sector": "电力",
-      "quant_score": 61.03,
-      "turnover_rate": 1.26,
-      "seal_ratio_pct": 216.41,
-      "first_seal_time": "09:25:01",
-      "recommend_reason": "综合量化得分 61.03 (排第 7 名)。首次封板 09:25:01。所属板块：电力。",
+      "quant_score": 75.94,
+      "turnover_rate": 2.77,
+      "seal_ratio_pct": 129.8,
+      "first_seal_time": "09:25:02",
+      "recommend_reason": "综合量化得分 75.94 (排第 2 名)。首次封板 09:25:02。所属板块：电力。",
       "operation_guide": null
     },
     {
-      "code": "001201",
-      "name": "东瑞股份",
-      "price": 22.28,
+      "code": "002364",
+      "name": "中恒电气",
+      "price": 26.0,
+      "change_pct": 9.98,
+      "consecutive_boards": 2,
+      "sector": "其他电源",
+      "quant_score": 68.74,
+      "turnover_rate": 14.41,
+      "seal_ratio_pct": 7.44,
+      "first_seal_time": "11:19:24",
+      "recommend_reason": "综合量化得分 68.74 (排第 3 名)。首次封板 11:19:24。所属板块：其他电源。",
+      "operation_guide": null
+    },
+    {
+      "code": "603637",
+      "name": "镇海股份",
+      "price": 10.98,
       "change_pct": 10.02,
       "consecutive_boards": 1,
-      "sector": "养殖业",
-      "quant_score": 60.62,
-      "turnover_rate": 5.19,
-      "seal_ratio_pct": 26.6,
-      "first_seal_time": "09:37:42",
-      "recommend_reason": "综合量化得分 60.62 (排第 8 名)。首次封板 09:37:42。所属板块：养殖业。",
+      "sector": "专业工程",
+      "quant_score": 65.73,
+      "turnover_rate": 4.83,
+      "seal_ratio_pct": 61.22,
+      "first_seal_time": "09:50:22",
+      "recommend_reason": "综合量化得分 65.73 (排第 4 名)。首次封板 09:50:22。所属板块：专业工程。",
+      "operation_guide": null
+    },
+    {
+      "code": "002674",
+      "name": "兴业科技",
+      "price": 17.15,
+      "change_pct": 10.01,
+      "consecutive_boards": 1,
+      "sector": "纺织制造",
+      "quant_score": 61.91,
+      "turnover_rate": 4.45,
+      "seal_ratio_pct": 29.93,
+      "first_seal_time": "09:57:24",
+      "recommend_reason": "综合量化得分 61.91 (排第 5 名)。首次封板 09:57:24。所属板块：纺织制造。",
+      "operation_guide": null
+    },
+    {
+      "code": "600903",
+      "name": "贵州燃气",
+      "price": 6.15,
+      "change_pct": 10.02,
+      "consecutive_boards": 1,
+      "sector": "燃气Ⅱ",
+      "quant_score": 61.1,
+      "turnover_rate": 3.67,
+      "seal_ratio_pct": 23.27,
+      "first_seal_time": "09:58:51",
+      "recommend_reason": "综合量化得分 61.1 (排第 6 名)。首次封板 09:58:51。所属板块：燃气Ⅱ。",
+      "operation_guide": null
+    },
+    {
+      "code": "001212",
+      "name": "中旗新材",
+      "price": 29.71,
+      "change_pct": 10.0,
+      "consecutive_boards": 2,
+      "sector": "装修建材",
+      "quant_score": 61.07,
+      "turnover_rate": 11.25,
+      "seal_ratio_pct": 4.34,
+      "first_seal_time": "10:12:06",
+      "recommend_reason": "综合量化得分 61.07 (排第 7 名)。首次封板 10:12:06。所属板块：装修建材。",
+      "operation_guide": null
+    },
+    {
+      "code": "600877",
+      "name": "电科芯片",
+      "price": 11.32,
+      "change_pct": 10.01,
+      "consecutive_boards": 1,
+      "sector": "半导体",
+      "quant_score": 60.07,
+      "turnover_rate": 2.52,
+      "seal_ratio_pct": 30.01,
+      "first_seal_time": "09:31:27",
+      "recommend_reason": "综合量化得分 60.07 (排第 8 名)。首次封板 09:31:27。所属板块：半导体。",
       "operation_guide": null
     }
   ]
