@@ -1,82 +1,5 @@
 [
   {
-    "timestamp": "2026-11-09 18:31:16",
-    "level": "INFO",
-    "category": "Scheduler",
-    "message": "Manual review: 2026-11-09 FINAL manifest 已发布",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-09 18:31:16",
-    "level": "INFO",
-    "category": "ReviewAttribution",
-    "message": "2026-11-09 post-market review generated from real data files",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-09 18:31:16",
-    "level": "INFO",
-    "category": "Iteration",
-    "message": "Post-mortem / shadow-backtest slot called for 2026-11-09 — status=NOT_RUN (no real backtest runner wired up yet)",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-10 18:31:02",
-    "level": "INFO",
-    "category": "Scheduler",
-    "message": "Manual trigger: Running FULL post-market data refresh for 2026-11-10",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-10 18:31:03",
-    "level": "INFO",
-    "category": "DataFetcher",
-    "message": "Successfully fetched 93 limit-up stocks via [AkShare] for 2026-11-10",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-10 18:31:04",
-    "level": "INFO",
-    "category": "Sentiment",
-    "message": "Calculating market sentiment for trading date: 2026-11-10 (Prev: 2026-11-09)",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-10 18:31:06",
-    "level": "INFO",
-    "category": "Sentiment",
-    "message": "Market sentiment score: 100.0 (极度狂热), Target Position Limit: 100%",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-10 18:31:06",
-    "level": "INFO",
-    "category": "Scoring",
-    "message": "Executing 4-factor quant scoring for 2026-11-10",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-10 18:31:07",
-    "level": "INFO",
-    "category": "Scoring",
-    "message": "Pool filtered: 93 -> 69 stocks (ST, Cap, Price, Inst filters applied)",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-10 18:31:07",
-    "level": "INFO",
-    "category": "Scoring",
-    "message": "Linking sentiment state: '主升/强势期' to consecutive board factor",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-10 18:31:07",
-    "level": "INFO",
-    "category": "Notifier",
-    "message": "📢 🎯 盘后打板量化选股完成 (2026-11-10): 市场情绪状态: [主升/强势期]，共分析 93 只涨停标的，排雷筛选后推荐 Top 8:\n大东方(600327, 83.04分), 日出东方(603366, 76.85分), 泰尔股份(002347, 76.52分), 亚玛顿(002623, 75.87分), 锋龙股份(002931, 75.48分), 通力科技(301255, 71.71分), 华体科技(603679, 70.11分), 阳光照明(600261, 65.7分)",
-    "details": {}
-  },
-  {
     "timestamp": "2026-11-10 18:31:07",
     "level": "INFO",
     "category": "Scheduler",
@@ -2097,6 +2020,83 @@
     "level": "INFO",
     "category": "Iteration",
     "message": "Post-mortem / shadow-backtest slot called for 2026-12-16 — status=NOT_RUN (no real backtest runner wired up yet)",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-17 18:30:57",
+    "level": "INFO",
+    "category": "Scheduler",
+    "message": "Manual trigger: Running FULL post-market data refresh for 2026-12-17",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-17 18:30:58",
+    "level": "INFO",
+    "category": "DataFetcher",
+    "message": "Successfully fetched 48 limit-up stocks via [AkShare] for 2026-12-17",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-17 18:30:59",
+    "level": "INFO",
+    "category": "Sentiment",
+    "message": "Calculating market sentiment for trading date: 2026-12-17 (Prev: 2026-12-16)",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-17 18:31:00",
+    "level": "INFO",
+    "category": "Sentiment",
+    "message": "Market sentiment score: 71.5 (偏暖积极), Target Position Limit: 100%",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-17 18:31:00",
+    "level": "INFO",
+    "category": "Scoring",
+    "message": "Executing 4-factor quant scoring for 2026-12-17",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-17 18:31:01",
+    "level": "INFO",
+    "category": "Scoring",
+    "message": "Pool filtered: 48 -> 34 stocks (ST, Cap, Price, Inst filters applied)",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-17 18:31:01",
+    "level": "INFO",
+    "category": "Scoring",
+    "message": "Linking sentiment state: '主升/强势期' to consecutive board factor",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-17 18:31:01",
+    "level": "INFO",
+    "category": "Notifier",
+    "message": "📢 🎯 盘后打板量化选股完成 (2026-12-17): 市场情绪状态: [主升/强势期]，共分析 48 只涨停标的，排雷筛选后推荐 Top 8:\n国光电器(002045, 81.74分), 汇源通信(000586, 79.38分), 思特奇(300608, 69.48分), 茂硕电源(002660, 66.12分), 海能达(002583, 63.94分), 美格智能(002881, 63.0分), 秦安股份(603758, 60.53分), 天龙股份(603266, 60.25分)",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-17 18:31:01",
+    "level": "INFO",
+    "category": "Scheduler",
+    "message": "Manual review: 2026-12-17 FINAL manifest 已发布",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-17 18:31:01",
+    "level": "INFO",
+    "category": "ReviewAttribution",
+    "message": "2026-12-17 post-market review generated from real data files",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-17 18:31:01",
+    "level": "INFO",
+    "category": "Iteration",
+    "message": "Post-mortem / shadow-backtest slot called for 2026-12-17 — status=NOT_RUN (no real backtest runner wired up yet)",
     "details": {}
   }
 ]
