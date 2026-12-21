@@ -1,0 +1,11 @@
+{
+  "trade_date": "2026-12-21",
+  "up_count": 4389,
+  "down_count": 745,
+  "flat_count": 81,
+  "limit_up_count": 85,
+  "limit_down_count": 4,
+  "market_activity_pct": 84.03,
+  "advance_ratio": 84.16,
+  "data_source": "akshare_legu"
+}
