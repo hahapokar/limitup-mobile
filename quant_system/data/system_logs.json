@@ -1,82 +1,5 @@
 [
   {
-    "timestamp": "2026-11-16 18:31:00",
-    "level": "INFO",
-    "category": "ReviewAttribution",
-    "message": "2026-11-16 post-market review generated from real data files",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-16 18:31:00",
-    "level": "INFO",
-    "category": "Iteration",
-    "message": "Post-mortem / shadow-backtest slot called for 2026-11-16 — status=NOT_RUN (no real backtest runner wired up yet)",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-17 18:30:56",
-    "level": "INFO",
-    "category": "Scheduler",
-    "message": "Manual trigger: Running FULL post-market data refresh for 2026-11-17",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-17 18:30:57",
-    "level": "INFO",
-    "category": "DataFetcher",
-    "message": "Successfully fetched 37 limit-up stocks via [AkShare] for 2026-11-17",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-17 18:30:58",
-    "level": "INFO",
-    "category": "Sentiment",
-    "message": "Calculating market sentiment for trading date: 2026-11-17 (Prev: 2026-11-16)",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-17 18:31:00",
-    "level": "INFO",
-    "category": "Sentiment",
-    "message": "Market sentiment score: 39.62 (冰点低迷), Target Position Limit: 35%",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-17 18:31:00",
-    "level": "INFO",
-    "category": "Scoring",
-    "message": "Executing 4-factor quant scoring for 2026-11-17",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-17 18:31:01",
-    "level": "INFO",
-    "category": "Scoring",
-    "message": "Pool filtered: 37 -> 23 stocks (ST, Cap, Price, Inst filters applied)",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-17 18:31:01",
-    "level": "INFO",
-    "category": "Scoring",
-    "message": "Linking sentiment state: '退潮/弱势期' to consecutive board factor",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-17 18:31:01",
-    "level": "INFO",
-    "category": "Notifier",
-    "message": "📢 🎯 盘后打板量化选股完成 (2026-11-17): 市场情绪状态: [退潮/弱势期]，共分析 37 只涨停标的，排雷筛选后推荐 Top 8:\n华东重机(002685, 80.14分), 真视通(002771, 77.17分), 小熊电器(002959, 70.96分), 中新赛克(002912, 68.27分), 瀛通通讯(002861, 64.75分), 摩恩电气(002451, 63.55分), 盛剑科技(603324, 63.48分), 哈空调(600202, 62.4分)",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-17 18:31:01",
-    "level": "INFO",
-    "category": "Scheduler",
-    "message": "Manual review: 2026-11-17 FINAL manifest 已发布",
-    "details": {}
-  },
-  {
     "timestamp": "2026-11-17 18:31:01",
     "level": "INFO",
     "category": "ReviewAttribution",
@@ -2097,6 +2020,83 @@
     "level": "INFO",
     "category": "Iteration",
     "message": "Post-mortem / shadow-backtest slot called for 2026-12-24 — status=NOT_RUN (no real backtest runner wired up yet)",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-25 18:30:52",
+    "level": "INFO",
+    "category": "Scheduler",
+    "message": "Manual trigger: Running FULL post-market data refresh for 2026-12-25",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-25 18:30:54",
+    "level": "INFO",
+    "category": "DataFetcher",
+    "message": "Successfully fetched 24 limit-up stocks via [AkShare] for 2026-12-25",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-25 18:30:55",
+    "level": "INFO",
+    "category": "Sentiment",
+    "message": "Calculating market sentiment for trading date: 2026-12-25 (Prev: 2026-12-24)",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-25 18:30:57",
+    "level": "INFO",
+    "category": "Sentiment",
+    "message": "Market sentiment score: 34.5 (冰点低迷), Target Position Limit: 35%",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-25 18:30:57",
+    "level": "INFO",
+    "category": "Scoring",
+    "message": "Executing 4-factor quant scoring for 2026-12-25",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-25 18:30:58",
+    "level": "INFO",
+    "category": "Scoring",
+    "message": "Pool filtered: 24 -> 20 stocks (ST, Cap, Price, Inst filters applied)",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-25 18:30:58",
+    "level": "INFO",
+    "category": "Scoring",
+    "message": "Linking sentiment state: '退潮/弱势期' to consecutive board factor",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-25 18:30:58",
+    "level": "INFO",
+    "category": "Notifier",
+    "message": "📢 🎯 盘后打板量化选股完成 (2026-12-25): 市场情绪状态: [退潮/弱势期]，共分析 24 只涨停标的，排雷筛选后推荐 Top 8:\n天融信(002212, 80.86分), 广东鸿图(002101, 74.25分), 大庆华科(000985, 72.56分), 海量数据(603138, 69.82分), 中化装备(600579, 69.21分), 凯恩股份(002012, 61.4分), 爱丽家居(603221, 59.32分), 恒宝股份(002104, 56.61分)",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-25 18:30:58",
+    "level": "INFO",
+    "category": "Scheduler",
+    "message": "Manual review: 2026-12-25 FINAL manifest 已发布",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-25 18:30:58",
+    "level": "INFO",
+    "category": "ReviewAttribution",
+    "message": "2026-12-25 post-market review generated from real data files",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-25 18:30:58",
+    "level": "INFO",
+    "category": "Iteration",
+    "message": "Post-mortem / shadow-backtest slot called for 2026-12-25 — status=NOT_RUN (no real backtest runner wired up yet)",
     "details": {}
   }
 ]
