@@ -1,89 +1,5 @@
 [
   {
-    "timestamp": "2026-11-17 18:31:01",
-    "level": "INFO",
-    "category": "ReviewAttribution",
-    "message": "2026-11-17 post-market review generated from real data files",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-17 18:31:01",
-    "level": "INFO",
-    "category": "Iteration",
-    "message": "Post-mortem / shadow-backtest slot called for 2026-11-17 — status=NOT_RUN (no real backtest runner wired up yet)",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-18 18:30:58",
-    "level": "INFO",
-    "category": "Scheduler",
-    "message": "Manual trigger: Running FULL post-market data refresh for 2026-11-18",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-18 18:30:59",
-    "level": "INFO",
-    "category": "DataFetcher",
-    "message": "Successfully fetched 41 limit-up stocks via [AkShare] for 2026-11-18",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-18 18:31:00",
-    "level": "INFO",
-    "category": "Sentiment",
-    "message": "Calculating market sentiment for trading date: 2026-11-18 (Prev: 2026-11-17)",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-18 18:31:02",
-    "level": "INFO",
-    "category": "Sentiment",
-    "message": "Market sentiment score: 51.0 (震荡分化), Target Position Limit: 65%",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-18 18:31:02",
-    "level": "INFO",
-    "category": "Scoring",
-    "message": "Executing 4-factor quant scoring for 2026-11-18",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-18 18:31:03",
-    "level": "INFO",
-    "category": "Scoring",
-    "message": "Pool filtered: 41 -> 22 stocks (ST, Cap, Price, Inst filters applied)",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-18 18:31:03",
-    "level": "INFO",
-    "category": "Scoring",
-    "message": "Linking sentiment state: '震荡/分化期' to consecutive board factor",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-18 18:31:03",
-    "level": "INFO",
-    "category": "Notifier",
-    "message": "📢 🎯 盘后打板量化选股完成 (2026-11-18): 市场情绪状态: [震荡/分化期]，共分析 41 只涨停标的，排雷筛选后推荐 Top 8:\n华东重机(002685, 88.95分), 卡莱特(301391, 72.81分), 盛剑科技(603324, 68.37分), 真视通(002771, 67.51分), 武汉凡谷(002194, 62.54分), 川润股份(002272, 60.63分), 证通电子(002197, 60.37分), 创益通(300991, 59.92分)",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-18 18:31:03",
-    "level": "INFO",
-    "category": "Scheduler",
-    "message": "Manual review: 2026-11-18 FINAL manifest 已发布",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-18 18:31:03",
-    "level": "INFO",
-    "category": "ReviewAttribution",
-    "message": "2026-11-18 post-market review generated from real data files",
-    "details": {}
-  },
-  {
     "timestamp": "2026-11-18 18:31:03",
     "level": "INFO",
     "category": "Iteration",
@@ -2097,6 +2013,90 @@
     "level": "INFO",
     "category": "Iteration",
     "message": "Post-mortem / shadow-backtest slot called for 2026-12-25 — status=NOT_RUN (no real backtest runner wired up yet)",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-28 18:31:01",
+    "level": "INFO",
+    "category": "Scheduler",
+    "message": "Manual trigger: Running FULL post-market data refresh for 2026-12-28",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-28 18:31:02",
+    "level": "INFO",
+    "category": "DataFetcher",
+    "message": "Successfully fetched 44 limit-up stocks via [AkShare] for 2026-12-28",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-28 18:31:05",
+    "level": "INFO",
+    "category": "Sentiment",
+    "message": "Calculating market sentiment for trading date: 2026-12-28 (Prev: 2026-12-25)",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-28 18:31:14",
+    "level": "WARNING",
+    "category": "Sentiment",
+    "message": "2026-12-28 市场概览部分字段缺失(up_count, down_count, limit_down_count, advance_ratio)，对应因子用中性50分兜底。",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-28 18:31:14",
+    "level": "INFO",
+    "category": "Sentiment",
+    "message": "Market sentiment score: 65.12 (偏暖积极), Target Position Limit: 65%",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-28 18:31:14",
+    "level": "INFO",
+    "category": "Scoring",
+    "message": "Executing 4-factor quant scoring for 2026-12-28",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-28 18:31:15",
+    "level": "INFO",
+    "category": "Scoring",
+    "message": "Pool filtered: 44 -> 35 stocks (ST, Cap, Price, Inst filters applied)",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-28 18:31:15",
+    "level": "INFO",
+    "category": "Scoring",
+    "message": "Linking sentiment state: '震荡/分化期' to consecutive board factor",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-28 18:31:15",
+    "level": "INFO",
+    "category": "Notifier",
+    "message": "📢 🎯 盘后打板量化选股完成 (2026-12-28): 市场情绪状态: [震荡/分化期]，共分析 44 只涨停标的，排雷筛选后推荐 Top 8:\n华宏科技(002645, 78.86分), 天融信(002212, 69.01分), 锡装股份(001332, 63.01分), 安妮股份(002235, 62.13分), 日发精机(002520, 61.72分), 榕基软件(002474, 60.85分), 乐凯胶片(600135, 60.05分), 万向德农(600371, 59.68分)",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-28 18:31:15",
+    "level": "INFO",
+    "category": "Scheduler",
+    "message": "Manual review: 2026-12-28 FINAL manifest 已发布",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-28 18:31:15",
+    "level": "INFO",
+    "category": "ReviewAttribution",
+    "message": "2026-12-28 post-market review generated from real data files",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-28 18:31:15",
+    "level": "INFO",
+    "category": "Iteration",
+    "message": "Post-mortem / shadow-backtest slot called for 2026-12-28 — status=NOT_RUN (no real backtest runner wired up yet)",
     "details": {}
   }
 ]

@@ -1,0 +1,10 @@
+{
+  "trade_date": "2026-12-28",
+  "snapshot_status": "FINAL",
+  "finalized_at": "2026-12-28 18:31:15",
+  "artifacts": [
+    "limitup_2026-12-28.json",
+    "sentiment_2026-12-28.json",
+    "candidates_2026-12-28.json"
+  ]
+}
