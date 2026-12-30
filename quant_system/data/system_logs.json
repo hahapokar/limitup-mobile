@@ -1,82 +1,5 @@
 [
   {
-    "timestamp": "2026-11-19 18:31:04",
-    "level": "INFO",
-    "category": "Iteration",
-    "message": "Post-mortem / shadow-backtest slot called for 2026-11-19 — status=NOT_RUN (no real backtest runner wired up yet)",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-20 18:30:57",
-    "level": "INFO",
-    "category": "Scheduler",
-    "message": "Manual trigger: Running FULL post-market data refresh for 2026-11-20",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-20 18:30:58",
-    "level": "INFO",
-    "category": "DataFetcher",
-    "message": "Successfully fetched 28 limit-up stocks via [AkShare] for 2026-11-20",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-20 18:30:59",
-    "level": "INFO",
-    "category": "Sentiment",
-    "message": "Calculating market sentiment for trading date: 2026-11-20 (Prev: 2026-11-19)",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-20 18:31:03",
-    "level": "INFO",
-    "category": "Notifier",
-    "message": "📢 🚨 市场情绪冰点熔断预警: 当前综合情绪得分仅为 29.25 分 (低于熔断线 30.0分)，触发次日建仓熔断限制，明日目标持仓比例锁定为 0%！",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-20 18:31:03",
-    "level": "INFO",
-    "category": "Scoring",
-    "message": "Executing 4-factor quant scoring for 2026-11-20",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-20 18:31:04",
-    "level": "INFO",
-    "category": "Scoring",
-    "message": "Pool filtered: 28 -> 20 stocks (ST, Cap, Price, Inst filters applied)",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-20 18:31:04",
-    "level": "INFO",
-    "category": "Scoring",
-    "message": "Linking sentiment state: '熔断状态' to consecutive board factor",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-20 18:31:04",
-    "level": "INFO",
-    "category": "Notifier",
-    "message": "📢 🎯 盘后打板量化选股完成 (2026-11-20): 市场情绪状态: [熔断状态]，共分析 28 只涨停标的，排雷筛选后推荐 Top 8:\n中京电子(002579, 78.47分), 真视通(002771, 73.09分), 东晶电子(002199, 71.8分), 澳弘电子(605058, 70.26分), 荣联科技(002642, 67.28分), 骏亚科技(603386, 64.0分), 万向德农(600371, 61.54分), 国光股份(002749, 60.71分)",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-20 18:31:04",
-    "level": "INFO",
-    "category": "Scheduler",
-    "message": "Manual review: 2026-11-20 FINAL manifest 已发布",
-    "details": {}
-  },
-  {
-    "timestamp": "2026-11-20 18:31:04",
-    "level": "INFO",
-    "category": "ReviewAttribution",
-    "message": "2026-11-20 post-market review generated from real data files",
-    "details": {}
-  },
-  {
     "timestamp": "2026-11-20 18:31:04",
     "level": "INFO",
     "category": "Iteration",
@@ -2097,6 +2020,83 @@
     "level": "INFO",
     "category": "Iteration",
     "message": "Post-mortem / shadow-backtest slot called for 2026-12-29 — status=NOT_RUN (no real backtest runner wired up yet)",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-30 18:31:02",
+    "level": "INFO",
+    "category": "Scheduler",
+    "message": "Manual trigger: Running FULL post-market data refresh for 2026-12-30",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-30 18:31:04",
+    "level": "INFO",
+    "category": "DataFetcher",
+    "message": "Successfully fetched 41 limit-up stocks via [AkShare] for 2026-12-30",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-30 18:31:05",
+    "level": "INFO",
+    "category": "Sentiment",
+    "message": "Calculating market sentiment for trading date: 2026-12-30 (Prev: 2026-12-29)",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-30 18:31:10",
+    "level": "INFO",
+    "category": "Sentiment",
+    "message": "Market sentiment score: 32.62 (冰点低迷), Target Position Limit: 35%",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-30 18:31:10",
+    "level": "INFO",
+    "category": "Scoring",
+    "message": "Executing 4-factor quant scoring for 2026-12-30",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-30 18:31:11",
+    "level": "INFO",
+    "category": "Scoring",
+    "message": "Pool filtered: 41 -> 25 stocks (ST, Cap, Price, Inst filters applied)",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-30 18:31:11",
+    "level": "INFO",
+    "category": "Scoring",
+    "message": "Linking sentiment state: '退潮/弱势期' to consecutive board factor",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-30 18:31:11",
+    "level": "INFO",
+    "category": "Notifier",
+    "message": "📢 🎯 盘后打板量化选股完成 (2026-12-30): 市场情绪状态: [退潮/弱势期]，共分析 41 只涨停标的，排雷筛选后推荐 Top 8:\n古汉医药(000590, 87.92分), 吉大正元(003029, 81.47分), 中新赛克(002912, 81.25分), 惠城环保(300779, 80.7分), 信隆健康(002105, 66.68分), 天普股份(605255, 66.24分), 勘设股份(603458, 65.88分), 科安达(002972, 64.3分)",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-30 18:31:11",
+    "level": "INFO",
+    "category": "Scheduler",
+    "message": "Manual review: 2026-12-30 FINAL manifest 已发布",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-30 18:31:11",
+    "level": "INFO",
+    "category": "ReviewAttribution",
+    "message": "2026-12-30 post-market review generated from real data files",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-12-30 18:31:11",
+    "level": "INFO",
+    "category": "Iteration",
+    "message": "Post-mortem / shadow-backtest slot called for 2026-12-30 — status=NOT_RUN (no real backtest runner wired up yet)",
     "details": {}
   }
 ]
