@@ -1,7 +1,7 @@
 {
-  "trade_date": "2026-12-30",
+  "trade_date": "2026-12-31",
   "snapshot_status": "FINAL",
-  "published_at": "2026-12-30 18:31:10",
+  "published_at": "2026-12-31 18:30:59",
   "candidate_count": 8,
   "data_sources": [
     "akshare"
